@@ -1,5 +1,13 @@
 # C3.2: uniwersalny target i polska rekcja
 
+## Jawne wyłączenia rekcji i towarzysz w Content 75
+
+`government_unavailable="true"` na deklaracji roli wyłącza ją z konstrukcji wymagających polskiej rekcji, również podczas wstępnej selekcji audytu. Rola nadal może określać zgodność znaczeniową bez polskiej frazy rekcyjnej. Atrybut dokumentuje dziesięć decyzji oznaczonych niżej jako „poza”. Brak obu atrybutów, `government` i `government_unavailable`, pozostaje zgłaszany, gdy wzorzec wymaga ramki.
+
+`hanashiau` używa ramki `z_instrumental` dla roli `companion`. Opcjonalne `companion_translation` na słowie podaje wariant bazowy „rozmawiać”, a na formie wariant odmieniony, np. „rozmawiam”. Wariant wybiera pełna fraza rozmówcy lub związany z tą samą rolą pytajnik w polskim pytaniu. Sam czasownik zachowuje „rozmawiamy ze sobą”. Pola można edytować w szczegółach form czasownika w Studio.
+
+Content 75 używa nowych atrybutów XML. Aplikację obsługującą te atrybuty trzeba udostępnić przed publikacją tej rewizji Content.
+
 `target` oznacza argument relacji danego czasownika, zwykle z に. Nie jest synonimem `object` (np. pożyczana książka z を) ani `destination` (cel ruchu). Target może oznaczać źródło pożyczki, odbiorcę, adresata gniewu albo miejsce uczęszczania. Japońskie に pozostaje tekstem wzorca; sama rola nie wstawia partykuły.
 
 `government` na konkretnej roli czasownika wskazuje współdzieloną polską ramkę. Silnik nadal wykorzystuje istniejące wiązanie i `role_matches`, także przy kilku rolach jednego czasownika. Brak ramki odrzuca kandydata do tego wzorca. Nie ma listy ID w patternie ani tabeli czasownik–rzeczownik.

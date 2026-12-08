@@ -1,5 +1,13 @@
 # C3.2: universal target and Polish government
 
+## Explicit government exclusions and companions in Content 75
+
+`government_unavailable="true"` on a role declaration excludes it from constructions requiring Polish government, including the audit's preliminary selection. The role still expresses semantic compatibility without a Polish governed phrase. The attribute records the ten decisions marked “excluded” below. When a pattern needs a frame, the audit reports roles that lack both `government` and `government_unavailable`.
+
+`hanashiau` uses the `z_instrumental` frame for its `companion` role. Optional `companion_translation` on the word supplies the base “rozmawiać”, and on a form supplies the corresponding inflection, such as “rozmawiam”. The full companion phrase or an interrogative bound to the same role in the Polish prompt selects this variant. The standalone verb keeps “rozmawiamy ze sobą”. The fields are editable in the verb form details in Studio.
+
+Content 75 uses new XML attributes. Release an application that supports them before publishing this Content revision.
+
 `target` denotes a verb-specific relational argument, usually marked with に. It is distinct from `object` (e.g. a borrowed book marked with を) and `destination` (movement destination). A target can be a lender, recipient, anger target or attendance facility. The pattern still writes に literally; role metadata does not insert particles.
 
 `government` on an individual verb role selects a shared Polish frame. The existing binder and `role_matches` remain responsible for selection, including multiple roles of one verb. A missing target frame excludes a candidate from this pattern. There are no word IDs in the pattern and no verb–noun lookup table.

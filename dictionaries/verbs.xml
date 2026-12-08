@@ -2352,13 +2352,13 @@
         <form ref="imperative" kana="はじめろ" kanji="始めろ" translation="zaczynaj!" />
       </forms>
     </word>
-    <word id="hanashiau" kana="はなしあう" kanji="話し合う" type="godan" ending="u" translation="rozmawiać ze sobą">
+    <word id="hanashiau" kana="はなしあう" kanji="話し合う" type="godan" ending="u" translation="rozmawiać ze sobą" companion_translation="rozmawiać">
       <usage>
-        <role ref="companion" />
+        <role ref="companion" government="z_instrumental" />
         <role ref="location" />
       </usage>
       <forms>
-        <form ref="dictionary" kana="はなしあう" translation="rozmawiamy ze sobą" kanji="話し合う" >
+        <form ref="dictionary" kana="はなしあう" translation="rozmawiamy ze sobą" kanji="話し合う" companion_translation="rozmawiam">
           <agreement_translations>
             <translation class="plural_masculine_personal" value="rozmawiają ze sobą" />
             <translation class="plural_non_masculine_personal" value="rozmawiają ze sobą" />
@@ -2369,7 +2369,7 @@
             <translation class="neuter" value="rozmawia ze sobą" />
           </agreement_translations>
         </form>
-        <form ref="polite_nonpast" kana="はなしあいます" translation="rozmawiamy ze sobą" kanji="話し合います" >
+        <form ref="polite_nonpast" kana="はなしあいます" translation="rozmawiamy ze sobą" kanji="話し合います" companion_translation="rozmawiam">
           <agreement_translations>
             <translation class="plural_masculine_personal" value="rozmawiają ze sobą" />
             <translation class="plural_non_masculine_personal" value="rozmawiają ze sobą" />
@@ -2380,7 +2380,7 @@
             <translation class="neuter" value="rozmawia ze sobą" />
           </agreement_translations>
         </form>
-        <form ref="plain_negative" kana="はなしあわない" translation="nie rozmawiamy ze sobą" kanji="話し合わない" >
+        <form ref="plain_negative" kana="はなしあわない" translation="nie rozmawiamy ze sobą" kanji="話し合わない" companion_translation="nie rozmawiam">
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie rozmawiają ze sobą" />
             <translation class="plural_non_masculine_personal" value="nie rozmawiają ze sobą" />
@@ -2391,7 +2391,7 @@
             <translation class="neuter" value="nie rozmawia ze sobą" />
           </agreement_translations>
         </form>
-        <form ref="polite_negative" kana="はなしあいません" translation="nie rozmawiamy ze sobą" kanji="話し合いません" >
+        <form ref="polite_negative" kana="はなしあいません" translation="nie rozmawiamy ze sobą" kanji="話し合いません" companion_translation="nie rozmawiam">
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie rozmawiają ze sobą" />
             <translation class="plural_non_masculine_personal" value="nie rozmawiają ze sobą" />
@@ -2402,7 +2402,7 @@
             <translation class="neuter" value="nie rozmawia ze sobą" />
           </agreement_translations>
         </form>
-        <form ref="past_plain" kana="はなしあった" translation="rozmawialiśmy ze sobą" kanji="話し合った" >
+        <form ref="past_plain" kana="はなしあった" translation="rozmawialiśmy ze sobą" kanji="話し合った" companion_translation="rozmawiałem">
           <agreement_translations>
             <translation class="plural_masculine_personal" value="rozmawiali ze sobą" />
             <translation class="plural_non_masculine_personal" value="rozmawiały ze sobą" />
@@ -2413,7 +2413,7 @@
             <translation class="neuter" value="rozmawiało ze sobą" />
           </agreement_translations>
         </form>
-        <form ref="past_polite" kana="はなしあいました" translation="rozmawialiśmy ze sobą" kanji="話し合いました" >
+        <form ref="past_polite" kana="はなしあいました" translation="rozmawialiśmy ze sobą" kanji="話し合いました" companion_translation="rozmawiałem">
           <agreement_translations>
             <translation class="plural_masculine_personal" value="rozmawiali ze sobą" />
             <translation class="plural_non_masculine_personal" value="rozmawiały ze sobą" />
@@ -2424,7 +2424,7 @@
             <translation class="neuter" value="rozmawiało ze sobą" />
           </agreement_translations>
         </form>
-        <form ref="past_negative_plain" kana="はなしあわなかった" translation="nie rozmawialiśmy ze sobą" kanji="話し合わなかった" >
+        <form ref="past_negative_plain" kana="はなしあわなかった" translation="nie rozmawialiśmy ze sobą" kanji="話し合わなかった" companion_translation="nie rozmawiałem">
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie rozmawiali ze sobą" />
             <translation class="plural_non_masculine_personal" value="nie rozmawiały ze sobą" />
@@ -2435,7 +2435,7 @@
             <translation class="neuter" value="nie rozmawiało ze sobą" />
           </agreement_translations>
         </form>
-        <form ref="past_negative_polite" kana="はなしあいませんでした" translation="nie rozmawialiśmy ze sobą" kanji="話し合いませんでした" >
+        <form ref="past_negative_polite" kana="はなしあいませんでした" translation="nie rozmawialiśmy ze sobą" kanji="話し合いませんでした" companion_translation="nie rozmawiałem">
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie rozmawiali ze sobą" />
             <translation class="plural_non_masculine_personal" value="nie rozmawiały ze sobą" />
@@ -2446,8 +2446,8 @@
             <translation class="neuter" value="nie rozmawiało ze sobą" />
           </agreement_translations>
         </form>
-        <form ref="te_form" kana="はなしあって" kanji="話し合って" translation="rozmawiając ze sobą" />
-        <form ref="potential" kana="はなしあえる" kanji="話し合える" translation="mogę rozmawiać ze sobą">
+        <form ref="te_form" kana="はなしあって" kanji="話し合って" translation="rozmawiając ze sobą" companion_translation="rozmawiając" />
+        <form ref="potential" kana="はなしあえる" kanji="話し合える" translation="mogę rozmawiać ze sobą" companion_translation="mogę rozmawiać">
           <agreement_translations>
             <translation class="masculine_personal" value="może rozmawiać ze sobą" />
             <translation class="masculine_animate" value="może rozmawiać ze sobą" />
@@ -3415,7 +3415,7 @@
     <word id="ireru" kana="いれる" kanji="入れる" type="ichidan" ending="ru" translation="wkładać">
       <usage>
         <role ref="object" accepts="person animal food drink text media vehicle thing money" government="direct_object" />
-        <role ref="target" accepts="container" nouns="room" />
+        <role ref="target" accepts="container" nouns="room" government_unavailable="true" />
       </usage>
       <forms>
         <form ref="dictionary" kana="いれる" translation="wkładam" kanji="入れる" >
@@ -5471,7 +5471,7 @@
     </word>
     <word id="kotaeru" kana="こたえる" kanji="答える" type="ichidan" ending="ru" translation="odpowiadać">
       <usage>
-        <role ref="target" accepts="person" nouns="email letter" />
+        <role ref="target" accepts="person" nouns="email letter" government_unavailable="true" />
         <role ref="location" />
         <role ref="subject" accepts="person" />
       </usage>
@@ -7164,7 +7164,7 @@
     </word>
     <word id="nareru" kana="なれる" kanji="慣れる" type="ichidan" ending="ru" translation="przyzwyczajać się">
       <usage>
-        <role ref="target" accepts="*" />
+        <role ref="target" accepts="*" government_unavailable="true" />
         <role ref="location" />
       </usage>
       <forms>
@@ -7297,7 +7297,7 @@
     </word>
     <word id="naru" kana="なる" kanji="成る" type="godan" ending="ru" translation="stawać się">
       <usage>
-        <role ref="target" accepts="*" />
+        <role ref="target" accepts="*" government_unavailable="true" />
       </usage>
       <forms>
         <form ref="dictionary" kana="なる" translation="staję się" kanji="成る" >
@@ -8960,7 +8960,7 @@
     <word id="oshieru" kana="おしえる" kanji="教える" type="ichidan" ending="ru" translation="uczyć">
       <usage>
         <role ref="object" accepts="*" government="genitive" />
-        <role ref="target" accepts="person animal" />
+        <role ref="target" accepts="person animal" government_unavailable="true" />
         <role ref="location" />
       </usage>
       <forms>
@@ -9779,7 +9779,7 @@
     </word>
     <word id="sawaru" kana="さわる" kanji="触る" type="godan" ending="ru" translation="dotykać">
       <usage>
-        <role ref="target" accepts="concrete" />
+        <role ref="target" accepts="concrete" government_unavailable="true" />
         <role ref="location" />
       </usage>
       <forms>
@@ -12028,7 +12028,7 @@
     <word id="teishutsusuru" kana="ていしゅつする" kanji="提出する" type="irregular" ending="suru" translation="składać">
       <usage>
         <role ref="object" nouns="book note keikaku" government="direct_object" />
-        <role ref="target" nouns="teacher school" />
+        <role ref="target" nouns="teacher school" government_unavailable="true" />
       </usage>
       <forms>
         <form ref="dictionary" kana="ていしゅつする" translation="składam" kanji="提出する" >
@@ -12313,7 +12313,7 @@
     </word>
     <word id="tomaru" kana="とまる" kanji="止まる" type="godan" ending="ru" translation="zatrzymywać się">
       <usage>
-        <role ref="target" accepts="place" />
+        <role ref="target" accepts="place" government_unavailable="true" />
         <role ref="location" />
       </usage>
       <forms>
@@ -16129,7 +16129,7 @@
     </word>
     <word id="sumu" kana="すむ" kanji="住む" type="godan" ending="mu" translation="mieszkać">
       <usage>
-        <role ref="target" accepts="place" />
+        <role ref="target" accepts="place" government_unavailable="true" />
         <role ref="subject" accepts="person" />
       </usage>
       <forms>
@@ -16702,7 +16702,7 @@
     <word id="kureru" kana="くれる" type="ichidan" ending="ru" translation="dawać mi" kanji="呉れる" romaji="kureru">
       <usage>
         <role ref="object" accepts="food drink text media vehicle thing money" government="direct_object" />
-        <role ref="target" accepts="person" />
+        <role ref="target" accepts="person" government_unavailable="true" />
         <role ref="location" />
       </usage>
       <forms>
