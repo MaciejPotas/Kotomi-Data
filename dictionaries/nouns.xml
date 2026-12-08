@@ -1346,6 +1346,19 @@
       <cases language="pl" nominative="starszy brat" genitive="starszego brata" dative="starszemu bratu" accusative="starszego brata" instrumental="starszym bratem" locative="starszym bracie" vocative="starszy bracie" />
     </word>
     <word id="fukei" kana="ふけい" kanji="父兄" type="noun" category="person" translation="opiekunowie">
+      <counting classes="person">
+        <source_forms language="pl">
+          <form profile="few" cases="nominative vocative" value="opiekunowie" />
+          <form profile="few" cases="genitive accusative" value="opiekunów" />
+          <form profile="few" cases="dative" value="opiekunom" />
+          <form profile="few" cases="instrumental" value="opiekunami" />
+          <form profile="few" cases="locative" value="opiekunach" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="opiekunów" />
+          <form profile="many" cases="dative" value="opiekunom" />
+          <form profile="many" cases="instrumental" value="opiekunami" />
+          <form profile="many" cases="locative" value="opiekunach" />
+        </source_forms>
+      </counting>
       <agreement class="plural_masculine_personal" />
       <cases language="pl" nominative="opiekunowie" genitive="opiekunów" dative="opiekunom" accusative="opiekunów" instrumental="opiekunami" locative="opiekunach" vocative="opiekunowie" />
     </word>

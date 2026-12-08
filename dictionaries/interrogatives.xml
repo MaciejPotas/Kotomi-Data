@@ -152,6 +152,15 @@
         <override classes="plural_masculine_personal" cases="instrumental" value="czyimi" />
       </polish_forms>
     </word>
-    <word id="how_many" kana="なん" kanji="何" romaji="nan" asks_for="count" quantity_symbol="how_many" translation="ile" />
+    <word id="how_many" kana="なん" kanji="何" romaji="nan" asks_for="count" quantity_symbol="how_many" translation="ile">
+      <polish_forms>
+        <common cases="nominative accusative vocative" value="ile" />
+        <common cases="genitive dative locative" value="ilu" />
+        <common cases="instrumental" value="iloma" />
+        <override classes="masculine_personal plural_masculine_personal" cases="nominative accusative vocative" value="ilu" />
+        <override classes="plural_masculine_personal" cases="genitive dative locative" value="ilu" />
+        <override classes="plural_masculine_personal" cases="instrumental" value="iloma" />
+      </polish_forms>
+    </word>
   </words>
 </dictionary>
