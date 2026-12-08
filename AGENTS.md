@@ -2,6 +2,19 @@
 
 - Write every Git commit message in English, including merge and squash commit messages. This is a standing project rule.
 
+## Content change analysis and completeness
+
+- For non-trivial Content work, follow the requirements workflow in the companion Kotomi repository's `docs/DEVELOPMENT.md`. When available, read the matching checkout's guide; if unavailable, report the limitation and follow the local rules below.
+- Establish the intended functional objective and authorized scope. Treat examples and audit findings as investigation starting points, not necessarily the complete scope; do not silently broaden an explicitly bounded correction.
+- Investigate all applicable registered dictionaries and dependent grammar, contexts, patterns, lessons and quiz profiles. For a systematic migration, inventory all applicable entries, including those not currently used by a quiz.
+- Distinguish missing required data, valid optional data, grammatically inapplicable forms and unsupported engine capabilities. Preserve valid IDs, references, translations, semantic categories and Japanese realizations unless a correction is required by the task. Review generated morphological suggestions before accepting them.
+- Verify actual engine consumption of affected Content where applicable, not only XML validity or the presence of individual fields. Use separate production diagnostics, not production-dependent unit tests. Run full project validation before project-save writes as required by the companion Kotomi instructions.
+- For systematic migrations, report the actual inventory, reviewed and changed entries, justified exclusions, remaining gaps, and verification coverage. Distinguish lexical-field checks from sentence-generation evidence.
+- Assess application compatibility, Content revision, manifests, references and coordinated repository changes where applicable. Keep historical audit records and document follow-up verification separately.
+- Scale the depth of investigation to complexity and risk. Clearly distinguish verified behavior, assumptions, unsupported areas and pending checks.
+
+## Test and Content rules
+
 - New tests must use bounded, versioned fixtures. Never load, copy or regenerate fixtures from production vocabulary during tests.
 - Any new exception reading shipped Content requires an explicit PR rationale: the production invariant being checked, why a fixture cannot check it, the exact files needed, and the expected cost as Content grows. Merely naming a lesson or calling a check a data audit is not a justification.
 - Register approved exceptions by exact test ID. A marker alone never grants production access. Keep release-metadata checks separate from lexical-content access.
