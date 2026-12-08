@@ -135,12 +135,16 @@ class FormAuditTests(unittest.TestCase):
         self.assertEqual(report['dictionaries']['sample']['incomplete'], 1)
 
     def test_contextual_translation_is_not_a_missing_data_error(self):
-        self.word.forms['past_plain'] = self.form('かいた', '', target_translation='napisałem')
-        report = audit_project(self.project)
-        self.assertEqual(report['warnings'], 0)
-        self.assertEqual(report['dictionaries']['sample']['complete'], 1)
-        self.assertIn('past_plain', report['inventory']['sample/fixture']['contextual_translations'])
-        self.assertIn('unverified', report['findings'][0]['message'])
+        for field in ('target_translation', 'companion_translation'):
+            with self.subTest(field=field):
+                form = self.form('かいた', '')
+                setattr(form, field, 'napisałem')
+                self.word.forms['past_plain'] = form
+                report = audit_project(self.project)
+                self.assertEqual(report['warnings'], 0)
+                self.assertEqual(report['dictionaries']['sample']['complete'], 1)
+                self.assertIn('past_plain', report['inventory']['sample/fixture']['contextual_translations'])
+                self.assertIn('unverified', report['findings'][0]['message'])
 
     def test_unknown_conjugation_difference_needs_review_not_missing_data(self):
         self.word.forms['past_plain'] = self.form('ちがう', 'napisałem')

@@ -129,8 +129,12 @@ def audit_project(project, dictionary=None, *, word_validator=None):
                 value = getattr(word, 'number_value' if field == 'value' else field, '')
                 if value is None or isinstance(value, str) and not value.strip():
                     add('ERROR', key, identifier, f'Missing required field: {field}')
+            contextual_translations = []
             for name, form in sorted(word.forms.items()):
-                if not form.translation.strip() and not (form.target_translation or form.agreement_translations):
+                if (form.target_translation or getattr(form, 'companion_translation', '')
+                        or form.agreement_translations):
+                    contextual_translations.append(name)
+                elif not form.translation.strip():
                     add('WARNING', key, identifier, f'Missing explicit form translation: {name}; no general or contextual translation is stored')
             generated = {}
             missing = sorted(set(catalog) - set(word.forms))
@@ -140,8 +144,7 @@ def audit_project(project, dictionary=None, *, word_validator=None):
                 schema=schema, explicit_forms=sorted(word.forms),
                 absent_catalog_forms=missing,
                 roles=sorted(word.usage),
-                contextual_translations=sorted(name for name, form in word.forms.items()
-                                                if form.target_translation or form.agreement_translations),
+                contextual_translations=contextual_translations,
             )
             if schema == 'noun':
                 for case in project.instruction_language.capabilities.cases:

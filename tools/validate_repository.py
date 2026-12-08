@@ -73,6 +73,7 @@ WORD_FORM_ATTRIBUTES = {
     "ref",
     "translation",
     "target_translation",
+    "companion_translation",
     "kana",
     "kanji",
     "romaji",
@@ -85,11 +86,12 @@ def unexpected_word_form_attributes(attributes: object) -> set[str]:
 
 
 def validate_target_translation(schema: str, form: ET.Element) -> None:
-    """Validate the optional form-local contextual gloss without lexical ID rules."""
-    if "target_translation" in form.attrib and (
-        schema != "verb" or not form.get("target_translation", "").strip()
-    ):
-        raise AssertionError("target_translation requires a verb and a nonempty value")
+    """Validate optional form-local contextual glosses without lexical ID rules."""
+    for attribute in ("target_translation", "companion_translation"):
+        if attribute in form.attrib and (
+            schema != "verb" or not form.get(attribute, "").strip()
+        ):
+            raise AssertionError(f"{attribute} requires a verb and a nonempty value")
 
 
 def load_json(path: Path) -> dict[str, object]:
@@ -227,6 +229,17 @@ def validate_content_grammar_boundary() -> None:
             for word in root.findall("./words/word"):
                 if not all(word.get(key) for key in ("id", "translation", "kana")):
                     raise AssertionError(f"{path}: words must contain complete lexical data")
+                if "companion_translation" in word.attrib and (
+                    root.get("schema") != "verb" or not word.get("companion_translation", "").strip()
+                ):
+                    raise AssertionError(f"{path}: companion_translation requires a verb and a nonempty value")
+                for role in word.findall("./usage/role"):
+                    unavailable = role.get("government_unavailable")
+                    if unavailable is not None and (
+                        unavailable != "true" or role.get("government", "").strip()
+                        or root.get("schema") != "verb"
+                    ):
+                        raise AssertionError(f"{path}: government_unavailable requires a verb role without a frame")
                 for form in word.findall("./forms/form"):
                     validate_target_translation(root.get("schema", ""), form)
                     if not form.get("ref") or unexpected_word_form_attributes(form.attrib):

@@ -11,13 +11,15 @@ class TargetTranslationTests(unittest.TestCase):
     def test_legacy_and_optional_gloss(self):
         for schema,xml in [('verb','<form ref="dictionary"/>'),
                            ('adjective','<form ref="dictionary"/>'),
-                           ('verb','<form ref="dictionary" translation="pożyczam od kogoś" target_translation="pożyczam"/>')]:
+                           ('verb','<form ref="dictionary" translation="pożyczam od kogoś" target_translation="pożyczam"/>'),
+                           ('verb','<form ref="dictionary" translation="gramy razem" companion_translation="gram"/>')]:
             form=ET.fromstring(xml)
             self.assertEqual(unexpected_word_form_attributes(form.attrib),set())
             validate_target_translation(schema,form)
 
     def test_bad_schema_or_empty_gloss(self):
-        for schema,value in [('verb',''),('verb','  '),('adjective','pożyczam'),('noun','pożyczam')]:
-            with self.subTest(schema=schema,value=value):
-                with self.assertRaisesRegex(AssertionError,'target_translation'):
-                    validate_target_translation(schema,ET.Element('form',target_translation=value))
+        for attribute in ("target_translation", "companion_translation"):
+            for schema, value in [("verb", ""), ("verb", "  "), ("adjective", "gram"), ("noun", "gram")]:
+                with self.subTest(attribute=attribute, schema=schema, value=value):
+                    with self.assertRaisesRegex(AssertionError, attribute):
+                        validate_target_translation(schema, ET.Element("form", {attribute: value}))
