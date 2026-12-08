@@ -1,5 +1,7 @@
 # C3.2: uniwersalny target i polska rekcja
 
+> Raport historyczny. Od Content 76 obowiązuje [format tłumaczeń kontekstowych](contextual_translations.md).
+
 ## Jawne wyłączenia rekcji i towarzysz w Content 75
 
 `government_unavailable="true"` na deklaracji roli wyłącza ją z konstrukcji wymagających polskiej rekcji, również podczas wstępnej selekcji audytu. Rola nadal może określać zgodność znaczeniową bez polskiej frazy rekcyjnej. Atrybut dokumentuje dziesięć decyzji oznaczonych niżej jako „poza”. Brak obu atrybutów, `government` i `government_unavailable`, pozostaje zgłaszany, gdy wzorzec wymaga ramki.

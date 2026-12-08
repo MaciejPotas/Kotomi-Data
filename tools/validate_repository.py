@@ -4,6 +4,7 @@ import hashlib
 import re
 import json
 from pathlib import Path
+from itertools import combinations
 from urllib.parse import parse_qs, urlsplit
 import xml.etree.ElementTree as ET
 
@@ -72,8 +73,6 @@ ROOT_XML_FILES = {"quiz_project.xml"}
 WORD_FORM_ATTRIBUTES = {
     "ref",
     "translation",
-    "target_translation",
-    "companion_translation",
     "kana",
     "kanji",
     "romaji",
@@ -85,13 +84,41 @@ def unexpected_word_form_attributes(attributes: object) -> set[str]:
     return set(attributes) - WORD_FORM_ATTRIBUTES
 
 
-def validate_target_translation(schema: str, form: ET.Element) -> None:
-    """Validate optional form-local contextual glosses without lexical ID rules."""
-    for attribute in ("target_translation", "companion_translation"):
-        if attribute in form.attrib and (
-            schema != "verb" or not form.get(attribute, "").strip()
-        ):
-            raise AssertionError(f"{attribute} requires a verb and a nonempty value")
+def validate_contextual_translations(schema: str, parent: ET.Element) -> None:
+    """Check the published XML shape. Kotomi validates grammar references."""
+    sections = parent.findall("contextual_translations")
+    if not sections:
+        return
+    if (schema != "verb" or len(sections) != 1 or sections[0].attrib
+            or not len(sections[0]) or (sections[0].text or "").strip()):
+        raise AssertionError("Invalid contextual_translations section")
+    role_sets = set()
+    for item in sections[0]:
+        names = item.get("roles", "").split()
+        roles = frozenset(names)
+        value = item.get("value", "").strip()
+        if (item.tag != "translation" or set(item.attrib) - {"roles", "value"}
+                or len(roles) != len(names) or not roles or roles in role_sets
+                or (item.text or "").strip() or (item.tail or "").strip()
+                or ("value" in item.attrib and not value) or (not value and not len(item))):
+            raise AssertionError("Invalid contextual translation")
+        role_sets.add(roles)
+        if len(item):
+            agreement = item[0]
+            if (parent.tag != "form" or len(item) != 1 or agreement.tag != "agreement_translations"
+                    or agreement.attrib or not len(agreement) or (agreement.text or "").strip()):
+                raise AssertionError("Invalid contextual agreement_translations section")
+            classes = set()
+            for entry in agreement:
+                key = entry.get("class", "").strip()
+                if (entry.tag != "translation" or set(entry.attrib) != {"class", "value"}
+                        or not key or key in classes or not entry.get("value", "").strip() or len(entry)
+                        or (entry.text or "").strip() or (entry.tail or "").strip()):
+                    raise AssertionError("Invalid contextual agreement translation")
+                classes.add(key)
+    if any(len(left) == len(right) and left | right not in role_sets
+           for left, right in combinations(role_sets, 2)):
+        raise AssertionError("Conflicting contextual translations require a combined variant")
 
 
 def load_json(path: Path) -> dict[str, object]:
@@ -229,10 +256,9 @@ def validate_content_grammar_boundary() -> None:
             for word in root.findall("./words/word"):
                 if not all(word.get(key) for key in ("id", "translation", "kana")):
                     raise AssertionError(f"{path}: words must contain complete lexical data")
-                if "companion_translation" in word.attrib and (
-                    root.get("schema") != "verb" or not word.get("companion_translation", "").strip()
-                ):
-                    raise AssertionError(f"{path}: companion_translation requires a verb and a nonempty value")
+                if {"target_translation", "companion_translation"} & word.attrib.keys():
+                    raise AssertionError(f"{path}: migrate legacy translations to contextual_translations")
+                validate_contextual_translations(root.get("schema", ""), word)
                 for role in word.findall("./usage/role"):
                     unavailable = role.get("government_unavailable")
                     if unavailable is not None and (
@@ -241,7 +267,7 @@ def validate_content_grammar_boundary() -> None:
                     ):
                         raise AssertionError(f"{path}: government_unavailable requires a verb role without a frame")
                 for form in word.findall("./forms/form"):
-                    validate_target_translation(root.get("schema", ""), form)
+                    validate_contextual_translations(root.get("schema", ""), form)
                     if not form.get("ref") or unexpected_word_form_attributes(form.attrib):
                         raise AssertionError(f"{path}: forms must reference a Kotomi grammar ID")
         if root.tag == "quiz_project":
@@ -786,9 +812,11 @@ def validate_content_manifest() -> None:
             "Content manifest revision must match content_revision.json"
         )
 
-    expected_format = 3 if revision_number >= 64 else (2 if revision_number >= 63 else 1)
+    expected_format = 4 if revision_number >= 76 else (3 if revision_number >= 64 else (2 if revision_number >= 63 else 1))
     if type(manifest.get("format")) is not int or manifest["format"] != expected_format:
-        raise AssertionError("Content 63 requires format 2; Content 64+ requires format 3 to reject legacy clients")
+        raise AssertionError("Content 63 requires format 2, 64 to 75 require format 3 and 76+ require format 4")
+    if expected_format == 4 and manifest.get("min_app_version") != "1.1.16":
+        raise AssertionError("Content manifest format 4 requires Kotomi 1.1.16 or newer")
 
     entries = manifest.get("files")
     if not isinstance(entries, list):

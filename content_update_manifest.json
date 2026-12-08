@@ -1,11 +1,12 @@
 {
-  "format": 3,
-  "revision": 75,
+  "format": 4,
+  "revision": 76,
+  "min_app_version": "1.1.16",
   "files": [
     {
       "path": "data/content_revision.json",
-      "sha256": "50cc05e6e6f7aa04abc73b0a956e48424e1a15377c68410c1dfcd94ee92b61d4",
-      "url": "content_revision.json?kotomi_sha256=50cc05e6e6f7aa04abc73b0a956e48424e1a15377c68410c1dfcd94ee92b61d4"
+      "sha256": "a02dee75725706ccac72e80566c386c7f4678799ad887ccc76b759d12322c8ba",
+      "url": "content_revision.json?kotomi_sha256=a02dee75725706ccac72e80566c386c7f4678799ad887ccc76b759d12322c8ba"
     },
     {
       "path": "data/dictionaries/adjectives.xml",
@@ -59,8 +60,8 @@
     },
     {
       "path": "data/dictionaries/verbs.xml",
-      "sha256": "d7ccde64ec5032d17085fca5cfdbe8efb0fb3d86365c1d9f1c496b8e3037bfd0",
-      "url": "dictionaries/verbs.xml?kotomi_sha256=d7ccde64ec5032d17085fca5cfdbe8efb0fb3d86365c1d9f1c496b8e3037bfd0"
+      "sha256": "a804f47c00fec9c3c5919e2078cefa354b967600c8c4b6390ea4ca98606fd817",
+      "url": "dictionaries/verbs.xml?kotomi_sha256=a804f47c00fec9c3c5919e2078cefa354b967600c8c4b6390ea4ca98606fd817"
     },
     {
       "path": "data/grammar/categories.xml",

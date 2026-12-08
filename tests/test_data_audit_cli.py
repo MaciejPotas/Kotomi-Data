@@ -78,7 +78,7 @@ class FormAuditTests(unittest.TestCase):
 
     @staticmethod
     def form(kana, translation, **kwargs):
-        return NS(kana=kana, translation=translation, target_translation=kwargs.get('target_translation', ''),
+        return NS(kana=kana, translation=translation, contextual_translations=kwargs.get('contextual_translations', {}),
                   agreement_translations=kwargs.get('agreement_translations', {}))
 
     def test_complete_verb_with_noun_exception_is_still_complete(self):
@@ -135,10 +135,9 @@ class FormAuditTests(unittest.TestCase):
         self.assertEqual(report['dictionaries']['sample']['incomplete'], 1)
 
     def test_contextual_translation_is_not_a_missing_data_error(self):
-        for field in ('target_translation', 'companion_translation'):
-            with self.subTest(field=field):
-                form = self.form('かいた', '')
-                setattr(form, field, 'napisałem')
+        for role in ('object', 'companion'):
+            with self.subTest(role=role):
+                form = self.form('かいた', '', contextual_translations={frozenset({role}): 'napisałem'})
                 self.word.forms['past_plain'] = form
                 report = audit_project(self.project)
                 self.assertEqual(report['warnings'], 0)

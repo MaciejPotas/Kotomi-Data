@@ -46,7 +46,7 @@ validity belong to solver diagnostics. Studio lists fixed forms too;
 `eligible_form_names` restricts dynamic quiz forms, not a mandatory inventory
 for every verb.
 
-When `target_translation` or `agreement_translations` exists without a general
+When `contextual_translations` or `agreement_translations` exists without a general
 gloss, INFO states that other contexts remain unverified. A form with no
 translation gets a completeness-affecting WARNING. The auditor never generates
 translations. Parser failure exits 1 and explicitly reports an interrupted scan.

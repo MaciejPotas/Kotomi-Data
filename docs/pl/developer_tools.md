@@ -48,7 +48,7 @@ dziedziczenie form i pełną poprawność kontekstu sprawdza diagnostyka solvera
 Lista Studio pokazuje także formy stałe; `eligible_form_names` ogranicza dynamiczne
 formy quizu, nie definiuje obowiązkowej listy form każdego czasownika.
 
-Brak ogólnej translacji przy dostępnych `target_translation` lub
+Brak ogólnej translacji przy dostępnych `contextual_translations` lub
 `agreement_translations` daje INFO o niezweryfikowanym pokryciu innych kontekstów.
 Bez żadnego tłumaczenia formy audyt zgłasza WARNING wpływające na kompletność.
 Audyt nie generuje tłumaczeń. Błąd parsera daje kod 1 i informację o przerwanym
