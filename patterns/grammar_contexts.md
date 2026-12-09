@@ -170,6 +170,11 @@ are Unsupported. Structural errors propagate. Preview, explanations, bound
 rendering, enumeration, statistics, preflight and quiz generation share that
 plan. MRV, bounded search caches, ChoiceScope and lazy numeric ranges remain.
 
+The two monthly frequency patterns use the fixed expression `ikkagetsu_ni`
+for “per month”. Its authored forms are `いっかげつに` and `一か月に`.
+The shared answer-script preference combines that spelling with the symbolic
+or numeric realization of the counter `回`.
+
 The declarative count-question rule allows present/past affirmative forms only.
 Negative questions are outside this stage. Forced negative bindings fail in
 bound rendering and `render_answer_with_forms`, too. Other question intents and

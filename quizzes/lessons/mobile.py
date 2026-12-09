@@ -24,6 +24,8 @@ if str(INSTALL_ROOT) not in sys.path:
 from apps.lessons.logic import *
 from kotomi.application.instruction_languages import configure_quiz_controller, load_instruction_runtime
 from kotomi.application.settings_xml import settings_path
+from kotomi.core.generation.answers import ANSWER_SCRIPTS, displayed_answer
+from kotomi.core.quiz import PREFERRED_JAPANESE_ANSWER
 from kotomi.application.paths import FONTS_DIR
 from platforms.mobile.identity import (
     app_icon_png_path,
@@ -801,6 +803,14 @@ def create_app_class():
                 height=dp(48),
             )
             settings_content.add_widget(self.answer)
+            self.answer_script_labels = {script: ui_text(f"quiz.answer_script.{script}", script.title())
+                                         for script in ANSWER_SCRIPTS}
+            settings_content.add_widget(AppLabel(text=ui_text("quiz.answer_display_script")))
+            self.answer_script = AppSpinner(
+                values=tuple(self.answer_script_labels.values()),
+                font_name=POLISH_FONT, size_hint_y=None, height=dp(48),
+            )
+            settings_content.add_widget(self.answer_script)
             flip = AppButton(text=ui_text("settings.reverse", ""))
             flip.bind(on_release=lambda *_: self.flip())
             settings_content.add_widget(flip)
@@ -838,6 +848,7 @@ def create_app_class():
             settings = self.kotomi.settings
             self.asked.text = field_label(settings.asked_field)
             self.answer.text = field_label(settings.answer_field)
+            self.answer_script.text = self.answer_script_labels[settings.answer_display_script]
             self.target.text = str(settings.required_correct_answers)
 
         def flip(self) -> None:
@@ -850,6 +861,9 @@ def create_app_class():
                 settings = copy.deepcopy(self.kotomi.settings)
                 settings.asked_field = field_from_label(self.asked.text)
                 settings.answer_field = field_from_label(self.answer.text)
+                settings.answer_display_script = next(
+                    script for script, label in self.answer_script_labels.items() if label == self.answer_script.text
+                )
                 settings.required_correct_answers = int(self.target.text)
                 settings.validate()
             except (TypeError, ValueError) as exception:
@@ -987,17 +1001,30 @@ def create_app_class():
                 else ui_text("quiz.choice", "")
             )
             self.title.text = label + "\n" + self.kotomi.current_lesson().path
-            self.asked.text = field_label(self.kotomi.settings.asked_field)
-            self.answer.text = field_label(self.kotomi.settings.answer_field)
+            asked, answer = self.kotomi.settings.lesson_quiz_direction(self.kotomi.basic_mode)
+            answer_fields = list(FIELD_LABELS)
+            if self.kotomi.basic_mode == "choice":
+                answer_fields.append(PREFERRED_JAPANESE_ANSWER)
+            self.answer.values = [field_label(field) for field in answer_fields]
+            self.asked.text = field_label(asked)
+            self.answer.text = field_label(answer)
             self.refresh_count()
+
+        def _direction(self) -> tuple[str, str]:
+            if self.kotomi.basic_mode == "choice" and self.answer.text == field_label(PREFERRED_JAPANESE_ANSWER):
+                return "translation", PREFERRED_JAPANESE_ANSWER
+            return field_from_label(self.asked.text), field_from_label(self.answer.text)
 
         def refresh_count(self) -> None:
             try:
+                asked, answer = self._direction()
+                self.asked.disabled = answer == PREFERRED_JAPANESE_ANSWER
+                if self.asked.disabled and self.asked.text != field_label(asked):
+                    self.asked.text = field_label(asked)
                 count = eligible_count(
                     self.kotomi.catalog,
                     self.kotomi.current_lesson(),
-                    field_from_label(self.asked.text),
-                    field_from_label(self.answer.text),
+                    asked, answer,
                 )
                 self.count.text = ui_text(
                     "mobile.available_words",
@@ -1008,27 +1035,27 @@ def create_app_class():
                 self.count.text = mobile_error_text(self, exception)
 
         def start(self) -> None:
-            asked = field_from_label(self.asked.text)
-            answer = field_from_label(self.answer.text)
+            asked, answer = self._direction()
+            choice = self.kotomi.basic_mode == "choice"
             try:
                 updated = copy.deepcopy(self.kotomi.settings)
-                updated.asked_field = asked
-                updated.answer_field = answer
+                if choice:
+                    updated.choice_uses_preferred_script = answer == PREFERRED_JAPANESE_ANSWER
+                if answer != PREFERRED_JAPANESE_ANSWER:
+                    updated.asked_field = asked
+                    updated.answer_field = answer
                 updated.validate()
                 self.kotomi.settings = updated
                 self.kotomi.settings_store.save(updated.to_dict())
-                factory = (
-                    build_written_questions
-                    if self.kotomi.basic_mode == "written"
-                    else build_choice_questions
-                )
+                factory = build_choice_questions if choice else build_written_questions
+                options = {"answer_display_script": updated.answer_display_script} if choice else {}
                 catalog = self.kotomi.catalog
                 lesson = self.kotomi.current_lesson()
                 title = self.title.text
                 run_preparation(
                     self, ui_text("quiz.loading_title", ""),
                     ui_text("quiz.loading_message", "", title=title),
-                    lambda: factory(catalog, lesson, asked, answer),
+                    lambda: factory(catalog, lesson, asked, answer, **options),
                     lambda questions: self.kotomi.start_quiz(questions, title),
                     lambda error: self.show_error(mobile_error_text(self, error)),
                     font_name=MOBILE_FONT,
@@ -2047,7 +2074,7 @@ def create_app_class():
                 or self.correct_result_label is None
             ):
                 return
-            expected = question.expected_answer
+            expected = displayed_answer(question, self.kotomi.settings.answer_display_script)
             if self.current_mode == "written":
                 placeholder = self.answer_placeholder_text()
                 correct_markup = (

@@ -170,6 +170,11 @@ komplet wyborów bez wymaganych form daje `Unsupported`. Błąd struktury
 pozostaje błędem konfiguracji. Wyjaśnienia, preview, enumeracja, statystyki,
 preflight, quiz i bound rendering korzystają ze wspólnego planu.
 
+Oba wzorce częstotliwości miesięcznej używają stałego wyrażenia
+`ikkagetsu_ni` w znaczeniu „w miesiącu”. Zapisane formy to `いっかげつに`
+i `一か月に`. Wspólna preferencja zapisu odpowiedzi łączy tę formę
+z pytajną lub liczbową realizacją klasyfikatora `回`.
+
 Reguła `asks_for="count"` dopuszcza present/past i wyłącznie affirmative.
 Nie obsługujemy pytań „Ile nie ma…” ani „Ile nie było…”. Wymuszona negacja
 jest odrzucana także przez bound rendering i `render_answer_with_forms`.

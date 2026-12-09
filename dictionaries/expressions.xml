@@ -3,5 +3,6 @@
   <words>
     <word id="shikata_ga_nai" kana="しかたがない" kanji="仕方がない" translation="nic nie da się zrobić" />
     <word id="shouganai" kana="しょうがない" translation="nic nie poradzisz (potocznie)" />
+    <word id="ikkagetsu_ni" kana="いっかげつに" kanji="一か月に" translation="w miesiącu" />
   </words>
 </dictionary>
