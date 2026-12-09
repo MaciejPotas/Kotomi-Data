@@ -1,12 +1,12 @@
 {
   "format": 4,
-  "revision": 76,
+  "revision": 77,
   "min_app_version": "1.1.16",
   "files": [
     {
       "path": "data/content_revision.json",
-      "sha256": "a02dee75725706ccac72e80566c386c7f4678799ad887ccc76b759d12322c8ba",
-      "url": "content_revision.json?kotomi_sha256=a02dee75725706ccac72e80566c386c7f4678799ad887ccc76b759d12322c8ba"
+      "sha256": "eb72cc9dc4c10f83108c9b2d4b8851517e6f71c77309d17954c646c57024fb18",
+      "url": "content_revision.json?kotomi_sha256=eb72cc9dc4c10f83108c9b2d4b8851517e6f71c77309d17954c646c57024fb18"
     },
     {
       "path": "data/dictionaries/adjectives.xml",
@@ -40,8 +40,8 @@
     },
     {
       "path": "data/dictionaries/expressions.xml",
-      "sha256": "8919fb3be5dcdd5555d722759c28423148a274f791822b2fab6c6be4026e8beb",
-      "url": "dictionaries/expressions.xml?kotomi_sha256=8919fb3be5dcdd5555d722759c28423148a274f791822b2fab6c6be4026e8beb"
+      "sha256": "a94ac3be55e97c956f4e5981191a928d3f3dc7f50e7cb41eb2e9805b08d909f9",
+      "url": "dictionaries/expressions.xml?kotomi_sha256=a94ac3be55e97c956f4e5981191a928d3f3dc7f50e7cb41eb2e9805b08d909f9"
     },
     {
       "path": "data/dictionaries/interrogatives.xml",
@@ -85,8 +85,8 @@
     },
     {
       "path": "data/patterns/sentence_maps.xml",
-      "sha256": "965aa9143c6a82528663be4e3cd2e5ae0fbbf94ab103a4136f2af476c0a6548a",
-      "url": "patterns/sentence_maps.xml?kotomi_sha256=965aa9143c6a82528663be4e3cd2e5ae0fbbf94ab103a4136f2af476c0a6548a"
+      "sha256": "ad1dbb4ff07128cea84142af6cd6855c15208f2c6c8fd773114b9f7bb750e999",
+      "url": "patterns/sentence_maps.xml?kotomi_sha256=ad1dbb4ff07128cea84142af6cd6855c15208f2c6c8fd773114b9f7bb750e999"
     },
     {
       "path": "data/patterns/sentence_quizzes.xml",

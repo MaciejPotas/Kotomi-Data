@@ -11,6 +11,7 @@ from kotomi.application.quiz_hints import QuizVocabularyHint, selected_vocabular
 
 from kotomi.core.generation.progress import progress_step
 from kotomi.core.generation.cancellation import check_cancelled
+from kotomi.core.generation.answers import AnswerSpellings, DEFAULT_ANSWER_SCRIPT, answer_script
 
 from dataclasses import asdict, dataclass, field, replace
 import os
@@ -189,6 +190,7 @@ class GrammarQuizSettings:
     font_scale: float = 1.0
     mobile_button_font_scale: float = 1.0
     mobile_button_scale: float = DEFAULT_MOBILE_BUTTON_SCALE
+    answer_display_script: str = DEFAULT_ANSWER_SCRIPT
 
     def __post_init__(self) -> None:
         supported = getattr(type(self), "supported_patterns", SUPPORTED_PATTERNS)
@@ -214,6 +216,7 @@ class GrammarQuizSettings:
                 if str(value) in defaults.enabled_patterns
             ],
             word_filter=str(values.get("word_filter", defaults.word_filter)),
+            answer_display_script=answer_script(values.get("answer_display_script")),
             quick_filter_states=dict(values.get("quick_filter_states", {})),
             quick_filter_migration_error=str(values.get("quick_filter_migration_error", "")),
             polite_to_plain=bool(values.get("polite_to_plain", True)),
@@ -365,6 +368,7 @@ class GrammarQuestion:
     context_kana: str = ""
     vocabulary_hints: tuple[QuizVocabularyHint, ...] | None = None
     _history_key: tuple[str, str] | None = field(default=None, repr=False, compare=False)
+    answer_spellings: AnswerSpellings | None = None
 
 
 def _safe_float(value: object, default: float) -> float:
@@ -1159,6 +1163,7 @@ class GrammarQuizEngine:
             bindings=bindings,
             context_translation=context_translation,
             context_kana=context_kana,
+            answer_spellings=self.shared_engine.answer_spellings(preview, word_chains=chains),
         )
 
     def _remaining_questions(self, settings, combination, rules):
