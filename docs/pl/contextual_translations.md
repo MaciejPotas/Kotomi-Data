@@ -13,7 +13,7 @@ Sprawdzono wszystkie zarejestrowane słowniki na bazie `c6a9c86`. Przed zmianą 
 
 Osiem zwykłych form to `dictionary`, `polite_nonpast`, `plain_negative`, `polite_negative`, `past_plain`, `past_polite`, `past_negative_plain` i `past_negative_polite`. W `tara` formy `kariru`, `kasu` i `ageru_give` oddają warunek dotyczący konkretnej czynności („jeśli pożyczę”, „jeśli dam”). Formom `passive` i `causative` tych trzech czasowników nie przypisano aktywnego wariantu argumentu. Zmiana strony może zmienić funkcję uczestnika, a opublikowany wzorzec z `target` korzysta z ośmiu zwykłych form.
 
-Warianty zawierają pełny polski tekst. Dodawanie wariantu dla istniejącej roli odbywa się w słowniku lub przez Studio, zgodnie z kontraktem Kotomi opisanym w `docs/contextual_translations.md`. Dwie równorzędne kombinacje ról wymagają wspólnego, bardziej szczegółowego wariantu.
+Warianty zawierają pełny polski tekst. Dodawanie wariantu dla istniejącej roli odbywa się w słowniku lub przez Studio, zgodnie z kontraktem Kotomi opisanym w `docs/contextual_translations.md`. Sprzeczne wartości pola w równorzędnych kombinacjach wymagają bardziej szczegółowego wariantu.
 
 ## Przykłady z silnika
 
@@ -35,3 +35,13 @@ Oddzielny audyt `pattern_realization_audit.py` przeskanował 114 konstrukcji dla
 Content 76 używa manifestu 4 i wymaga Kotomi 1.1.16 lub nowszego na Desktop i Mobile. Starszy klient odrzuca ten format przed pobraniem plików. Kompatybilna aplikacja nadal wczytuje poprzedni Content. Dwa PR zachowują kolejność integracji Kotomi-Data, następnie Kotomi z aktualnym wskaźnikiem `data`. Przed udostępnieniem aktualizacji użytkownikom przygotuj zgodną aplikację na obu platformach.
 
 Znaczenie i przykład konstrukcji 話し合う zweryfikowano w [słowniku Kenkyūsha](https://dl.kenkyusha.co.jp/info/mihon_hoka/7674-5024-fukugoudoushi-B5.pdf#page=2). Dobór „z” i „ze” sprawdzono w [Poradni Językowej UŁ](https://www.poradnia-jezykowa.uni.lodz.pl/szczegoly/ze).
+
+## Ponowny audyt po review
+
+Przejrzano te same 60 form oraz 125 haseł w słowniku czasowników pod kątem tłumaczeń z wpisanym na stałe uczestnikiem. W zwykłych, modalnych i warunkowych formach, które zachowują rolę strony czynnej, jedynymi potwierdzonymi przypadkami były cztery wcześniej zmigrowane czasowniki. Zmieniono formę `tara` czasownika `hanashiau` na „jeśli porozmawiamy ze sobą” i pełne warianty z jawnym rozmówcą. Hasło `how_many` otrzymało formy dopełniaczowe „ile” i „ilu” dla jawnego `agree:@...`, z własnymi wartościami dla klas męskoosobowych. Opublikowane wzorce nie zostały rozszerzone o przykłady akceptacyjne.
+
+Siedem form bez wariantu sprawdzono według funkcji argumentu. Bierne `hanashiau` opisuje omawiany temat i nie zawiera w tłumaczeniu domyślnego rozmówcy. Bierne i kauzatywne `kariru`, `kasu` i `ageru_give` mają inną relację uczestników albo odrębny podmiot powodujący czynność. Opublikowany wzorzec z `target` nie używa tych form. Określenie źródła lub odbiorcy w nowym wzorcu biernym wymaga świadomej decyzji o jego roli.
+
+Warianty o tej samej szczegółowości mogą współdzielić identyczne wartości i uzupełniające się klasy. Sprzeczne wartości tego samego pola wymagają dokładniejszego wariantu. Brak wartości po aktywacji kontekstu zgłasza brak danych. `fallback="base"` stanowi jawną zgodę na zwykłą realizację brakującego pola.
+
+Dodatkowe wzorce diagnostyczne potwierdziły wszystkie 12 zdań akceptacyjnych w podglądzie i renderowaniu z ustalonymi wiązaniami. Rzeczowniki ‘tata’ i ‘przyjaciele’ w liczbie mnogiej były lokalnymi fixture diagnostycznymi. Zweryfikowane wyjścia obejmują „Ilu przyjaciół rozmawia z nauczycielem?” i „Komu mama dała książkę?”.

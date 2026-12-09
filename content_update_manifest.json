@@ -45,8 +45,8 @@
     },
     {
       "path": "data/dictionaries/interrogatives.xml",
-      "sha256": "d7b9286762a7acc80689f1aeb6b040f7b0f658dd2741e8981ca77baaaf5d0d7f",
-      "url": "dictionaries/interrogatives.xml?kotomi_sha256=d7b9286762a7acc80689f1aeb6b040f7b0f658dd2741e8981ca77baaaf5d0d7f"
+      "sha256": "c81faf15f4154c4d4b5a962a6cbb2e9eb23096441d3a1588a5dac04bb95f043a",
+      "url": "dictionaries/interrogatives.xml?kotomi_sha256=c81faf15f4154c4d4b5a962a6cbb2e9eb23096441d3a1588a5dac04bb95f043a"
     },
     {
       "path": "data/dictionaries/nouns.xml",
@@ -60,8 +60,8 @@
     },
     {
       "path": "data/dictionaries/verbs.xml",
-      "sha256": "a804f47c00fec9c3c5919e2078cefa354b967600c8c4b6390ea4ca98606fd817",
-      "url": "dictionaries/verbs.xml?kotomi_sha256=a804f47c00fec9c3c5919e2078cefa354b967600c8c4b6390ea4ca98606fd817"
+      "sha256": "e3f2b1ab5d0ccb8c13bfcbfa9dfc7f9e98ad43ee8cccc57587d4cc86577787b7",
+      "url": "dictionaries/verbs.xml?kotomi_sha256=e3f2b1ab5d0ccb8c13bfcbfa9dfc7f9e98ad43ee8cccc57587d4cc86577787b7"
     },
     {
       "path": "data/grammar/categories.xml",

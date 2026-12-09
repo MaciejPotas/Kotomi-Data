@@ -92,33 +92,42 @@ def validate_contextual_translations(schema: str, parent: ET.Element) -> None:
     if (schema != "verb" or len(sections) != 1 or sections[0].attrib
             or not len(sections[0]) or (sections[0].text or "").strip()):
         raise AssertionError("Invalid contextual_translations section")
-    role_sets = set()
+    role_values = {}
     for item in sections[0]:
         names = item.get("roles", "").split()
         roles = frozenset(names)
         value = item.get("value", "").strip()
-        if (item.tag != "translation" or set(item.attrib) - {"roles", "value"}
-                or len(roles) != len(names) or not roles or roles in role_sets
+        fallback = item.get("fallback")
+        if (item.tag != "translation" or set(item.attrib) - {"roles", "value", "fallback"}
+                or len(roles) != len(names) or not roles or roles in role_values
                 or (item.text or "").strip() or (item.tail or "").strip()
-                or ("value" in item.attrib and not value) or (not value and not len(item))):
+                or fallback not in (None, "base")
+                or ("value" in item.attrib and not value) or (not value and not len(item) and fallback is None)):
             raise AssertionError("Invalid contextual translation")
-        role_sets.add(roles)
+        values = {"": value} if value else {}
+        role_values[roles] = values
         if len(item):
             agreement = item[0]
             if (parent.tag != "form" or len(item) != 1 or agreement.tag != "agreement_translations"
                     or agreement.attrib or not len(agreement) or (agreement.text or "").strip()):
                 raise AssertionError("Invalid contextual agreement_translations section")
-            classes = set()
             for entry in agreement:
                 key = entry.get("class", "").strip()
+                gloss = entry.get("value", "").strip()
                 if (entry.tag != "translation" or set(entry.attrib) != {"class", "value"}
-                        or not key or key in classes or not entry.get("value", "").strip() or len(entry)
+                        or not key or key in values or not gloss or len(entry)
                         or (entry.text or "").strip() or (entry.tail or "").strip()):
                     raise AssertionError("Invalid contextual agreement translation")
-                classes.add(key)
-    if any(len(left) == len(right) and left | right not in role_sets
-           for left, right in combinations(role_sets, 2)):
-        raise AssertionError("Conflicting contextual translations require a combined variant")
+                values[key] = gloss
+    # Standalone Data CI checks the XML contract without the private app checkout.
+    # The integrated Kotomi validator also checks the actual roles and language catalog.
+    for left, right in combinations(role_values, 2):
+        if len(left) != len(right):
+            continue
+        a, b = role_values[left], role_values[right]
+        if any(a[field] != b[field] for field in a.keys() & b.keys()):
+            if not any(len(roles) > len(left) and roles <= (left | right) for roles in role_values):
+                raise AssertionError("Conflicting contextual translations require a more specific variant")
 
 
 def load_json(path: Path) -> dict[str, object]:

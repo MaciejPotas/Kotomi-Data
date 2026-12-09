@@ -2618,28 +2618,28 @@
             <translation class="plural_masculine_personal" value="każą im rozmawiać ze sobą" />
           </agreement_translations>
         </form>
-        <form ref="tara" kana="はなしあったら" kanji="話し合ったら" translation="jeśli rozmawiamy ze sobą">
+        <form ref="tara" kana="はなしあったら" kanji="話し合ったら" translation="jeśli porozmawiamy ze sobą">
           <contextual_translations>
-            <translation roles="companion" value="jeśli rozmawiam">
+            <translation roles="companion" value="jeśli porozmawiam">
               <agreement_translations>
-                <translation class="masculine_personal" value="jeśli rozmawia" />
-                <translation class="masculine_animate" value="jeśli rozmawia" />
-                <translation class="masculine_inanimate" value="jeśli rozmawia" />
-                <translation class="feminine" value="jeśli rozmawia" />
-                <translation class="neuter" value="jeśli rozmawia" />
-                <translation class="plural_non_masculine_personal" value="jeśli rozmawiają" />
-                <translation class="plural_masculine_personal" value="jeśli rozmawiają" />
+                <translation class="masculine_personal" value="jeśli porozmawia" />
+                <translation class="masculine_animate" value="jeśli porozmawia" />
+                <translation class="masculine_inanimate" value="jeśli porozmawia" />
+                <translation class="feminine" value="jeśli porozmawia" />
+                <translation class="neuter" value="jeśli porozmawia" />
+                <translation class="plural_non_masculine_personal" value="jeśli porozmawiają" />
+                <translation class="plural_masculine_personal" value="jeśli porozmawiają" />
               </agreement_translations>
             </translation>
           </contextual_translations>
           <agreement_translations>
-            <translation class="masculine_personal" value="jeśli rozmawia" />
-            <translation class="masculine_animate" value="jeśli rozmawia" />
-            <translation class="masculine_inanimate" value="jeśli rozmawia" />
-            <translation class="feminine" value="jeśli rozmawia" />
-            <translation class="neuter" value="jeśli rozmawia" />
-            <translation class="plural_non_masculine_personal" value="jeśli rozmawiają ze sobą" />
-            <translation class="plural_masculine_personal" value="jeśli rozmawiają ze sobą" />
+            <translation class="masculine_personal" value="jeśli porozmawia" />
+            <translation class="masculine_animate" value="jeśli porozmawia" />
+            <translation class="masculine_inanimate" value="jeśli porozmawia" />
+            <translation class="feminine" value="jeśli porozmawia" />
+            <translation class="neuter" value="jeśli porozmawia" />
+            <translation class="plural_non_masculine_personal" value="jeśli porozmawiają ze sobą" />
+            <translation class="plural_masculine_personal" value="jeśli porozmawiają ze sobą" />
           </agreement_translations>
         </form>
         <form ref="volitional" kana="はなしあおう" kanji="話し合おう" translation="rozmawiajmy ze sobą">

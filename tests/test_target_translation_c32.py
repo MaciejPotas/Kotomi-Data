@@ -13,6 +13,9 @@ class ContextualTranslationTests(unittest.TestCase):
         for schema, xml in (
             ('verb', '<form ref="dictionary"/>'),
             ('adjective', '<form ref="dictionary"/>'),
+            ('verb', '<form><contextual_translations><translation roles="object" value="piszę"/>'
+             '<translation roles="target" value="piszę"/><translation roles="location" fallback="base"/>'
+             '</contextual_translations></form>'),
             ('verb', '<form ref="dictionary"><contextual_translations>'
              '<translation roles="object" value="piszę"><agreement_translations>'
              '<translation class="feminine" value="pisze"/></agreement_translations>'
@@ -29,6 +32,7 @@ class ContextualTranslationTests(unittest.TestCase):
             ('verb', '<translation roles="object" value=" "/>'),
             ('verb', '<translation roles="object" value="piszę"/><translation roles="target" value="napiszę"/>'),
             ('verb', '<translation roles="object object" value="piszę"/>'),
+            ('verb', '<translation roles="object" fallback="typo"/>'),
         ):
             with self.subTest(schema=schema, items=items):
                 form = ET.fromstring('<form><contextual_translations>' + items + '</contextual_translations></form>')

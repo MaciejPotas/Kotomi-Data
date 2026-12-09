@@ -20,6 +20,9 @@
 - For a model change, document the closest existing contract, the generic behavior, how future analogous data will be added, any duplication, and the impact on Core, Desktop, Mobile, authoring, validation, and deployment. Keep the design to the smallest general model needed by demonstrated cases.
 - Inventory all affected Content, consumers, and forms. Verify real output and linguistic meaning as well as schema and tests. Cover valid fallbacks, combinations, and unchanged uses.
 - For each data-contract change, verify old installations, local migration and failure recovery. Define the application and Content compatibility boundary and the merge and publication order before release.
+- Define the preconditions of every fallback. An explicitly active context with incomplete data must surface a diagnostic unless the authored contract permits the ordinary value.
+- Share realization decisions between solver, renderer, validation and diagnostics. Verify every execution path that implements the same language contract, including alternative agreement and bound rendering.
+- Require combined data only for real conflicts. Treat equivalent values and disjoint agreement entries as compatible. Prove an analogous case can be added solely through data with an independent fixture.
 
 ## Test and Content rules
 
