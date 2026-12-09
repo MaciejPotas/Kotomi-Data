@@ -2352,108 +2352,233 @@
         <form ref="imperative" kana="はじめろ" kanji="始めろ" translation="zaczynaj!" />
       </forms>
     </word>
-    <word id="hanashiau" kana="はなしあう" kanji="話し合う" type="godan" ending="u" translation="rozmawiać ze sobą" companion_translation="rozmawiać">
+    <word id="hanashiau" kana="はなしあう" kanji="話し合う" type="godan" ending="u" translation="rozmawiać ze sobą">
+      <contextual_translations>
+        <translation roles="companion" value="rozmawiać" />
+      </contextual_translations>
       <usage>
         <role ref="companion" government="z_instrumental" />
         <role ref="location" />
+        <role ref="subject" accepts="person" />
       </usage>
       <forms>
-        <form ref="dictionary" kana="はなしあう" translation="rozmawiamy ze sobą" kanji="話し合う" companion_translation="rozmawiam">
+        <form ref="dictionary" kana="はなしあう" translation="rozmawiamy ze sobą" kanji="話し合う">
+          <contextual_translations>
+            <translation roles="companion" value="rozmawiam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="rozmawiają" />
+                <translation class="plural_non_masculine_personal" value="rozmawiają" />
+                <translation class="masculine_personal" value="rozmawia" />
+                <translation class="masculine_animate" value="rozmawia" />
+                <translation class="masculine_inanimate" value="rozmawia" />
+                <translation class="feminine" value="rozmawia" />
+                <translation class="neuter" value="rozmawia" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="rozmawiają ze sobą" />
             <translation class="plural_non_masculine_personal" value="rozmawiają ze sobą" />
-            <translation class="masculine_personal" value="rozmawia ze sobą" />
-            <translation class="masculine_animate" value="rozmawia ze sobą" />
-            <translation class="masculine_inanimate" value="rozmawia ze sobą" />
-            <translation class="feminine" value="rozmawia ze sobą" />
-            <translation class="neuter" value="rozmawia ze sobą" />
+            <translation class="masculine_personal" value="rozmawia" />
+            <translation class="masculine_animate" value="rozmawia" />
+            <translation class="masculine_inanimate" value="rozmawia" />
+            <translation class="feminine" value="rozmawia" />
+            <translation class="neuter" value="rozmawia" />
           </agreement_translations>
         </form>
-        <form ref="polite_nonpast" kana="はなしあいます" translation="rozmawiamy ze sobą" kanji="話し合います" companion_translation="rozmawiam">
+        <form ref="polite_nonpast" kana="はなしあいます" translation="rozmawiamy ze sobą" kanji="話し合います">
+          <contextual_translations>
+            <translation roles="companion" value="rozmawiam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="rozmawiają" />
+                <translation class="plural_non_masculine_personal" value="rozmawiają" />
+                <translation class="masculine_personal" value="rozmawia" />
+                <translation class="masculine_animate" value="rozmawia" />
+                <translation class="masculine_inanimate" value="rozmawia" />
+                <translation class="feminine" value="rozmawia" />
+                <translation class="neuter" value="rozmawia" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="rozmawiają ze sobą" />
             <translation class="plural_non_masculine_personal" value="rozmawiają ze sobą" />
-            <translation class="masculine_personal" value="rozmawia ze sobą" />
-            <translation class="masculine_animate" value="rozmawia ze sobą" />
-            <translation class="masculine_inanimate" value="rozmawia ze sobą" />
-            <translation class="feminine" value="rozmawia ze sobą" />
-            <translation class="neuter" value="rozmawia ze sobą" />
+            <translation class="masculine_personal" value="rozmawia" />
+            <translation class="masculine_animate" value="rozmawia" />
+            <translation class="masculine_inanimate" value="rozmawia" />
+            <translation class="feminine" value="rozmawia" />
+            <translation class="neuter" value="rozmawia" />
           </agreement_translations>
         </form>
-        <form ref="plain_negative" kana="はなしあわない" translation="nie rozmawiamy ze sobą" kanji="話し合わない" companion_translation="nie rozmawiam">
+        <form ref="plain_negative" kana="はなしあわない" translation="nie rozmawiamy ze sobą" kanji="話し合わない">
+          <contextual_translations>
+            <translation roles="companion" value="nie rozmawiam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie rozmawiają" />
+                <translation class="plural_non_masculine_personal" value="nie rozmawiają" />
+                <translation class="masculine_personal" value="nie rozmawia" />
+                <translation class="masculine_animate" value="nie rozmawia" />
+                <translation class="masculine_inanimate" value="nie rozmawia" />
+                <translation class="feminine" value="nie rozmawia" />
+                <translation class="neuter" value="nie rozmawia" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie rozmawiają ze sobą" />
             <translation class="plural_non_masculine_personal" value="nie rozmawiają ze sobą" />
-            <translation class="masculine_personal" value="nie rozmawia ze sobą" />
-            <translation class="masculine_animate" value="nie rozmawia ze sobą" />
-            <translation class="masculine_inanimate" value="nie rozmawia ze sobą" />
-            <translation class="feminine" value="nie rozmawia ze sobą" />
-            <translation class="neuter" value="nie rozmawia ze sobą" />
+            <translation class="masculine_personal" value="nie rozmawia" />
+            <translation class="masculine_animate" value="nie rozmawia" />
+            <translation class="masculine_inanimate" value="nie rozmawia" />
+            <translation class="feminine" value="nie rozmawia" />
+            <translation class="neuter" value="nie rozmawia" />
           </agreement_translations>
         </form>
-        <form ref="polite_negative" kana="はなしあいません" translation="nie rozmawiamy ze sobą" kanji="話し合いません" companion_translation="nie rozmawiam">
+        <form ref="polite_negative" kana="はなしあいません" translation="nie rozmawiamy ze sobą" kanji="話し合いません">
+          <contextual_translations>
+            <translation roles="companion" value="nie rozmawiam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie rozmawiają" />
+                <translation class="plural_non_masculine_personal" value="nie rozmawiają" />
+                <translation class="masculine_personal" value="nie rozmawia" />
+                <translation class="masculine_animate" value="nie rozmawia" />
+                <translation class="masculine_inanimate" value="nie rozmawia" />
+                <translation class="feminine" value="nie rozmawia" />
+                <translation class="neuter" value="nie rozmawia" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie rozmawiają ze sobą" />
             <translation class="plural_non_masculine_personal" value="nie rozmawiają ze sobą" />
-            <translation class="masculine_personal" value="nie rozmawia ze sobą" />
-            <translation class="masculine_animate" value="nie rozmawia ze sobą" />
-            <translation class="masculine_inanimate" value="nie rozmawia ze sobą" />
-            <translation class="feminine" value="nie rozmawia ze sobą" />
-            <translation class="neuter" value="nie rozmawia ze sobą" />
+            <translation class="masculine_personal" value="nie rozmawia" />
+            <translation class="masculine_animate" value="nie rozmawia" />
+            <translation class="masculine_inanimate" value="nie rozmawia" />
+            <translation class="feminine" value="nie rozmawia" />
+            <translation class="neuter" value="nie rozmawia" />
           </agreement_translations>
         </form>
-        <form ref="past_plain" kana="はなしあった" translation="rozmawialiśmy ze sobą" kanji="話し合った" companion_translation="rozmawiałem">
+        <form ref="past_plain" kana="はなしあった" translation="rozmawialiśmy ze sobą" kanji="話し合った">
+          <contextual_translations>
+            <translation roles="companion" value="rozmawiałem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="rozmawiali" />
+                <translation class="plural_non_masculine_personal" value="rozmawiały" />
+                <translation class="masculine_personal" value="rozmawiał" />
+                <translation class="masculine_animate" value="rozmawiał" />
+                <translation class="masculine_inanimate" value="rozmawiał" />
+                <translation class="feminine" value="rozmawiała" />
+                <translation class="neuter" value="rozmawiało" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="rozmawiali ze sobą" />
             <translation class="plural_non_masculine_personal" value="rozmawiały ze sobą" />
-            <translation class="masculine_personal" value="rozmawiał ze sobą" />
-            <translation class="masculine_animate" value="rozmawiał ze sobą" />
-            <translation class="masculine_inanimate" value="rozmawiał ze sobą" />
-            <translation class="feminine" value="rozmawiała ze sobą" />
-            <translation class="neuter" value="rozmawiało ze sobą" />
+            <translation class="masculine_personal" value="rozmawiał" />
+            <translation class="masculine_animate" value="rozmawiał" />
+            <translation class="masculine_inanimate" value="rozmawiał" />
+            <translation class="feminine" value="rozmawiała" />
+            <translation class="neuter" value="rozmawiało" />
           </agreement_translations>
         </form>
-        <form ref="past_polite" kana="はなしあいました" translation="rozmawialiśmy ze sobą" kanji="話し合いました" companion_translation="rozmawiałem">
+        <form ref="past_polite" kana="はなしあいました" translation="rozmawialiśmy ze sobą" kanji="話し合いました">
+          <contextual_translations>
+            <translation roles="companion" value="rozmawiałem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="rozmawiali" />
+                <translation class="plural_non_masculine_personal" value="rozmawiały" />
+                <translation class="masculine_personal" value="rozmawiał" />
+                <translation class="masculine_animate" value="rozmawiał" />
+                <translation class="masculine_inanimate" value="rozmawiał" />
+                <translation class="feminine" value="rozmawiała" />
+                <translation class="neuter" value="rozmawiało" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="rozmawiali ze sobą" />
             <translation class="plural_non_masculine_personal" value="rozmawiały ze sobą" />
-            <translation class="masculine_personal" value="rozmawiał ze sobą" />
-            <translation class="masculine_animate" value="rozmawiał ze sobą" />
-            <translation class="masculine_inanimate" value="rozmawiał ze sobą" />
-            <translation class="feminine" value="rozmawiała ze sobą" />
-            <translation class="neuter" value="rozmawiało ze sobą" />
+            <translation class="masculine_personal" value="rozmawiał" />
+            <translation class="masculine_animate" value="rozmawiał" />
+            <translation class="masculine_inanimate" value="rozmawiał" />
+            <translation class="feminine" value="rozmawiała" />
+            <translation class="neuter" value="rozmawiało" />
           </agreement_translations>
         </form>
-        <form ref="past_negative_plain" kana="はなしあわなかった" translation="nie rozmawialiśmy ze sobą" kanji="話し合わなかった" companion_translation="nie rozmawiałem">
+        <form ref="past_negative_plain" kana="はなしあわなかった" translation="nie rozmawialiśmy ze sobą" kanji="話し合わなかった">
+          <contextual_translations>
+            <translation roles="companion" value="nie rozmawiałem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie rozmawiali" />
+                <translation class="plural_non_masculine_personal" value="nie rozmawiały" />
+                <translation class="masculine_personal" value="nie rozmawiał" />
+                <translation class="masculine_animate" value="nie rozmawiał" />
+                <translation class="masculine_inanimate" value="nie rozmawiał" />
+                <translation class="feminine" value="nie rozmawiała" />
+                <translation class="neuter" value="nie rozmawiało" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie rozmawiali ze sobą" />
             <translation class="plural_non_masculine_personal" value="nie rozmawiały ze sobą" />
-            <translation class="masculine_personal" value="nie rozmawiał ze sobą" />
-            <translation class="masculine_animate" value="nie rozmawiał ze sobą" />
-            <translation class="masculine_inanimate" value="nie rozmawiał ze sobą" />
-            <translation class="feminine" value="nie rozmawiała ze sobą" />
-            <translation class="neuter" value="nie rozmawiało ze sobą" />
+            <translation class="masculine_personal" value="nie rozmawiał" />
+            <translation class="masculine_animate" value="nie rozmawiał" />
+            <translation class="masculine_inanimate" value="nie rozmawiał" />
+            <translation class="feminine" value="nie rozmawiała" />
+            <translation class="neuter" value="nie rozmawiało" />
           </agreement_translations>
         </form>
-        <form ref="past_negative_polite" kana="はなしあいませんでした" translation="nie rozmawialiśmy ze sobą" kanji="話し合いませんでした" companion_translation="nie rozmawiałem">
+        <form ref="past_negative_polite" kana="はなしあいませんでした" translation="nie rozmawialiśmy ze sobą" kanji="話し合いませんでした">
+          <contextual_translations>
+            <translation roles="companion" value="nie rozmawiałem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie rozmawiali" />
+                <translation class="plural_non_masculine_personal" value="nie rozmawiały" />
+                <translation class="masculine_personal" value="nie rozmawiał" />
+                <translation class="masculine_animate" value="nie rozmawiał" />
+                <translation class="masculine_inanimate" value="nie rozmawiał" />
+                <translation class="feminine" value="nie rozmawiała" />
+                <translation class="neuter" value="nie rozmawiało" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie rozmawiali ze sobą" />
             <translation class="plural_non_masculine_personal" value="nie rozmawiały ze sobą" />
-            <translation class="masculine_personal" value="nie rozmawiał ze sobą" />
-            <translation class="masculine_animate" value="nie rozmawiał ze sobą" />
-            <translation class="masculine_inanimate" value="nie rozmawiał ze sobą" />
-            <translation class="feminine" value="nie rozmawiała ze sobą" />
-            <translation class="neuter" value="nie rozmawiało ze sobą" />
+            <translation class="masculine_personal" value="nie rozmawiał" />
+            <translation class="masculine_animate" value="nie rozmawiał" />
+            <translation class="masculine_inanimate" value="nie rozmawiał" />
+            <translation class="feminine" value="nie rozmawiała" />
+            <translation class="neuter" value="nie rozmawiało" />
           </agreement_translations>
         </form>
-        <form ref="te_form" kana="はなしあって" kanji="話し合って" translation="rozmawiając ze sobą" companion_translation="rozmawiając" />
-        <form ref="potential" kana="はなしあえる" kanji="話し合える" translation="mogę rozmawiać ze sobą" companion_translation="mogę rozmawiać">
+        <form ref="te_form" kana="はなしあって" kanji="話し合って" translation="rozmawiając ze sobą">
+          <contextual_translations>
+            <translation roles="companion" value="rozmawiając" />
+          </contextual_translations>
+        </form>
+        <form ref="potential" kana="はなしあえる" kanji="話し合える" translation="możemy rozmawiać ze sobą">
+          <contextual_translations>
+            <translation roles="companion" value="mogę rozmawiać">
+              <agreement_translations>
+                <translation class="masculine_personal" value="może rozmawiać" />
+                <translation class="masculine_animate" value="może rozmawiać" />
+                <translation class="masculine_inanimate" value="może rozmawiać" />
+                <translation class="feminine" value="może rozmawiać" />
+                <translation class="neuter" value="może rozmawiać" />
+                <translation class="plural_non_masculine_personal" value="mogą rozmawiać" />
+                <translation class="plural_masculine_personal" value="mogą rozmawiać" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
-            <translation class="masculine_personal" value="może rozmawiać ze sobą" />
-            <translation class="masculine_animate" value="może rozmawiać ze sobą" />
-            <translation class="masculine_inanimate" value="może rozmawiać ze sobą" />
-            <translation class="feminine" value="może rozmawiać ze sobą" />
-            <translation class="neuter" value="może rozmawiać ze sobą" />
+            <translation class="masculine_personal" value="może rozmawiać" />
+            <translation class="masculine_animate" value="może rozmawiać" />
+            <translation class="masculine_inanimate" value="może rozmawiać" />
+            <translation class="feminine" value="może rozmawiać" />
+            <translation class="neuter" value="może rozmawiać" />
             <translation class="plural_non_masculine_personal" value="mogą rozmawiać ze sobą" />
             <translation class="plural_masculine_personal" value="mogą rozmawiać ze sobą" />
           </agreement_translations>
@@ -2469,30 +2594,64 @@
             <translation class="plural_masculine_personal" value="są omawiani" />
           </agreement_translations>
         </form>
-        <form ref="causative" kana="はなしあわせる" kanji="話し合わせる" translation="każę komuś rozmawiać ze sobą">
+        <form ref="causative" kana="はなしあわせる" kanji="話し合わせる" translation="każę im rozmawiać ze sobą">
+          <contextual_translations>
+            <translation roles="companion" value="każę komuś rozmawiać">
+              <agreement_translations>
+                <translation class="masculine_personal" value="każe komuś rozmawiać" />
+                <translation class="masculine_animate" value="każe komuś rozmawiać" />
+                <translation class="masculine_inanimate" value="każe komuś rozmawiać" />
+                <translation class="feminine" value="każe komuś rozmawiać" />
+                <translation class="neuter" value="każe komuś rozmawiać" />
+                <translation class="plural_non_masculine_personal" value="każą komuś rozmawiać" />
+                <translation class="plural_masculine_personal" value="każą komuś rozmawiać" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
-            <translation class="masculine_personal" value="każe komuś rozmawiać ze sobą" />
-            <translation class="masculine_animate" value="każe komuś rozmawiać ze sobą" />
-            <translation class="masculine_inanimate" value="każe komuś rozmawiać ze sobą" />
-            <translation class="feminine" value="każe komuś rozmawiać ze sobą" />
-            <translation class="neuter" value="każe komuś rozmawiać ze sobą" />
-            <translation class="plural_non_masculine_personal" value="każą komuś rozmawiać ze sobą" />
-            <translation class="plural_masculine_personal" value="każą komuś rozmawiać ze sobą" />
+            <translation class="masculine_personal" value="każe im rozmawiać ze sobą" />
+            <translation class="masculine_animate" value="każe im rozmawiać ze sobą" />
+            <translation class="masculine_inanimate" value="każe im rozmawiać ze sobą" />
+            <translation class="feminine" value="każe im rozmawiać ze sobą" />
+            <translation class="neuter" value="każe im rozmawiać ze sobą" />
+            <translation class="plural_non_masculine_personal" value="każą im rozmawiać ze sobą" />
+            <translation class="plural_masculine_personal" value="każą im rozmawiać ze sobą" />
           </agreement_translations>
         </form>
-        <form ref="tara" kana="はなしあったら" kanji="話し合ったら" translation="jeśli rozmawiamy ze sobą">
+        <form ref="tara" kana="はなしあったら" kanji="話し合ったら" translation="jeśli porozmawiamy ze sobą">
+          <contextual_translations>
+            <translation roles="companion" value="jeśli porozmawiam">
+              <agreement_translations>
+                <translation class="masculine_personal" value="jeśli porozmawia" />
+                <translation class="masculine_animate" value="jeśli porozmawia" />
+                <translation class="masculine_inanimate" value="jeśli porozmawia" />
+                <translation class="feminine" value="jeśli porozmawia" />
+                <translation class="neuter" value="jeśli porozmawia" />
+                <translation class="plural_non_masculine_personal" value="jeśli porozmawiają" />
+                <translation class="plural_masculine_personal" value="jeśli porozmawiają" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
-            <translation class="masculine_personal" value="jeśli rozmawia ze sobą" />
-            <translation class="masculine_animate" value="jeśli rozmawia ze sobą" />
-            <translation class="masculine_inanimate" value="jeśli rozmawia ze sobą" />
-            <translation class="feminine" value="jeśli rozmawia ze sobą" />
-            <translation class="neuter" value="jeśli rozmawia ze sobą" />
-            <translation class="plural_non_masculine_personal" value="jeśli rozmawiają ze sobą" />
-            <translation class="plural_masculine_personal" value="jeśli rozmawiają ze sobą" />
+            <translation class="masculine_personal" value="jeśli porozmawia" />
+            <translation class="masculine_animate" value="jeśli porozmawia" />
+            <translation class="masculine_inanimate" value="jeśli porozmawia" />
+            <translation class="feminine" value="jeśli porozmawia" />
+            <translation class="neuter" value="jeśli porozmawia" />
+            <translation class="plural_non_masculine_personal" value="jeśli porozmawiają ze sobą" />
+            <translation class="plural_masculine_personal" value="jeśli porozmawiają ze sobą" />
           </agreement_translations>
         </form>
-        <form ref="volitional" kana="はなしあおう" kanji="話し合おう" translation="rozmawiajmy ze sobą" />
-        <form ref="imperative" kana="はなしあえ" kanji="話し合え" translation="rozmawiaj ze sobą!" />
+        <form ref="volitional" kana="はなしあおう" kanji="話し合おう" translation="rozmawiajmy ze sobą">
+          <contextual_translations>
+            <translation roles="companion" value="rozmawiajmy" />
+          </contextual_translations>
+        </form>
+        <form ref="imperative" kana="はなしあえ" kanji="話し合え" translation="rozmawiajcie ze sobą!">
+          <contextual_translations>
+            <translation roles="companion" value="rozmawiaj" />
+          </contextual_translations>
+        </form>
       </forms>
     </word>
     <word id="hanasu" kana="はなす" kanji="話す" type="godan" ending="su" translation="rozmawiać, mówić">
@@ -4333,13 +4492,29 @@
       </forms>
     </word>
     <word id="kariru" kana="かりる" kanji="借りる" type="ichidan" ending="ru" translation="pożyczać od kogoś">
+      <contextual_translations>
+        <translation roles="target" value="pożyczać" />
+      </contextual_translations>
       <usage>
         <role ref="object" accepts="text vehicle thing money" government="direct_object" />
         <role ref="target" government="od_genitive" accepts="person" />
         <role ref="location" />
       </usage>
       <forms>
-        <form ref="dictionary" kana="かりる" target_translation="pożyczam" translation="pożyczam od kogoś" kanji="借りる" >
+        <form ref="dictionary" kana="かりる" translation="pożyczam od kogoś" kanji="借りる">
+          <contextual_translations>
+            <translation roles="target" value="pożyczam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="pożyczają" />
+                <translation class="plural_non_masculine_personal" value="pożyczają" />
+                <translation class="masculine_personal" value="pożycza" />
+                <translation class="masculine_animate" value="pożycza" />
+                <translation class="masculine_inanimate" value="pożycza" />
+                <translation class="feminine" value="pożycza" />
+                <translation class="neuter" value="pożycza" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="pożyczają od kogoś" />
             <translation class="plural_non_masculine_personal" value="pożyczają od kogoś" />
@@ -4350,7 +4525,20 @@
             <translation class="neuter" value="pożycza od kogoś" />
           </agreement_translations>
         </form>
-        <form ref="polite_nonpast" kana="かります" target_translation="pożyczam" translation="pożyczam od kogoś" kanji="借ります" >
+        <form ref="polite_nonpast" kana="かります" translation="pożyczam od kogoś" kanji="借ります">
+          <contextual_translations>
+            <translation roles="target" value="pożyczam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="pożyczają" />
+                <translation class="plural_non_masculine_personal" value="pożyczają" />
+                <translation class="masculine_personal" value="pożycza" />
+                <translation class="masculine_animate" value="pożycza" />
+                <translation class="masculine_inanimate" value="pożycza" />
+                <translation class="feminine" value="pożycza" />
+                <translation class="neuter" value="pożycza" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="pożyczają od kogoś" />
             <translation class="plural_non_masculine_personal" value="pożyczają od kogoś" />
@@ -4361,7 +4549,20 @@
             <translation class="neuter" value="pożycza od kogoś" />
           </agreement_translations>
         </form>
-        <form ref="plain_negative" kana="かりない" target_translation="nie pożyczam" translation="nie pożyczam od kogoś" kanji="借りない" >
+        <form ref="plain_negative" kana="かりない" translation="nie pożyczam od kogoś" kanji="借りない">
+          <contextual_translations>
+            <translation roles="target" value="nie pożyczam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie pożyczają" />
+                <translation class="plural_non_masculine_personal" value="nie pożyczają" />
+                <translation class="masculine_personal" value="nie pożycza" />
+                <translation class="masculine_animate" value="nie pożycza" />
+                <translation class="masculine_inanimate" value="nie pożycza" />
+                <translation class="feminine" value="nie pożycza" />
+                <translation class="neuter" value="nie pożycza" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie pożyczają od kogoś" />
             <translation class="plural_non_masculine_personal" value="nie pożyczają od kogoś" />
@@ -4372,7 +4573,20 @@
             <translation class="neuter" value="nie pożycza od kogoś" />
           </agreement_translations>
         </form>
-        <form ref="polite_negative" kana="かりません" target_translation="nie pożyczam" translation="nie pożyczam od kogoś" kanji="借りません" >
+        <form ref="polite_negative" kana="かりません" translation="nie pożyczam od kogoś" kanji="借りません">
+          <contextual_translations>
+            <translation roles="target" value="nie pożyczam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie pożyczają" />
+                <translation class="plural_non_masculine_personal" value="nie pożyczają" />
+                <translation class="masculine_personal" value="nie pożycza" />
+                <translation class="masculine_animate" value="nie pożycza" />
+                <translation class="masculine_inanimate" value="nie pożycza" />
+                <translation class="feminine" value="nie pożycza" />
+                <translation class="neuter" value="nie pożycza" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie pożyczają od kogoś" />
             <translation class="plural_non_masculine_personal" value="nie pożyczają od kogoś" />
@@ -4383,7 +4597,20 @@
             <translation class="neuter" value="nie pożycza od kogoś" />
           </agreement_translations>
         </form>
-        <form ref="past_plain" kana="かりた" target_translation="pożyczyłem" translation="pożyczyłem od kogoś" kanji="借りた" >
+        <form ref="past_plain" kana="かりた" translation="pożyczyłem od kogoś" kanji="借りた">
+          <contextual_translations>
+            <translation roles="target" value="pożyczyłem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="pożyczyli" />
+                <translation class="plural_non_masculine_personal" value="pożyczyły" />
+                <translation class="masculine_personal" value="pożyczył" />
+                <translation class="masculine_animate" value="pożyczył" />
+                <translation class="masculine_inanimate" value="pożyczył" />
+                <translation class="feminine" value="pożyczyła" />
+                <translation class="neuter" value="pożyczyło" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="pożyczyli od kogoś" />
             <translation class="plural_non_masculine_personal" value="pożyczyły od kogoś" />
@@ -4394,7 +4621,20 @@
             <translation class="neuter" value="pożyczyło od kogoś" />
           </agreement_translations>
         </form>
-        <form ref="past_polite" kana="かりました" target_translation="pożyczyłem" translation="pożyczyłem od kogoś" kanji="借りました" >
+        <form ref="past_polite" kana="かりました" translation="pożyczyłem od kogoś" kanji="借りました">
+          <contextual_translations>
+            <translation roles="target" value="pożyczyłem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="pożyczyli" />
+                <translation class="plural_non_masculine_personal" value="pożyczyły" />
+                <translation class="masculine_personal" value="pożyczył" />
+                <translation class="masculine_animate" value="pożyczył" />
+                <translation class="masculine_inanimate" value="pożyczył" />
+                <translation class="feminine" value="pożyczyła" />
+                <translation class="neuter" value="pożyczyło" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="pożyczyli od kogoś" />
             <translation class="plural_non_masculine_personal" value="pożyczyły od kogoś" />
@@ -4405,7 +4645,20 @@
             <translation class="neuter" value="pożyczyło od kogoś" />
           </agreement_translations>
         </form>
-        <form ref="past_negative_plain" kana="かりなかった" target_translation="nie pożyczyłem" translation="nie pożyczyłem od kogoś" kanji="借りなかった" >
+        <form ref="past_negative_plain" kana="かりなかった" translation="nie pożyczyłem od kogoś" kanji="借りなかった">
+          <contextual_translations>
+            <translation roles="target" value="nie pożyczyłem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie pożyczyli" />
+                <translation class="plural_non_masculine_personal" value="nie pożyczyły" />
+                <translation class="masculine_personal" value="nie pożyczył" />
+                <translation class="masculine_animate" value="nie pożyczył" />
+                <translation class="masculine_inanimate" value="nie pożyczył" />
+                <translation class="feminine" value="nie pożyczyła" />
+                <translation class="neuter" value="nie pożyczyło" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie pożyczyli od kogoś" />
             <translation class="plural_non_masculine_personal" value="nie pożyczyły od kogoś" />
@@ -4416,7 +4669,20 @@
             <translation class="neuter" value="nie pożyczyło od kogoś" />
           </agreement_translations>
         </form>
-        <form ref="past_negative_polite" kana="かりませんでした" target_translation="nie pożyczyłem" translation="nie pożyczyłem od kogoś" kanji="借りませんでした" >
+        <form ref="past_negative_polite" kana="かりませんでした" translation="nie pożyczyłem od kogoś" kanji="借りませんでした">
+          <contextual_translations>
+            <translation roles="target" value="nie pożyczyłem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie pożyczyli" />
+                <translation class="plural_non_masculine_personal" value="nie pożyczyły" />
+                <translation class="masculine_personal" value="nie pożyczył" />
+                <translation class="masculine_animate" value="nie pożyczył" />
+                <translation class="masculine_inanimate" value="nie pożyczył" />
+                <translation class="feminine" value="nie pożyczyła" />
+                <translation class="neuter" value="nie pożyczyło" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie pożyczyli od kogoś" />
             <translation class="plural_non_masculine_personal" value="nie pożyczyły od kogoś" />
@@ -4427,8 +4693,25 @@
             <translation class="neuter" value="nie pożyczyło od kogoś" />
           </agreement_translations>
         </form>
-        <form ref="te_form" kana="かりて" kanji="借りて" translation="pożyczając od kogoś" />
+        <form ref="te_form" kana="かりて" kanji="借りて" translation="pożyczając od kogoś">
+          <contextual_translations>
+            <translation roles="target" value="pożyczając" />
+          </contextual_translations>
+        </form>
         <form ref="potential" kana="かりられる" kanji="借りられる" translation="mogę pożyczać od kogoś">
+          <contextual_translations>
+            <translation roles="target" value="mogę pożyczać">
+              <agreement_translations>
+                <translation class="masculine_personal" value="może pożyczać" />
+                <translation class="masculine_animate" value="może pożyczać" />
+                <translation class="masculine_inanimate" value="może pożyczać" />
+                <translation class="feminine" value="może pożyczać" />
+                <translation class="neuter" value="może pożyczać" />
+                <translation class="plural_non_masculine_personal" value="mogą pożyczać" />
+                <translation class="plural_masculine_personal" value="mogą pożyczać" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="masculine_personal" value="może pożyczać od kogoś" />
             <translation class="masculine_animate" value="może pożyczać od kogoś" />
@@ -4451,19 +4734,40 @@
             <translation class="plural_masculine_personal" value="każą komuś pożyczać od kogoś" />
           </agreement_translations>
         </form>
-        <form ref="tara" kana="かりたら" kanji="借りたら" translation="jeśli pożyczam od kogoś">
+        <form ref="tara" kana="かりたら" kanji="借りたら" translation="jeśli pożyczę od kogoś">
+          <contextual_translations>
+            <translation roles="target" value="jeśli pożyczę">
+              <agreement_translations>
+                <translation class="masculine_personal" value="jeśli pożyczy" />
+                <translation class="masculine_animate" value="jeśli pożyczy" />
+                <translation class="masculine_inanimate" value="jeśli pożyczy" />
+                <translation class="feminine" value="jeśli pożyczy" />
+                <translation class="neuter" value="jeśli pożyczy" />
+                <translation class="plural_non_masculine_personal" value="jeśli pożyczą" />
+                <translation class="plural_masculine_personal" value="jeśli pożyczą" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
-            <translation class="masculine_personal" value="jeśli pożycza od kogoś" />
-            <translation class="masculine_animate" value="jeśli pożycza od kogoś" />
-            <translation class="masculine_inanimate" value="jeśli pożycza od kogoś" />
-            <translation class="feminine" value="jeśli pożycza od kogoś" />
-            <translation class="neuter" value="jeśli pożycza od kogoś" />
-            <translation class="plural_non_masculine_personal" value="jeśli pożyczają od kogoś" />
-            <translation class="plural_masculine_personal" value="jeśli pożyczają od kogoś" />
+            <translation class="masculine_personal" value="jeśli pożyczy od kogoś" />
+            <translation class="masculine_animate" value="jeśli pożyczy od kogoś" />
+            <translation class="masculine_inanimate" value="jeśli pożyczy od kogoś" />
+            <translation class="feminine" value="jeśli pożyczy od kogoś" />
+            <translation class="neuter" value="jeśli pożyczy od kogoś" />
+            <translation class="plural_non_masculine_personal" value="jeśli pożyczą od kogoś" />
+            <translation class="plural_masculine_personal" value="jeśli pożyczą od kogoś" />
           </agreement_translations>
         </form>
-        <form ref="volitional" kana="かりよう" kanji="借りよう" translation="pożyczajmy od kogoś" />
-        <form ref="imperative" kana="かりろ" kanji="借りろ" translation="pożyczaj od kogoś!" />
+        <form ref="volitional" kana="かりよう" kanji="借りよう" translation="pożyczajmy od kogoś">
+          <contextual_translations>
+            <translation roles="target" value="pożyczajmy" />
+          </contextual_translations>
+        </form>
+        <form ref="imperative" kana="かりろ" kanji="借りろ" translation="pożyczaj od kogoś!">
+          <contextual_translations>
+            <translation roles="target" value="pożyczaj" />
+          </contextual_translations>
+        </form>
       </forms>
     </word>
     <word id="kau" kana="かう" kanji="買う" type="godan" ending="u" translation="kupować">
@@ -14864,13 +15168,29 @@
       </forms>
     </word>
     <word id="ageru_give" kana="あげる" type="ichidan" ending="ru" translation="dawać komuś">
+      <contextual_translations>
+        <translation roles="target" value="dawać" />
+      </contextual_translations>
       <usage>
         <role ref="object" accepts="food drink text media vehicle thing money" government="direct_object" />
         <role ref="target" government="dative" accepts="person animal" />
         <role ref="location" />
       </usage>
       <forms>
-        <form ref="dictionary" kana="あげる" target_translation="daję" translation="daję komuś" kanji="あげる" >
+        <form ref="dictionary" kana="あげる" translation="daję komuś" kanji="あげる">
+          <contextual_translations>
+            <translation roles="target" value="daję">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="dają" />
+                <translation class="plural_non_masculine_personal" value="dają" />
+                <translation class="masculine_personal" value="daje" />
+                <translation class="masculine_animate" value="daje" />
+                <translation class="masculine_inanimate" value="daje" />
+                <translation class="feminine" value="daje" />
+                <translation class="neuter" value="daje" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="dają komuś" />
             <translation class="plural_non_masculine_personal" value="dają komuś" />
@@ -14881,7 +15201,20 @@
             <translation class="neuter" value="daje komuś" />
           </agreement_translations>
         </form>
-        <form ref="polite_nonpast" kana="あげます" target_translation="daję" translation="daję komuś" kanji="あげます" >
+        <form ref="polite_nonpast" kana="あげます" translation="daję komuś" kanji="あげます">
+          <contextual_translations>
+            <translation roles="target" value="daję">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="dają" />
+                <translation class="plural_non_masculine_personal" value="dają" />
+                <translation class="masculine_personal" value="daje" />
+                <translation class="masculine_animate" value="daje" />
+                <translation class="masculine_inanimate" value="daje" />
+                <translation class="feminine" value="daje" />
+                <translation class="neuter" value="daje" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="dają komuś" />
             <translation class="plural_non_masculine_personal" value="dają komuś" />
@@ -14892,7 +15225,20 @@
             <translation class="neuter" value="daje komuś" />
           </agreement_translations>
         </form>
-        <form ref="plain_negative" kana="あげない" target_translation="nie daję" translation="nie daję komuś" kanji="あげない" >
+        <form ref="plain_negative" kana="あげない" translation="nie daję komuś" kanji="あげない">
+          <contextual_translations>
+            <translation roles="target" value="nie daję">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie dają" />
+                <translation class="plural_non_masculine_personal" value="nie dają" />
+                <translation class="masculine_personal" value="nie daje" />
+                <translation class="masculine_animate" value="nie daje" />
+                <translation class="masculine_inanimate" value="nie daje" />
+                <translation class="feminine" value="nie daje" />
+                <translation class="neuter" value="nie daje" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie dają komuś" />
             <translation class="plural_non_masculine_personal" value="nie dają komuś" />
@@ -14903,7 +15249,20 @@
             <translation class="neuter" value="nie daje komuś" />
           </agreement_translations>
         </form>
-        <form ref="polite_negative" kana="あげません" target_translation="nie daję" translation="nie daję komuś" kanji="あげません" >
+        <form ref="polite_negative" kana="あげません" translation="nie daję komuś" kanji="あげません">
+          <contextual_translations>
+            <translation roles="target" value="nie daję">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie dają" />
+                <translation class="plural_non_masculine_personal" value="nie dają" />
+                <translation class="masculine_personal" value="nie daje" />
+                <translation class="masculine_animate" value="nie daje" />
+                <translation class="masculine_inanimate" value="nie daje" />
+                <translation class="feminine" value="nie daje" />
+                <translation class="neuter" value="nie daje" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie dają komuś" />
             <translation class="plural_non_masculine_personal" value="nie dają komuś" />
@@ -14914,7 +15273,20 @@
             <translation class="neuter" value="nie daje komuś" />
           </agreement_translations>
         </form>
-        <form ref="past_plain" kana="あげた" target_translation="dałem" translation="dałem komuś" kanji="あげた" >
+        <form ref="past_plain" kana="あげた" translation="dałem komuś" kanji="あげた">
+          <contextual_translations>
+            <translation roles="target" value="dałem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="dali" />
+                <translation class="plural_non_masculine_personal" value="dały" />
+                <translation class="masculine_personal" value="dał" />
+                <translation class="masculine_animate" value="dał" />
+                <translation class="masculine_inanimate" value="dał" />
+                <translation class="feminine" value="dała" />
+                <translation class="neuter" value="dało" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="dali komuś" />
             <translation class="plural_non_masculine_personal" value="dały komuś" />
@@ -14925,7 +15297,20 @@
             <translation class="neuter" value="dało komuś" />
           </agreement_translations>
         </form>
-        <form ref="past_polite" kana="あげました" target_translation="dałem" translation="dałem komuś" kanji="あげました" >
+        <form ref="past_polite" kana="あげました" translation="dałem komuś" kanji="あげました">
+          <contextual_translations>
+            <translation roles="target" value="dałem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="dali" />
+                <translation class="plural_non_masculine_personal" value="dały" />
+                <translation class="masculine_personal" value="dał" />
+                <translation class="masculine_animate" value="dał" />
+                <translation class="masculine_inanimate" value="dał" />
+                <translation class="feminine" value="dała" />
+                <translation class="neuter" value="dało" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="dali komuś" />
             <translation class="plural_non_masculine_personal" value="dały komuś" />
@@ -14936,7 +15321,20 @@
             <translation class="neuter" value="dało komuś" />
           </agreement_translations>
         </form>
-        <form ref="past_negative_plain" kana="あげなかった" target_translation="nie dałem" translation="nie dałem komuś" kanji="あげなかった" >
+        <form ref="past_negative_plain" kana="あげなかった" translation="nie dałem komuś" kanji="あげなかった">
+          <contextual_translations>
+            <translation roles="target" value="nie dałem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie dali" />
+                <translation class="plural_non_masculine_personal" value="nie dały" />
+                <translation class="masculine_personal" value="nie dał" />
+                <translation class="masculine_animate" value="nie dał" />
+                <translation class="masculine_inanimate" value="nie dał" />
+                <translation class="feminine" value="nie dała" />
+                <translation class="neuter" value="nie dało" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie dali komuś" />
             <translation class="plural_non_masculine_personal" value="nie dały komuś" />
@@ -14947,7 +15345,20 @@
             <translation class="neuter" value="nie dało komuś" />
           </agreement_translations>
         </form>
-        <form ref="past_negative_polite" kana="あげませんでした" target_translation="nie dałem" translation="nie dałem komuś" kanji="あげませんでした" >
+        <form ref="past_negative_polite" kana="あげませんでした" translation="nie dałem komuś" kanji="あげませんでした">
+          <contextual_translations>
+            <translation roles="target" value="nie dałem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie dali" />
+                <translation class="plural_non_masculine_personal" value="nie dały" />
+                <translation class="masculine_personal" value="nie dał" />
+                <translation class="masculine_animate" value="nie dał" />
+                <translation class="masculine_inanimate" value="nie dał" />
+                <translation class="feminine" value="nie dała" />
+                <translation class="neuter" value="nie dało" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie dali komuś" />
             <translation class="plural_non_masculine_personal" value="nie dały komuś" />
@@ -14958,8 +15369,25 @@
             <translation class="neuter" value="nie dało komuś" />
           </agreement_translations>
         </form>
-        <form ref="te_form" kana="あげて" kanji="あげて" translation="dając komuś" />
+        <form ref="te_form" kana="あげて" kanji="あげて" translation="dając komuś">
+          <contextual_translations>
+            <translation roles="target" value="dając" />
+          </contextual_translations>
+        </form>
         <form ref="potential" kana="あげられる" kanji="あげられる" translation="mogę dawać komuś">
+          <contextual_translations>
+            <translation roles="target" value="mogę dawać">
+              <agreement_translations>
+                <translation class="masculine_personal" value="może dawać" />
+                <translation class="masculine_animate" value="może dawać" />
+                <translation class="masculine_inanimate" value="może dawać" />
+                <translation class="feminine" value="może dawać" />
+                <translation class="neuter" value="może dawać" />
+                <translation class="plural_non_masculine_personal" value="mogą dawać" />
+                <translation class="plural_masculine_personal" value="mogą dawać" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="masculine_personal" value="może dawać komuś" />
             <translation class="masculine_animate" value="może dawać komuś" />
@@ -14992,19 +15420,40 @@
             <translation class="plural_masculine_personal" value="każą komuś coś podarować" />
           </agreement_translations>
         </form>
-        <form ref="tara" kana="あげたら" kanji="あげたら" translation="jeśli daję komuś">
+        <form ref="tara" kana="あげたら" kanji="あげたら" translation="jeśli dam komuś">
+          <contextual_translations>
+            <translation roles="target" value="jeśli dam">
+              <agreement_translations>
+                <translation class="masculine_personal" value="jeśli da" />
+                <translation class="masculine_animate" value="jeśli da" />
+                <translation class="masculine_inanimate" value="jeśli da" />
+                <translation class="feminine" value="jeśli da" />
+                <translation class="neuter" value="jeśli da" />
+                <translation class="plural_non_masculine_personal" value="jeśli dadzą" />
+                <translation class="plural_masculine_personal" value="jeśli dadzą" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
-            <translation class="masculine_personal" value="jeśli daje komuś" />
-            <translation class="masculine_animate" value="jeśli daje komuś" />
-            <translation class="masculine_inanimate" value="jeśli daje komuś" />
-            <translation class="feminine" value="jeśli daje komuś" />
-            <translation class="neuter" value="jeśli daje komuś" />
-            <translation class="plural_non_masculine_personal" value="jeśli dają komuś" />
-            <translation class="plural_masculine_personal" value="jeśli dają komuś" />
+            <translation class="masculine_personal" value="jeśli da komuś" />
+            <translation class="masculine_animate" value="jeśli da komuś" />
+            <translation class="masculine_inanimate" value="jeśli da komuś" />
+            <translation class="feminine" value="jeśli da komuś" />
+            <translation class="neuter" value="jeśli da komuś" />
+            <translation class="plural_non_masculine_personal" value="jeśli dadzą komuś" />
+            <translation class="plural_masculine_personal" value="jeśli dadzą komuś" />
           </agreement_translations>
         </form>
-        <form ref="volitional" kana="あげよう" kanji="あげよう" translation="dawajmy komuś" />
-        <form ref="imperative" kana="あげろ" kanji="あげろ" translation="dawaj komuś!" />
+        <form ref="volitional" kana="あげよう" kanji="あげよう" translation="dawajmy komuś">
+          <contextual_translations>
+            <translation roles="target" value="dawajmy" />
+          </contextual_translations>
+        </form>
+        <form ref="imperative" kana="あげろ" kanji="あげろ" translation="dawaj komuś!">
+          <contextual_translations>
+            <translation roles="target" value="dawaj" />
+          </contextual_translations>
+        </form>
       </forms>
     </word>
     <word id="kaesu" kana="かえす" kanji="返す" type="godan" ending="su" translation="oddawać, zwracać">
@@ -15152,13 +15601,29 @@
       </forms>
     </word>
     <word id="kasu" kana="かす" kanji="貸す" type="godan" ending="su" translation="pożyczać komuś">
+      <contextual_translations>
+        <translation roles="target" value="pożyczać" />
+      </contextual_translations>
       <usage>
         <role ref="object" accepts="text vehicle thing money" government="direct_object" />
         <role ref="target" government="dative" accepts="person" />
         <role ref="location" />
       </usage>
       <forms>
-        <form ref="dictionary" kana="かす" target_translation="pożyczam" translation="pożyczam komuś" kanji="貸す" >
+        <form ref="dictionary" kana="かす" translation="pożyczam komuś" kanji="貸す">
+          <contextual_translations>
+            <translation roles="target" value="pożyczam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="pożyczają" />
+                <translation class="plural_non_masculine_personal" value="pożyczają" />
+                <translation class="masculine_personal" value="pożycza" />
+                <translation class="masculine_animate" value="pożycza" />
+                <translation class="masculine_inanimate" value="pożycza" />
+                <translation class="feminine" value="pożycza" />
+                <translation class="neuter" value="pożycza" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="pożyczają komuś" />
             <translation class="plural_non_masculine_personal" value="pożyczają komuś" />
@@ -15169,7 +15634,20 @@
             <translation class="neuter" value="pożycza komuś" />
           </agreement_translations>
         </form>
-        <form ref="polite_nonpast" kana="かします" target_translation="pożyczam" translation="pożyczam komuś" kanji="貸します" >
+        <form ref="polite_nonpast" kana="かします" translation="pożyczam komuś" kanji="貸します">
+          <contextual_translations>
+            <translation roles="target" value="pożyczam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="pożyczają" />
+                <translation class="plural_non_masculine_personal" value="pożyczają" />
+                <translation class="masculine_personal" value="pożycza" />
+                <translation class="masculine_animate" value="pożycza" />
+                <translation class="masculine_inanimate" value="pożycza" />
+                <translation class="feminine" value="pożycza" />
+                <translation class="neuter" value="pożycza" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="pożyczają komuś" />
             <translation class="plural_non_masculine_personal" value="pożyczają komuś" />
@@ -15180,7 +15658,20 @@
             <translation class="neuter" value="pożycza komuś" />
           </agreement_translations>
         </form>
-        <form ref="plain_negative" kana="かさない" target_translation="nie pożyczam" translation="nie pożyczam komuś" kanji="貸さない" >
+        <form ref="plain_negative" kana="かさない" translation="nie pożyczam komuś" kanji="貸さない">
+          <contextual_translations>
+            <translation roles="target" value="nie pożyczam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie pożyczają" />
+                <translation class="plural_non_masculine_personal" value="nie pożyczają" />
+                <translation class="masculine_personal" value="nie pożycza" />
+                <translation class="masculine_animate" value="nie pożycza" />
+                <translation class="masculine_inanimate" value="nie pożycza" />
+                <translation class="feminine" value="nie pożycza" />
+                <translation class="neuter" value="nie pożycza" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie pożyczają komuś" />
             <translation class="plural_non_masculine_personal" value="nie pożyczają komuś" />
@@ -15191,7 +15682,20 @@
             <translation class="neuter" value="nie pożycza komuś" />
           </agreement_translations>
         </form>
-        <form ref="polite_negative" kana="かしません" target_translation="nie pożyczam" translation="nie pożyczam komuś" kanji="貸しません" >
+        <form ref="polite_negative" kana="かしません" translation="nie pożyczam komuś" kanji="貸しません">
+          <contextual_translations>
+            <translation roles="target" value="nie pożyczam">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie pożyczają" />
+                <translation class="plural_non_masculine_personal" value="nie pożyczają" />
+                <translation class="masculine_personal" value="nie pożycza" />
+                <translation class="masculine_animate" value="nie pożycza" />
+                <translation class="masculine_inanimate" value="nie pożycza" />
+                <translation class="feminine" value="nie pożycza" />
+                <translation class="neuter" value="nie pożycza" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie pożyczają komuś" />
             <translation class="plural_non_masculine_personal" value="nie pożyczają komuś" />
@@ -15202,7 +15706,20 @@
             <translation class="neuter" value="nie pożycza komuś" />
           </agreement_translations>
         </form>
-        <form ref="past_plain" kana="かした" target_translation="pożyczyłem" translation="pożyczyłem komuś" kanji="貸した" >
+        <form ref="past_plain" kana="かした" translation="pożyczyłem komuś" kanji="貸した">
+          <contextual_translations>
+            <translation roles="target" value="pożyczyłem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="pożyczyli" />
+                <translation class="plural_non_masculine_personal" value="pożyczyły" />
+                <translation class="masculine_personal" value="pożyczył" />
+                <translation class="masculine_animate" value="pożyczył" />
+                <translation class="masculine_inanimate" value="pożyczył" />
+                <translation class="feminine" value="pożyczyła" />
+                <translation class="neuter" value="pożyczyło" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="pożyczyli komuś" />
             <translation class="plural_non_masculine_personal" value="pożyczyły komuś" />
@@ -15213,7 +15730,20 @@
             <translation class="neuter" value="pożyczyło komuś" />
           </agreement_translations>
         </form>
-        <form ref="past_polite" kana="かしました" target_translation="pożyczyłem" translation="pożyczyłem komuś" kanji="貸しました" >
+        <form ref="past_polite" kana="かしました" translation="pożyczyłem komuś" kanji="貸しました">
+          <contextual_translations>
+            <translation roles="target" value="pożyczyłem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="pożyczyli" />
+                <translation class="plural_non_masculine_personal" value="pożyczyły" />
+                <translation class="masculine_personal" value="pożyczył" />
+                <translation class="masculine_animate" value="pożyczył" />
+                <translation class="masculine_inanimate" value="pożyczył" />
+                <translation class="feminine" value="pożyczyła" />
+                <translation class="neuter" value="pożyczyło" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="pożyczyli komuś" />
             <translation class="plural_non_masculine_personal" value="pożyczyły komuś" />
@@ -15224,7 +15754,20 @@
             <translation class="neuter" value="pożyczyło komuś" />
           </agreement_translations>
         </form>
-        <form ref="past_negative_plain" kana="かさなかった" target_translation="nie pożyczyłem" translation="nie pożyczyłem komuś" kanji="貸さなかった" >
+        <form ref="past_negative_plain" kana="かさなかった" translation="nie pożyczyłem komuś" kanji="貸さなかった">
+          <contextual_translations>
+            <translation roles="target" value="nie pożyczyłem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie pożyczyli" />
+                <translation class="plural_non_masculine_personal" value="nie pożyczyły" />
+                <translation class="masculine_personal" value="nie pożyczył" />
+                <translation class="masculine_animate" value="nie pożyczył" />
+                <translation class="masculine_inanimate" value="nie pożyczył" />
+                <translation class="feminine" value="nie pożyczyła" />
+                <translation class="neuter" value="nie pożyczyło" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie pożyczyli komuś" />
             <translation class="plural_non_masculine_personal" value="nie pożyczyły komuś" />
@@ -15235,7 +15778,20 @@
             <translation class="neuter" value="nie pożyczyło komuś" />
           </agreement_translations>
         </form>
-        <form ref="past_negative_polite" kana="かしませんでした" target_translation="nie pożyczyłem" translation="nie pożyczyłem komuś" kanji="貸しませんでした" >
+        <form ref="past_negative_polite" kana="かしませんでした" translation="nie pożyczyłem komuś" kanji="貸しませんでした">
+          <contextual_translations>
+            <translation roles="target" value="nie pożyczyłem">
+              <agreement_translations>
+                <translation class="plural_masculine_personal" value="nie pożyczyli" />
+                <translation class="plural_non_masculine_personal" value="nie pożyczyły" />
+                <translation class="masculine_personal" value="nie pożyczył" />
+                <translation class="masculine_animate" value="nie pożyczył" />
+                <translation class="masculine_inanimate" value="nie pożyczył" />
+                <translation class="feminine" value="nie pożyczyła" />
+                <translation class="neuter" value="nie pożyczyło" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="plural_masculine_personal" value="nie pożyczyli komuś" />
             <translation class="plural_non_masculine_personal" value="nie pożyczyły komuś" />
@@ -15246,8 +15802,25 @@
             <translation class="neuter" value="nie pożyczyło komuś" />
           </agreement_translations>
         </form>
-        <form ref="te_form" kana="かして" kanji="貸して" translation="pożyczając komuś" />
+        <form ref="te_form" kana="かして" kanji="貸して" translation="pożyczając komuś">
+          <contextual_translations>
+            <translation roles="target" value="pożyczając" />
+          </contextual_translations>
+        </form>
         <form ref="potential" kana="かせる" kanji="貸せる" translation="mogę pożyczać komuś">
+          <contextual_translations>
+            <translation roles="target" value="mogę pożyczać">
+              <agreement_translations>
+                <translation class="masculine_personal" value="może pożyczać" />
+                <translation class="masculine_animate" value="może pożyczać" />
+                <translation class="masculine_inanimate" value="może pożyczać" />
+                <translation class="feminine" value="może pożyczać" />
+                <translation class="neuter" value="może pożyczać" />
+                <translation class="plural_non_masculine_personal" value="mogą pożyczać" />
+                <translation class="plural_masculine_personal" value="mogą pożyczać" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
             <translation class="masculine_personal" value="może pożyczać komuś" />
             <translation class="masculine_animate" value="może pożyczać komuś" />
@@ -15280,19 +15853,40 @@
             <translation class="plural_masculine_personal" value="każą komuś coś pożyczyć innej osobie" />
           </agreement_translations>
         </form>
-        <form ref="tara" kana="かしたら" kanji="貸したら" translation="jeśli pożyczam komuś">
+        <form ref="tara" kana="かしたら" kanji="貸したら" translation="jeśli pożyczę komuś">
+          <contextual_translations>
+            <translation roles="target" value="jeśli pożyczę">
+              <agreement_translations>
+                <translation class="masculine_personal" value="jeśli pożyczy" />
+                <translation class="masculine_animate" value="jeśli pożyczy" />
+                <translation class="masculine_inanimate" value="jeśli pożyczy" />
+                <translation class="feminine" value="jeśli pożyczy" />
+                <translation class="neuter" value="jeśli pożyczy" />
+                <translation class="plural_non_masculine_personal" value="jeśli pożyczą" />
+                <translation class="plural_masculine_personal" value="jeśli pożyczą" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
           <agreement_translations>
-            <translation class="masculine_personal" value="jeśli pożycza komuś" />
-            <translation class="masculine_animate" value="jeśli pożycza komuś" />
-            <translation class="masculine_inanimate" value="jeśli pożycza komuś" />
-            <translation class="feminine" value="jeśli pożycza komuś" />
-            <translation class="neuter" value="jeśli pożycza komuś" />
-            <translation class="plural_non_masculine_personal" value="jeśli pożyczają komuś" />
-            <translation class="plural_masculine_personal" value="jeśli pożyczają komuś" />
+            <translation class="masculine_personal" value="jeśli pożyczy komuś" />
+            <translation class="masculine_animate" value="jeśli pożyczy komuś" />
+            <translation class="masculine_inanimate" value="jeśli pożyczy komuś" />
+            <translation class="feminine" value="jeśli pożyczy komuś" />
+            <translation class="neuter" value="jeśli pożyczy komuś" />
+            <translation class="plural_non_masculine_personal" value="jeśli pożyczą komuś" />
+            <translation class="plural_masculine_personal" value="jeśli pożyczą komuś" />
           </agreement_translations>
         </form>
-        <form ref="volitional" kana="かそう" kanji="貸そう" translation="pożyczajmy komuś" />
-        <form ref="imperative" kana="かせ" kanji="貸せ" translation="pożyczaj komuś!" />
+        <form ref="volitional" kana="かそう" kanji="貸そう" translation="pożyczajmy komuś">
+          <contextual_translations>
+            <translation roles="target" value="pożyczajmy" />
+          </contextual_translations>
+        </form>
+        <form ref="imperative" kana="かせ" kanji="貸せ" translation="pożyczaj komuś!">
+          <contextual_translations>
+            <translation roles="target" value="pożyczaj" />
+          </contextual_translations>
+        </form>
       </forms>
     </word>
     <word id="morau" kana="もらう" type="godan" ending="u" translation="otrzymywać">

@@ -13,6 +13,17 @@
 - Assess application compatibility, Content revision, manifests, references and coordinated repository changes where applicable. Keep historical audit records and document follow-up verification separately.
 - Scale the depth of investigation to complexity and risk. Clearly distinguish verified behavior, assumptions, unsupported areas and pending checks.
 
+## Data-driven language architecture
+
+- Add lexical variants in Content whenever existing grammatical capabilities can express them. A new word, form, or treatment of an existing role must work without changing the engine, XML parser, validator, or Studio.
+- Before adding a field, condition, or rule, trace the existing abstraction from data through runtime and authoring. Prefer one shared mechanism for the entire class of problems. Do not put word IDs or lexical translations in engine or global grammar code.
+- For a model change, document the closest existing contract, the generic behavior, how future analogous data will be added, any duplication, and the impact on Core, Desktop, Mobile, authoring, validation, and deployment. Keep the design to the smallest general model needed by demonstrated cases.
+- Inventory all affected Content, consumers, and forms. Verify real output and linguistic meaning as well as schema and tests. Cover valid fallbacks, combinations, and unchanged uses.
+- For each data-contract change, verify old installations, local migration and failure recovery. Define the application and Content compatibility boundary and the merge and publication order before release.
+- Define the preconditions of every fallback. An explicitly active context with incomplete data must surface a diagnostic unless the authored contract permits the ordinary value.
+- Share realization decisions between solver, renderer, validation and diagnostics. Verify every execution path that implements the same language contract, including alternative agreement and bound rendering.
+- Require combined data only for real conflicts. Treat equivalent values and disjoint agreement entries as compatible. Prove an analogous case can be added solely through data with an independent fixture.
+
 ## Test and Content rules
 
 - New tests must use bounded, versioned fixtures. Never load, copy or regenerate fixtures from production vocabulary during tests.

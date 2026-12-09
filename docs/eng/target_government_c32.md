@@ -1,5 +1,7 @@
 # C3.2: universal target and Polish government
 
+> Historical report. Content 76 introduces the [contextual translations format](contextual_translations.md).
+
 ## Explicit government exclusions and companions in Content 75
 
 `government_unavailable="true"` on a role declaration excludes it from constructions requiring Polish government, including the audit's preliminary selection. The role still expresses semantic compatibility without a Polish governed phrase. The attribute records the ten decisions marked “excluded” below. When a pattern needs a frame, the audit reports roles that lack both `government` and `government_unavailable`.

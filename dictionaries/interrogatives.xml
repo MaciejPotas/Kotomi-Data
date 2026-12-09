@@ -152,6 +152,11 @@
         <override classes="plural_masculine_personal" cases="instrumental" value="czyimi" />
       </polish_forms>
     </word>
-    <word id="how_many" kana="なん" kanji="何" romaji="nan" asks_for="count" quantity_symbol="how_many" translation="ile" />
+    <word id="how_many" kana="なん" kanji="何" romaji="nan" asks_for="count" quantity_symbol="how_many" translation="ile">
+      <polish_forms>
+        <common cases="genitive" value="ile" />
+        <override classes="masculine_personal plural_masculine_personal" cases="genitive" value="ilu" />
+      </polish_forms>
+    </word>
   </words>
 </dictionary>

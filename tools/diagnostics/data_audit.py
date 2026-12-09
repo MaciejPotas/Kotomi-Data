@@ -131,8 +131,7 @@ def audit_project(project, dictionary=None, *, word_validator=None):
                     add('ERROR', key, identifier, f'Missing required field: {field}')
             contextual_translations = []
             for name, form in sorted(word.forms.items()):
-                if (form.target_translation or getattr(form, 'companion_translation', '')
-                        or form.agreement_translations):
+                if (form.contextual_translations or form.agreement_translations):
                     contextual_translations.append(name)
                 elif not form.translation.strip():
                     add('WARNING', key, identifier, f'Missing explicit form translation: {name}; no general or contextual translation is stored')
