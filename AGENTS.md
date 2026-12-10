@@ -24,6 +24,16 @@
 - Share realization decisions between solver, renderer, validation and diagnostics. Verify every execution path that implements the same language contract, including alternative agreement and bound rendering.
 - Require combined data only for real conflicts. Treat equivalent values and disjoint agreement entries as compatible. Prove an analogous case can be added solely through data with an independent fixture.
 
+## Linguistic integrity and grammatical ownership
+
+- Linguistic correctness, lexical integrity and architectural correctness are mandatory. Never sacrifice any of them to obtain a correct-looking sentence, a passing test or a clean diagnostic.
+- Keep canonical lexical values independent of individual patterns. Use the designated contracts for inflection, contextual translations, grammatical relations and sentence realization. Never append construction-specific particles, prepositions, pronouns or endings to a lexical value to make one pattern work. A standalone `ちかく` (近く) must not become `ちかくに` because a construction needs に. Fixed expressions and genuinely lexicalized elements are valid when represented according to their actual dictionary contract; do not strip them mechanically.
+- Never alter a word's meaning, classification, semantic categories, compatibility metadata or translations, duplicate entries, or weaken validation merely to make a construction generate. Distinct meanings or grammatical functions may justify distinct entries when the existing model calls for them.
+- Before modifying linguistic data, identify the canonical owner of the problem, inspect analogous entries and verify meaning, reading, spelling, grammatical classification, applicable forms and restrictions. Verify uncertain values against reliable linguistic references; do not invent missing forms or categories. Report unresolved uncertainty rather than guessing.
+- If the current architecture cannot express a valid construction, report the missing capability and propose a generic solution at its canonical owner. Do not conceal it with data workarounds or expand implementation scope without authorization.
+- Review changed lexical values separately from generated sentences. Where applicable, verify intended and alternative grammatical contexts, ordinary vocabulary usage, and unchanged behavior. XML validity and successful generation alone do not prove linguistic correctness. Report verification evidence, uncertainty and pending checks.
+- Follow the examples and review checklist in [the linguistic integrity guide](docs/eng/linguistic_integrity.md) ([Polish](docs/pl/linguistic_integrity.md)).
+
 ## Test and Content rules
 
 - New tests must use bounded, versioned fixtures. Never load, copy or regenerate fixtures from production vocabulary during tests.
