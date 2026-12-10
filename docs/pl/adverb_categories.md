@@ -24,6 +24,7 @@ kategorie, których jeszcze nie przypisano żadnemu słowu:
     <category id="manner" />
     <category id="degree" />
     <category id="focus" />
+    <category id="place" />
   </categories>
   <words>
     <word id="mainichi" kana="まいにち" kanji="毎日"
@@ -41,6 +42,7 @@ kategorie, których jeszcze nie przypisano żadnemu słowu:
 | `manner` | Jak wykonywana jest czynność | ゆっくり |
 | `degree` | Stopień lub intensywność | とても |
 | `focus` | Wyróżnienie | とくに |
+| `place` | Gdzie | ちかく |
 
 To deklaracje Content, a nie lista zaszyta w GUI. Własne ID kategorii mają format
 `[a-z][a-z0-9_]*`. Puste i błędne ID, powtórzone deklaracje, powtórzone przypisania

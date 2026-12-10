@@ -23,6 +23,7 @@ The dictionary owns its catalog, which may include values not yet used by words:
     <category id="manner" />
     <category id="degree" />
     <category id="focus" />
+    <category id="place" />
   </categories>
   <words>
     <word id="mainichi" kana="まいにち" kanji="毎日"
@@ -40,6 +41,7 @@ The dictionary owns its catalog, which may include values not yet used by words:
 | `manner` | How an action is performed | ゆっくり |
 | `degree` | Intensity | とても |
 | `focus` | Emphasis or focus | とくに |
+| `place` | Where | ちかく |
 
 These are Content declarations, not a GUI enum. Custom catalog IDs match
 `[a-z][a-z0-9_]*`. Empty/malformed IDs, duplicate declarations, duplicate
