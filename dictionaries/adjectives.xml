@@ -2024,7 +2024,7 @@
         <override classes="plural_masculine_personal" cases="instrumental" value="dużymi" />
       </polish_forms>
     </word>
-    <word id="osoi" kana="おそい" kanji="遅い" type="i_adjective" translation="wolny">
+    <word id="osoi" kana="おそい" kanji="遅い" type="i_adjective" translation="wolny, późny">
       <describes categories="person animal vehicle" />
       <forms>
         <form ref="predicate_plain_nonpast" kana="おそい" translation="jest wolny" kanji="遅い" />
@@ -3517,6 +3517,234 @@
         <override classes="plural_masculine_personal" cases="genitive accusative locative" value="głównych" />
         <override classes="plural_masculine_personal" cases="dative" value="głównym" />
         <override classes="plural_masculine_personal" cases="instrumental" value="głównymi" />
+      </polish_forms>
+    </word>
+    <word id="koudai" kana="こうだい" kanji="広大" type="na_adjective" translation="ogromny, rozległy, bezkresny" romaji="koudai">
+      <describes categories="place" />
+      <forms>
+        <form ref="predicate_plain_nonpast" kana="こうだいだ" kanji="広大だ" translation="jest ogromny" romaji="koudaida" />
+        <form ref="predicate_polite_nonpast" kana="こうだいです" kanji="広大です" translation="jest ogromny" romaji="koudaidesu" />
+        <form ref="predicate_plain_negative" kana="こうだいじゃない" kanji="広大じゃない" translation="nie jest ogromny" romaji="koudaijanai" />
+        <form ref="predicate_polite_negative" kana="こうだいではありません" kanji="広大ではありません" translation="nie jest ogromny" romaji="koudaidehaarimasen" />
+        <form ref="predicate_plain_past" kana="こうだいだった" kanji="広大だった" translation="był ogromny" romaji="koudaidatta" />
+        <form ref="predicate_polite_past" kana="こうだいでした" kanji="広大でした" translation="był ogromny" romaji="koudaideshita" />
+        <form ref="predicate_plain_past_negative" kana="こうだいではなかった" kanji="広大ではなかった" translation="nie był ogromny" romaji="koudaidehanakatta" />
+        <form ref="predicate_polite_past_negative" kana="こうだいではありませんでした" kanji="広大ではありませんでした" translation="nie był ogromny" romaji="koudaidehaarimasendeshita" />
+        <form ref="attributive_nonpast" kana="こうだいな" kanji="広大な" translation="ogromny" romaji="koudaina" />
+        <form ref="connective" kana="こうだいで" kanji="広大で" translation="ogromny" romaji="koudaide" />
+        <form ref="adverbial" kana="こうだいに" kanji="広大に" translation="ogromnie" romaji="koudaini" />
+        <form ref="conditional" kana="こうだいなら" kanji="広大なら" translation="jeśli jest ogromny" romaji="koudainara" />
+        <form ref="nominalized" kana="こうだいさ" kanji="広大さ" translation="ogrom" romaji="koudaisa" />
+        <form ref="appearance_sou" kana="こうだいそう" kanji="広大そう" translation="wygląda na ogromny" romaji="koudaisou" />
+        <form ref="excessive_sugiru" kana="こうだいすぎる" kanji="広大すぎる" translation="zbyt ogromny" romaji="koudaisugiru" />
+      </forms>
+      <polish_forms>
+        <common cases="nominative accusative vocative" value="ogromny" />
+        <common cases="genitive" value="ogromnego" />
+        <common cases="dative" value="ogromnemu" />
+        <common cases="instrumental locative" value="ogromnym" />
+        <override classes="masculine_personal masculine_animate" cases="accusative" value="ogromnego" />
+        <override classes="feminine" cases="nominative vocative" value="ogromna" />
+        <override classes="feminine" cases="genitive dative locative" value="ogromnej" />
+        <override classes="feminine" cases="accusative instrumental" value="ogromną" />
+        <override classes="neuter plural_non_masculine_personal" cases="nominative accusative vocative" value="ogromne" />
+        <override classes="plural_non_masculine_personal" cases="genitive locative" value="ogromnych" />
+        <override classes="plural_non_masculine_personal" cases="dative" value="ogromnym" />
+        <override classes="plural_non_masculine_personal" cases="instrumental" value="ogromnymi" />
+        <override classes="plural_masculine_personal" cases="nominative vocative" value="ogromni" />
+        <override classes="plural_masculine_personal" cases="genitive accusative locative" value="ogromnych" />
+        <override classes="plural_masculine_personal" cases="dative" value="ogromnym" />
+        <override classes="plural_masculine_personal" cases="instrumental" value="ogromnymi" />
+      </polish_forms>
+    </word>
+    <word id="mijikai" kana="みじかい" kanji="短い" type="i_adjective" translation="krótki" romaji="mijikai">
+      <describes categories="text duration" />
+      <forms>
+        <form ref="predicate_plain_nonpast" kana="みじかい" kanji="短い" translation="jest krótki" romaji="mijikai" />
+        <form ref="predicate_polite_nonpast" kana="みじかいです" kanji="短いです" translation="jest krótki" romaji="mijikaidesu" />
+        <form ref="predicate_plain_negative" kana="みじかくない" kanji="短くない" translation="nie jest krótki" romaji="mijikakunai" />
+        <form ref="predicate_polite_negative" kana="みじかくないです" kanji="短くないです" translation="nie jest krótki" romaji="mijikakunaidesu" />
+        <form ref="predicate_plain_past" kana="みじかかった" kanji="短かった" translation="był krótki" romaji="mijikakatta" />
+        <form ref="predicate_polite_past" kana="みじかかったです" kanji="短かったです" translation="był krótki" romaji="mijikakattadesu" />
+        <form ref="predicate_plain_past_negative" kana="みじかくなかった" kanji="短くなかった" translation="nie był krótki" romaji="mijikakunakatta" />
+        <form ref="predicate_polite_past_negative" kana="みじかくなかったです" kanji="短くなかったです" translation="nie był krótki" romaji="mijikakunakattadesu" />
+        <form ref="attributive_nonpast" kana="みじかい" kanji="短い" translation="krótki" romaji="mijikai" />
+        <form ref="connective" kana="みじかくて" kanji="短くて" translation="krótki" romaji="mijikakute" />
+        <form ref="adverbial" kana="みじかく" kanji="短く" translation="krótko" romaji="mijikaku" />
+        <form ref="conditional" kana="みじかければ" kanji="短ければ" translation="jeśli jest krótki" romaji="mijikakereba" />
+        <form ref="nominalized" kana="みじかさ" kanji="短さ" translation="krótkość" romaji="mijikasa" />
+        <form ref="appearance_sou" kana="みじかそう" kanji="短そう" translation="wydaje się krótki" romaji="mijikasou" />
+        <form ref="excessive_sugiru" kana="みじかすぎる" kanji="短すぎる" translation="zbyt krótki" romaji="mijikasugiru" />
+      </forms>
+      <polish_forms>
+        <common cases="nominative accusative vocative" value="krótki" />
+        <common cases="genitive" value="krótkiego" />
+        <common cases="dative" value="krótkiemu" />
+        <common cases="instrumental locative" value="krótkim" />
+        <override classes="masculine_personal masculine_animate" cases="accusative" value="krótkiego" />
+        <override classes="feminine" cases="nominative vocative" value="krótka" />
+        <override classes="feminine" cases="genitive dative locative" value="krótkiej" />
+        <override classes="feminine" cases="accusative instrumental" value="krótką" />
+        <override classes="neuter plural_non_masculine_personal" cases="nominative accusative vocative" value="krótkie" />
+        <override classes="plural_non_masculine_personal" cases="genitive locative" value="krótkich" />
+        <override classes="plural_non_masculine_personal" cases="dative" value="krótkim" />
+        <override classes="plural_non_masculine_personal" cases="instrumental" value="krótkimi" />
+        <override classes="plural_masculine_personal" cases="nominative vocative" value="krótcy" />
+        <override classes="plural_masculine_personal" cases="genitive accusative locative" value="krótkich" />
+        <override classes="plural_masculine_personal" cases="dative" value="krótkim" />
+        <override classes="plural_masculine_personal" cases="instrumental" value="krótkimi" />
+      </polish_forms>
+    </word>
+    <word id="tanki_short_tempered" kana="たんき" kanji="短気" type="na_adjective" translation="porywczy, wybuchowy" romaji="tanki">
+      <describes categories="person" />
+      <forms>
+        <form ref="predicate_plain_nonpast" kana="たんきだ" kanji="短気だ" translation="jest porywczy" romaji="tankida" />
+        <form ref="predicate_polite_nonpast" kana="たんきです" kanji="短気です" translation="jest porywczy" romaji="tankidesu" />
+        <form ref="predicate_plain_negative" kana="たんきじゃない" kanji="短気じゃない" translation="nie jest porywczy" romaji="tankijanai" />
+        <form ref="predicate_polite_negative" kana="たんきではありません" kanji="短気ではありません" translation="nie jest porywczy" romaji="tankidehaarimasen" />
+        <form ref="predicate_plain_past" kana="たんきだった" kanji="短気だった" translation="był porywczy" romaji="tankidatta" />
+        <form ref="predicate_polite_past" kana="たんきでした" kanji="短気でした" translation="był porywczy" romaji="tankideshita" />
+        <form ref="predicate_plain_past_negative" kana="たんきではなかった" kanji="短気ではなかった" translation="nie był porywczy" romaji="tankidehanakatta" />
+        <form ref="predicate_polite_past_negative" kana="たんきではありませんでした" kanji="短気ではありませんでした" translation="nie był porywczy" romaji="tankidehaarimasendeshita" />
+        <form ref="attributive_nonpast" kana="たんきな" kanji="短気な" translation="porywczy" romaji="tankina" />
+        <form ref="connective" kana="たんきで" kanji="短気で" translation="porywczy" romaji="tankide" />
+        <form ref="adverbial" kana="たんきに" kanji="短気に" translation="porywczo" romaji="tankini" />
+        <form ref="conditional" kana="たんきなら" kanji="短気なら" translation="jeśli jest porywczy" romaji="tankinara" />
+        <form ref="nominalized" kana="たんきさ" kanji="短気さ" translation="porywczość" romaji="tankisa" />
+        <form ref="appearance_sou" kana="たんきそう" kanji="短気そう" translation="wydaje się porywczy" romaji="tankisou" />
+        <form ref="excessive_sugiru" kana="たんきすぎる" kanji="短気すぎる" translation="zbyt porywczy" romaji="tankisugiru" />
+      </forms>
+      <polish_forms>
+        <common cases="nominative accusative vocative" value="porywczy" />
+        <common cases="genitive" value="porywczego" />
+        <common cases="dative" value="porywczemu" />
+        <common cases="instrumental locative" value="porywczym" />
+        <override classes="masculine_personal masculine_animate" cases="accusative" value="porywczego" />
+        <override classes="feminine" cases="nominative vocative" value="porywcza" />
+        <override classes="feminine" cases="genitive dative locative" value="porywczej" />
+        <override classes="feminine" cases="accusative instrumental" value="porywczą" />
+        <override classes="neuter plural_non_masculine_personal" cases="nominative accusative vocative" value="porywcze" />
+        <override classes="plural_non_masculine_personal" cases="genitive locative" value="porywczych" />
+        <override classes="plural_non_masculine_personal" cases="dative" value="porywczym" />
+        <override classes="plural_non_masculine_personal" cases="instrumental" value="porywczymi" />
+        <override classes="plural_masculine_personal" cases="nominative vocative" value="porywczy" />
+        <override classes="plural_masculine_personal" cases="genitive accusative locative" value="porywczych" />
+        <override classes="plural_masculine_personal" cases="dative" value="porywczym" />
+        <override classes="plural_masculine_personal" cases="instrumental" value="porywczymi" />
+      </polish_forms>
+    </word>
+    <word id="hayai_early" kana="はやい" kanji="早い" type="i_adjective" translation="wczesny" romaji="hayai">
+      <describes categories="duration" />
+      <forms>
+        <form ref="predicate_plain_nonpast" kana="はやい" kanji="早い" translation="jest wczesny" romaji="hayai" />
+        <form ref="predicate_polite_nonpast" kana="はやいです" kanji="早いです" translation="jest wczesny" romaji="hayaidesu" />
+        <form ref="predicate_plain_negative" kana="はやくない" kanji="早くない" translation="nie jest wczesny" romaji="hayakunai" />
+        <form ref="predicate_polite_negative" kana="はやくないです" kanji="早くないです" translation="nie jest wczesny" romaji="hayakunaidesu" />
+        <form ref="predicate_plain_past" kana="はやかった" kanji="早かった" translation="był wczesny" romaji="hayakatta" />
+        <form ref="predicate_polite_past" kana="はやかったです" kanji="早かったです" translation="był wczesny" romaji="hayakattadesu" />
+        <form ref="predicate_plain_past_negative" kana="はやくなかった" kanji="早くなかった" translation="nie był wczesny" romaji="hayakunakatta" />
+        <form ref="predicate_polite_past_negative" kana="はやくなかったです" kanji="早くなかったです" translation="nie był wczesny" romaji="hayakunakattadesu" />
+        <form ref="attributive_nonpast" kana="はやい" kanji="早い" translation="wczesny" romaji="hayai" />
+        <form ref="connective" kana="はやくて" kanji="早くて" translation="wczesny" romaji="hayakute" />
+        <form ref="adverbial" kana="はやく" kanji="早く" translation="wcześnie" romaji="hayaku" />
+        <form ref="conditional" kana="はやければ" kanji="早ければ" translation="jeśli jest wczesny" romaji="hayakereba" />
+        <form ref="nominalized" kana="はやさ" kanji="早さ" translation="wczesność" romaji="hayasa" />
+        <form ref="appearance_sou" kana="はやそう" kanji="早そう" translation="wydaje się wczesny" romaji="hayasou" />
+        <form ref="excessive_sugiru" kana="はやすぎる" kanji="早すぎる" translation="zbyt wczesny" romaji="hayasugiru" />
+      </forms>
+      <polish_forms>
+        <common cases="nominative accusative vocative" value="wczesny" />
+        <common cases="genitive" value="wczesnego" />
+        <common cases="dative" value="wczesnemu" />
+        <common cases="instrumental locative" value="wczesnym" />
+        <override classes="masculine_personal masculine_animate" cases="accusative" value="wczesnego" />
+        <override classes="feminine" cases="nominative vocative" value="wczesna" />
+        <override classes="feminine" cases="genitive dative locative" value="wczesnej" />
+        <override classes="feminine" cases="accusative instrumental" value="wczesną" />
+        <override classes="neuter plural_non_masculine_personal" cases="nominative accusative vocative" value="wczesne" />
+        <override classes="plural_non_masculine_personal" cases="genitive locative" value="wczesnych" />
+        <override classes="plural_non_masculine_personal" cases="dative" value="wczesnym" />
+        <override classes="plural_non_masculine_personal" cases="instrumental" value="wczesnymi" />
+        <override classes="plural_masculine_personal" cases="nominative vocative" value="wcześni" />
+        <override classes="plural_masculine_personal" cases="genitive accusative locative" value="wczesnych" />
+        <override classes="plural_masculine_personal" cases="dative" value="wczesnym" />
+        <override classes="plural_masculine_personal" cases="instrumental" value="wczesnymi" />
+      </polish_forms>
+    </word>
+    <word id="kigaru" kana="きがる" kanji="気軽" type="na_adjective" translation="swobodny, niezobowiązujący" romaji="kigaru">
+      <describes categories="clothing" />
+      <forms>
+        <form ref="predicate_plain_nonpast" kana="きがるだ" kanji="気軽だ" translation="jest swobodny" romaji="kigaruda" />
+        <form ref="predicate_polite_nonpast" kana="きがるです" kanji="気軽です" translation="jest swobodny" romaji="kigarudesu" />
+        <form ref="predicate_plain_negative" kana="きがるじゃない" kanji="気軽じゃない" translation="nie jest swobodny" romaji="kigarujanai" />
+        <form ref="predicate_polite_negative" kana="きがるではありません" kanji="気軽ではありません" translation="nie jest swobodny" romaji="kigarudehaarimasen" />
+        <form ref="predicate_plain_past" kana="きがるだった" kanji="気軽だった" translation="był swobodny" romaji="kigarudatta" />
+        <form ref="predicate_polite_past" kana="きがるでした" kanji="気軽でした" translation="był swobodny" romaji="kigarudeshita" />
+        <form ref="predicate_plain_past_negative" kana="きがるではなかった" kanji="気軽ではなかった" translation="nie był swobodny" romaji="kigarudehanakatta" />
+        <form ref="predicate_polite_past_negative" kana="きがるではありませんでした" kanji="気軽ではありませんでした" translation="nie był swobodny" romaji="kigarudehaarimasendeshita" />
+        <form ref="attributive_nonpast" kana="きがるな" kanji="気軽な" translation="swobodny" romaji="kigaruna" />
+        <form ref="connective" kana="きがるで" kanji="気軽で" translation="swobodny" romaji="kigarude" />
+        <form ref="adverbial" kana="きがるに" kanji="気軽に" translation="swobodnie, bez skrępowania" romaji="kigaruni" />
+        <form ref="conditional" kana="きがるなら" kanji="気軽なら" translation="jeśli jest swobodny" romaji="kigarunara" />
+        <form ref="nominalized" kana="きがるさ" kanji="気軽さ" translation="swoboda" romaji="kigarusa" />
+        <form ref="appearance_sou" kana="きがるそう" kanji="気軽そう" translation="wydaje się swobodny" romaji="kigarusou" />
+        <form ref="excessive_sugiru" kana="きがるすぎる" kanji="気軽すぎる" translation="zbyt swobodny" romaji="kigarusugiru" />
+      </forms>
+      <polish_forms>
+        <common cases="nominative accusative vocative" value="swobodny" />
+        <common cases="genitive" value="swobodnego" />
+        <common cases="dative" value="swobodnemu" />
+        <common cases="instrumental locative" value="swobodnym" />
+        <override classes="masculine_personal masculine_animate" cases="accusative" value="swobodnego" />
+        <override classes="feminine" cases="nominative vocative" value="swobodna" />
+        <override classes="feminine" cases="genitive dative locative" value="swobodnej" />
+        <override classes="feminine" cases="accusative instrumental" value="swobodną" />
+        <override classes="neuter plural_non_masculine_personal" cases="nominative accusative vocative" value="swobodne" />
+        <override classes="plural_non_masculine_personal" cases="genitive locative" value="swobodnych" />
+        <override classes="plural_non_masculine_personal" cases="dative" value="swobodnym" />
+        <override classes="plural_non_masculine_personal" cases="instrumental" value="swobodnymi" />
+        <override classes="plural_masculine_personal" cases="nominative vocative" value="swobodni" />
+        <override classes="plural_masculine_personal" cases="genitive accusative locative" value="swobodnych" />
+        <override classes="plural_masculine_personal" cases="dative" value="swobodnym" />
+        <override classes="plural_masculine_personal" cases="instrumental" value="swobodnymi" />
+      </polish_forms>
+    </word>
+    <word id="tegaru" kana="てがる" kanji="手軽" type="na_adjective" translation="łatwy, nieskomplikowany" romaji="tegaru">
+      <describes categories="food" />
+      <forms>
+        <form ref="predicate_plain_nonpast" kana="てがるだ" kanji="手軽だ" translation="jest nieskomplikowany" romaji="tegaruda" />
+        <form ref="predicate_polite_nonpast" kana="てがるです" kanji="手軽です" translation="jest nieskomplikowany" romaji="tegarudesu" />
+        <form ref="predicate_plain_negative" kana="てがるじゃない" kanji="手軽じゃない" translation="nie jest nieskomplikowany" romaji="tegarujanai" />
+        <form ref="predicate_polite_negative" kana="てがるではありません" kanji="手軽ではありません" translation="nie jest nieskomplikowany" romaji="tegarudehaarimasen" />
+        <form ref="predicate_plain_past" kana="てがるだった" kanji="手軽だった" translation="był nieskomplikowany" romaji="tegarudatta" />
+        <form ref="predicate_polite_past" kana="てがるでした" kanji="手軽でした" translation="był nieskomplikowany" romaji="tegarudeshita" />
+        <form ref="predicate_plain_past_negative" kana="てがるではなかった" kanji="手軽ではなかった" translation="nie był nieskomplikowany" romaji="tegarudehanakatta" />
+        <form ref="predicate_polite_past_negative" kana="てがるではありませんでした" kanji="手軽ではありませんでした" translation="nie był nieskomplikowany" romaji="tegarudehaarimasendeshita" />
+        <form ref="attributive_nonpast" kana="てがるな" kanji="手軽な" translation="nieskomplikowany" romaji="tegaruna" />
+        <form ref="connective" kana="てがるで" kanji="手軽で" translation="nieskomplikowany" romaji="tegarude" />
+        <form ref="adverbial" kana="てがるに" kanji="手軽に" translation="bez trudu" romaji="tegaruni" />
+        <form ref="conditional" kana="てがるなら" kanji="手軽なら" translation="jeśli jest nieskomplikowany" romaji="tegarunara" />
+        <form ref="nominalized" kana="てがるさ" kanji="手軽さ" translation="nieskomplikowanie" romaji="tegarusa" />
+        <form ref="appearance_sou" kana="てがるそう" kanji="手軽そう" translation="wydaje się nieskomplikowany" romaji="tegarusou" />
+        <form ref="excessive_sugiru" kana="てがるすぎる" kanji="手軽すぎる" translation="zbyt nieskomplikowany" romaji="tegarusugiru" />
+      </forms>
+      <polish_forms>
+        <common cases="nominative accusative vocative" value="nieskomplikowany" />
+        <common cases="genitive" value="nieskomplikowanego" />
+        <common cases="dative" value="nieskomplikowanemu" />
+        <common cases="instrumental locative" value="nieskomplikowanym" />
+        <override classes="masculine_personal masculine_animate" cases="accusative" value="nieskomplikowanego" />
+        <override classes="feminine" cases="nominative vocative" value="nieskomplikowana" />
+        <override classes="feminine" cases="genitive dative locative" value="nieskomplikowanej" />
+        <override classes="feminine" cases="accusative instrumental" value="nieskomplikowaną" />
+        <override classes="neuter plural_non_masculine_personal" cases="nominative accusative vocative" value="nieskomplikowane" />
+        <override classes="plural_non_masculine_personal" cases="genitive locative" value="nieskomplikowanych" />
+        <override classes="plural_non_masculine_personal" cases="dative" value="nieskomplikowanym" />
+        <override classes="plural_non_masculine_personal" cases="instrumental" value="nieskomplikowanymi" />
+        <override classes="plural_masculine_personal" cases="nominative vocative" value="nieskomplikowani" />
+        <override classes="plural_masculine_personal" cases="genitive accusative locative" value="nieskomplikowanych" />
+        <override classes="plural_masculine_personal" cases="dative" value="nieskomplikowanym" />
+        <override classes="plural_masculine_personal" cases="instrumental" value="nieskomplikowanymi" />
       </polish_forms>
     </word>
   </words>

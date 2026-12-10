@@ -1687,5 +1687,44 @@
       <cases language="pl" nominative="bezpański pies" genitive="bezpańskiego psa" dative="bezpańskiemu psu" accusative="bezpańskiego psa" instrumental="bezpańskim psem" locative="bezpańskim psie" vocative="bezpański psie" />
     </word>
     
+    <word id="ensoku" kana="えんそく" kanji="遠足" type="noun" category="abstract" translation="wycieczka" romaji="ensoku">
+      <counting>
+        <source_forms language="pl">
+          <form profile="few" cases="nominative" value="wycieczki" />
+          <form profile="few" cases="genitive" value="wycieczek" />
+          <form profile="few" cases="dative" value="wycieczkom" />
+          <form profile="few" cases="accusative" value="wycieczki" />
+          <form profile="few" cases="instrumental" value="wycieczkami" />
+          <form profile="few" cases="locative" value="wycieczkach" />
+          <form profile="few" cases="vocative" value="wycieczki" />
+          <form profile="many" cases="nominative" value="wycieczek" />
+          <form profile="many" cases="genitive" value="wycieczek" />
+          <form profile="many" cases="dative" value="wycieczkom" />
+          <form profile="many" cases="accusative" value="wycieczek" />
+          <form profile="many" cases="instrumental" value="wycieczkami" />
+          <form profile="many" cases="locative" value="wycieczkach" />
+          <form profile="many" cases="vocative" value="wycieczek" />
+        </source_forms>
+      </counting>
+      <agreement class="feminine" />
+      <cases language="pl" nominative="wycieczka" genitive="wycieczki" dative="wycieczce" accusative="wycieczkę" instrumental="wycieczką" locative="wycieczce" vocative="wycieczko" />
+    </word>
+    <word id="enpou" kana="えんぽう" kanji="遠方" type="noun" category="place" translation="odległe miejsce" romaji="enpou">
+      <agreement class="neuter" />
+      <cases language="pl" nominative="odległe miejsce" genitive="odległego miejsca" dative="odległemu miejscu" accusative="odległe miejsce" instrumental="odległym miejscem" locative="odległym miejscu" vocative="odległe miejsce" />
+      <relations language="pl" profile="place_w_do" />
+    </word>
+    <word id="taijuu" kana="たいじゅう" kanji="体重" type="noun" category="abstract" translation="masa ciała" romaji="taijuu">
+      <agreement class="feminine" />
+      <cases language="pl" nominative="masa ciała" genitive="masy ciała" dative="masie ciała" accusative="masę ciała" instrumental="masą ciała" locative="masie ciała" vocative="maso ciała" />
+    </word>
+    <word id="juuryoku" kana="じゅうりょく" kanji="重力" type="noun" category="abstract" translation="grawitacja" romaji="juuryoku">
+      <agreement class="feminine" />
+      <cases language="pl" nominative="grawitacja" genitive="grawitacji" dative="grawitacji" accusative="grawitację" instrumental="grawitacją" locative="grawitacji" vocative="grawitacjo" />
+    </word>
+    <word id="tanjikan" kana="たんじかん" kanji="短時間" type="noun" category="duration" translation="krótki czas" romaji="tanjikan">
+      <agreement class="masculine_inanimate" />
+      <cases language="pl" nominative="krótki czas" genitive="krótkiego czasu" dative="krótkiemu czasowi" accusative="krótki czas" instrumental="krótkim czasem" locative="krótkim czasie" vocative="krótki czasie" />
+    </word>
   </words>
 </dictionary>

@@ -6,6 +6,7 @@
     <category id="manner" />
     <category id="degree" />
     <category id="focus" />
+    <category id="place" />
   </categories>
   <words>
     <word id="tokuni" kana="とくに" kanji="特に" translation="szczególnie" categories="focus" />
@@ -24,5 +25,7 @@
     <word id="yoku" kana="よく" translation="często" categories="frequency" />
     <word id="yukkuri" kana="ゆっくり" translation="powoli" categories="manner" />
     <word id="totemo" kana="とても" translation="bardzo" categories="degree" />
+    <word id="chikaku_ni" kana="ちかくに" kanji="近くに" translation="w pobliżu" categories="place" romaji="chikakuni" />
+    <word id="souchou" kana="そうちょう" kanji="早朝" translation="wcześnie rano" categories="time" romaji="souchou" />
   </words>
 </dictionary>
