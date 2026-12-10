@@ -41,7 +41,7 @@ The dictionary owns its catalog, which may include values not yet used by words:
 | `manner` | How an action is performed | ゆっくり |
 | `degree` | Intensity | とても |
 | `focus` | Emphasis or focus | とくに |
-| `place` | Where | ちかくに |
+| `place` | Where | ちかく |
 
 These are Content declarations, not a GUI enum. Custom catalog IDs match
 `[a-z][a-z0-9_]*`. Empty/malformed IDs, duplicate declarations, duplicate

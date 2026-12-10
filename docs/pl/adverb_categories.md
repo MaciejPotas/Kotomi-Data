@@ -42,7 +42,7 @@ kategorie, których jeszcze nie przypisano żadnemu słowu:
 | `manner` | Jak wykonywana jest czynność | ゆっくり |
 | `degree` | Stopień lub intensywność | とても |
 | `focus` | Wyróżnienie | とくに |
-| `place` | Gdzie | ちかくに |
+| `place` | Gdzie | ちかく |
 
 To deklaracje Content, a nie lista zaszyta w GUI. Własne ID kategorii mają format
 `[a-z][a-z0-9_]*`. Puste i błędne ID, powtórzone deklaracje, powtórzone przypisania

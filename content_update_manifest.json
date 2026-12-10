@@ -15,8 +15,8 @@
     },
     {
       "path": "data/dictionaries/adverbs.xml",
-      "sha256": "d3f2944a1e07db7c505590e08df22b2fd3dab360e96de4f2d61153e27a87407d",
-      "url": "dictionaries/adverbs.xml?kotomi_sha256=d3f2944a1e07db7c505590e08df22b2fd3dab360e96de4f2d61153e27a87407d"
+      "sha256": "68b46ffbf3ad52a2f6c3276f7332aa038f1622f1d9f2cedcd2138a60dfabc222",
+      "url": "dictionaries/adverbs.xml?kotomi_sha256=68b46ffbf3ad52a2f6c3276f7332aa038f1622f1d9f2cedcd2138a60dfabc222"
     },
     {
       "path": "data/dictionaries/connectors.xml",
@@ -80,8 +80,8 @@
     },
     {
       "path": "data/lessons/lessons.xml",
-      "sha256": "38b2e184bf5554356baa831649c48c4f93bab7a18e6b72b2fdf74ff1ee4fde61",
-      "url": "lessons/lessons.xml?kotomi_sha256=38b2e184bf5554356baa831649c48c4f93bab7a18e6b72b2fdf74ff1ee4fde61"
+      "sha256": "ac298d7a90e27c3db58c50d0d793e375f2acfeebd417c249e70ecb9aae8eb4a5",
+      "url": "lessons/lessons.xml?kotomi_sha256=ac298d7a90e27c3db58c50d0d793e375f2acfeebd417c249e70ecb9aae8eb4a5"
     },
     {
       "path": "data/patterns/sentence_maps.xml",
