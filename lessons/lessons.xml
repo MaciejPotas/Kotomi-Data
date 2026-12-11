@@ -985,6 +985,118 @@
         <dictionary_ref dictionary="verbs" word="keishi_suru" />
       </word>
     </lesson>
+    <lesson id="ola_kanji_176_180" group="Ola" main="Kanji" name="176-180">
+      <word id="ola_kanji_176_180_001">
+        <dictionary_ref dictionary="verbs" word="ugoku" />
+      </word>
+      <word id="ola_kanji_176_180_002">
+        <dictionary_ref dictionary="verbs" word="ugokasu" />
+      </word>
+      <word id="ola_kanji_176_180_003">
+        <dictionary_ref dictionary="nouns" word="ugoki" />
+      </word>
+      <word id="ola_kanji_176_180_004">
+        <dictionary_ref dictionary="nouns" word="doubutsu" />
+      </word>
+      <word id="ola_kanji_176_180_005">
+        <dictionary_ref dictionary="verbs" word="hashiru" />
+      </word>
+      <word id="ola_kanji_176_180_006">
+        <dictionary_ref dictionary="nouns" word="sousha" />
+      </word>
+      <word id="ola_kanji_176_180_007">
+        <dictionary_ref dictionary="nouns" word="soukou" />
+      </word>
+      <word id="ola_kanji_176_180_008">
+        <dictionary_ref dictionary="verbs" word="matsu" />
+      </word>
+      <word id="ola_kanji_176_180_009">
+        <dictionary_ref dictionary="nouns" word="machiawase" />
+      </word>
+      <word id="ola_kanji_176_180_010">
+        <dictionary_ref dictionary="verbs" word="uru" />
+      </word>
+      <word id="ola_kanji_176_180_011">
+        <dictionary_ref dictionary="nouns" word="urimono" />
+      </word>
+      <word id="ola_kanji_176_180_012">
+        <dictionary_ref dictionary="nouns" word="baiten" />
+      </word>
+      <word id="ola_kanji_176_180_013">
+        <dictionary_ref dictionary="verbs" word="tsukau" />
+      </word>
+      <word id="ola_kanji_176_180_014">
+        <dictionary_ref dictionary="nouns" word="tsukaikata" />
+      </word>
+      <word id="ola_kanji_176_180_015">
+        <dictionary_ref dictionary="nouns" word="tenshi" />
+      </word>
+    </lesson>
+    <lesson id="ola_kanji_181_185" group="Ola" main="Kanji" name="181-185">
+      <word id="ola_kanji_181_185_001">
+        <dictionary_ref dictionary="verbs" word="noru_board" />
+      </word>
+      <word id="ola_kanji_181_185_002">
+        <dictionary_ref dictionary="nouns" word="norimono" />
+      </word>
+      <word id="ola_kanji_181_185_003">
+        <dictionary_ref dictionary="verbs" word="noseru" />
+      </word>
+      <word id="ola_kanji_181_185_004">
+        <dictionary_ref dictionary="verbs" word="joushasuru" />
+      </word>
+      <word id="ola_kanji_181_185_005">
+        <dictionary_ref dictionary="nouns" word="jouba" />
+      </word>
+      <word id="ola_kanji_181_185_006">
+        <dictionary_ref dictionary="verbs" word="oriru" />
+      </word>
+      <word id="ola_kanji_181_185_007">
+        <dictionary_ref dictionary="verbs" word="orosu" />
+      </word>
+      <word id="ola_kanji_181_185_008">
+        <dictionary_ref dictionary="verbs" word="furu" />
+      </word>
+      <word id="ola_kanji_181_185_009">
+        <dictionary_ref dictionary="nouns" word="noriori" />
+      </word>
+      <word id="ola_kanji_181_185_010">
+        <dictionary_ref dictionary="verbs" word="tsuku" />
+      </word>
+      <word id="ola_kanji_181_185_011">
+        <dictionary_ref dictionary="verbs" word="kiru" />
+      </word>
+      <word id="ola_kanji_181_185_012">
+        <dictionary_ref dictionary="nouns" word="uwagi" />
+      </word>
+      <word id="ola_kanji_181_185_013">
+        <dictionary_ref dictionary="verbs" word="okiru_get_up" />
+      </word>
+      <word id="ola_kanji_181_185_014">
+        <dictionary_ref dictionary="verbs" word="okosu" />
+      </word>
+      <word id="ola_kanji_181_185_015">
+        <dictionary_ref dictionary="verbs" word="okoru_event" />
+      </word>
+      <word id="ola_kanji_181_185_016">
+        <dictionary_ref dictionary="verbs" word="hayaokisuru" />
+      </word>
+      <word id="ola_kanji_181_185_017">
+        <dictionary_ref dictionary="expressions" word="engi_ga_ii" />
+      </word>
+      <word id="ola_kanji_181_185_018">
+        <dictionary_ref dictionary="verbs" word="neru_go_to_bed" />
+      </word>
+      <word id="ola_kanji_181_185_019">
+        <dictionary_ref dictionary="nouns" word="hirune" />
+      </word>
+      <word id="ola_kanji_181_185_020">
+        <dictionary_ref dictionary="nouns" word="shinshitsu" />
+      </word>
+      <word id="ola_kanji_181_185_021">
+        <dictionary_ref dictionary="nouns" word="shingu" />
+      </word>
+    </lesson>
     <lesson id="thematic_exchange" group="Tematyczne" main="Relacje i wymiana" name="Dawać, otrzymywać i pożyczać">
       <word id="thematic_verbs_ageru_give">
         <dictionary_ref dictionary="verbs" word="ageru_give" />

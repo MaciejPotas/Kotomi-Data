@@ -5,5 +5,6 @@
     <word id="shouganai" kana="しょうがない" translation="nic nie poradzisz (potocznie)" />
     <word id="ikkagetsu_ni" kana="いっかげつに" kanji="一か月に" translation="w miesiącu" />
     <word id="nijuu" kana="にじゅう" kanji="二重" translation="podwójny" romaji="nijuu" />
+    <word id="engi_ga_ii" kana="えんぎがいい" romaji="engi ga ii" kanji="縁起がいい" translation="dobrze wróżyć" />
   </words>
 </dictionary>

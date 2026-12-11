@@ -1726,5 +1726,227 @@
       <agreement class="masculine_inanimate" />
       <cases language="pl" nominative="krótki czas" genitive="krótkiego czasu" dative="krótkiemu czasowi" accusative="krótki czas" instrumental="krótkim czasem" locative="krótkim czasie" vocative="krótki czasie" />
     </word>
+    <word id="ugoki" kana="うごき" romaji="ugoki" kanji="動き" type="noun" category="abstract" translation="ruch">
+      <counting classes="general_item">
+        <source_forms language="pl">
+          <form profile="few" cases="nominative accusative vocative" value="ruchy" />
+          <form profile="few" cases="genitive" value="ruchów" />
+          <form profile="few" cases="dative" value="ruchom" />
+          <form profile="few" cases="instrumental" value="ruchami" />
+          <form profile="few" cases="locative" value="ruchach" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="ruchów" />
+          <form profile="many" cases="dative" value="ruchom" />
+          <form profile="many" cases="instrumental" value="ruchami" />
+          <form profile="many" cases="locative" value="ruchach" />
+        </source_forms>
+      </counting>
+      <agreement class="masculine_inanimate" />
+      <cases language="pl" nominative="ruch" genitive="ruchu" dative="ruchowi" accusative="ruch" instrumental="ruchem" locative="ruchu" vocative="ruchu" />
+    </word>
+    <word id="doubutsu" kana="どうぶつ" romaji="doubutsu" kanji="動物" type="noun" category="animal" translation="zwierzę">
+      <counting classes="small_animal">
+        <source_forms language="pl">
+          <form profile="few" cases="nominative accusative vocative" value="zwierzęta" />
+          <form profile="few" cases="genitive" value="zwierząt" />
+          <form profile="few" cases="dative" value="zwierzętom" />
+          <form profile="few" cases="instrumental" value="zwierzętami" />
+          <form profile="few" cases="locative" value="zwierzętach" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="zwierząt" />
+          <form profile="many" cases="dative" value="zwierzętom" />
+          <form profile="many" cases="instrumental" value="zwierzętami" />
+          <form profile="many" cases="locative" value="zwierzętach" />
+        </source_forms>
+      </counting>
+      <agreement class="neuter" />
+      <cases language="pl" nominative="zwierzę" genitive="zwierzęcia" dative="zwierzęciu" accusative="zwierzę" instrumental="zwierzęciem" locative="zwierzęciu" vocative="zwierzę" />
+    </word>
+    <word id="sousha" kana="そうしゃ" romaji="sousha" kanji="走者" type="noun" category="person" translation="biegacz">
+      <counting classes="person">
+        <source_forms language="pl">
+          <form profile="few" cases="nominative vocative" value="biegacze" />
+          <form profile="few" cases="genitive accusative" value="biegaczy" />
+          <form profile="few" cases="dative" value="biegaczom" />
+          <form profile="few" cases="instrumental" value="biegaczami" />
+          <form profile="few" cases="locative" value="biegaczach" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="biegaczy" />
+          <form profile="many" cases="dative" value="biegaczom" />
+          <form profile="many" cases="instrumental" value="biegaczami" />
+          <form profile="many" cases="locative" value="biegaczach" />
+        </source_forms>
+      </counting>
+      <agreement class="masculine_personal" />
+      <cases language="pl" nominative="biegacz" genitive="biegacza" dative="biegaczowi" accusative="biegacza" instrumental="biegaczem" locative="biegaczu" vocative="biegaczu" />
+    </word>
+    <word id="soukou" kana="そうこう" romaji="soukou" kanji="走行" type="noun" category="abstract" translation="jazda">
+      <agreement class="feminine" />
+      <cases language="pl" nominative="jazda" genitive="jazdy" dative="jeździe" accusative="jazdę" instrumental="jazdą" locative="jeździe" vocative="jazdo" />
+    </word>
+    <word id="machiawase" kana="まちあわせ" romaji="machiawase" kanji="待ち合わせ" type="noun" category="abstract" translation="umówione spotkanie">
+      <counting>
+        <source_forms language="pl">
+          <form profile="few" cases="nominative accusative vocative" value="umówione spotkania" />
+          <form profile="few" cases="genitive" value="umówionych spotkań" />
+          <form profile="few" cases="dative" value="umówionym spotkaniom" />
+          <form profile="few" cases="instrumental" value="umówionymi spotkaniami" />
+          <form profile="few" cases="locative" value="umówionych spotkaniach" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="umówionych spotkań" />
+          <form profile="many" cases="dative" value="umówionym spotkaniom" />
+          <form profile="many" cases="instrumental" value="umówionymi spotkaniami" />
+          <form profile="many" cases="locative" value="umówionych spotkaniach" />
+        </source_forms>
+      </counting>
+      <agreement class="neuter" />
+      <cases language="pl" nominative="umówione spotkanie" genitive="umówionego spotkania" dative="umówionemu spotkaniu" accusative="umówione spotkanie" instrumental="umówionym spotkaniem" locative="umówionym spotkaniu" vocative="umówione spotkanie" />
+    </word>
+    <word id="urimono" kana="うりもの" romaji="urimono" kanji="売り物" type="noun" category="thing" translation="towar na sprzedaż">
+      <counting classes="general_item">
+        <source_forms language="pl">
+          <form profile="few" cases="nominative accusative vocative" value="towary na sprzedaż" />
+          <form profile="few" cases="genitive" value="towarów na sprzedaż" />
+          <form profile="few" cases="dative" value="towarom na sprzedaż" />
+          <form profile="few" cases="instrumental" value="towarami na sprzedaż" />
+          <form profile="few" cases="locative" value="towarach na sprzedaż" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="towarów na sprzedaż" />
+          <form profile="many" cases="dative" value="towarom na sprzedaż" />
+          <form profile="many" cases="instrumental" value="towarami na sprzedaż" />
+          <form profile="many" cases="locative" value="towarach na sprzedaż" />
+        </source_forms>
+      </counting>
+      <agreement class="masculine_inanimate" />
+      <cases language="pl" nominative="towar na sprzedaż" genitive="towaru na sprzedaż" dative="towarowi na sprzedaż" accusative="towar na sprzedaż" instrumental="towarem na sprzedaż" locative="towarze na sprzedaż" vocative="towarze na sprzedaż" />
+    </word>
+    <word id="baiten" kana="ばいてん" romaji="baiten" kanji="売店" type="noun" category="place" translation="kiosk">
+      <counting classes="building">
+        <source_forms language="pl">
+          <form profile="few" cases="nominative accusative vocative" value="kioski" />
+          <form profile="few" cases="genitive" value="kiosków" />
+          <form profile="few" cases="dative" value="kioskom" />
+          <form profile="few" cases="instrumental" value="kioskami" />
+          <form profile="few" cases="locative" value="kioskach" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="kiosków" />
+          <form profile="many" cases="dative" value="kioskom" />
+          <form profile="many" cases="instrumental" value="kioskami" />
+          <form profile="many" cases="locative" value="kioskach" />
+        </source_forms>
+      </counting>
+      <agreement class="masculine_inanimate" />
+      <relations language="pl" profile="place_w_do" />
+      <cases language="pl" nominative="kiosk" genitive="kiosku" dative="kioskowi" accusative="kiosk" instrumental="kioskiem" locative="kiosku" vocative="kiosku" />
+    </word>
+    <word id="tsukaikata" kana="つかいかた" romaji="tsukaikata" kanji="使い方" type="noun" category="abstract" translation="sposób użycia">
+      <counting classes="general_item">
+        <source_forms language="pl">
+          <form profile="few" cases="nominative accusative vocative" value="sposoby użycia" />
+          <form profile="few" cases="genitive" value="sposobów użycia" />
+          <form profile="few" cases="dative" value="sposobom użycia" />
+          <form profile="few" cases="instrumental" value="sposobami użycia" />
+          <form profile="few" cases="locative" value="sposobach użycia" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="sposobów użycia" />
+          <form profile="many" cases="dative" value="sposobom użycia" />
+          <form profile="many" cases="instrumental" value="sposobami użycia" />
+          <form profile="many" cases="locative" value="sposobach użycia" />
+        </source_forms>
+      </counting>
+      <agreement class="masculine_inanimate" />
+      <cases language="pl" nominative="sposób użycia" genitive="sposobu użycia" dative="sposobowi użycia" accusative="sposób użycia" instrumental="sposobem użycia" locative="sposobie użycia" vocative="sposobie użycia" />
+    </word>
+    <word id="tenshi" kana="てんし" romaji="tenshi" kanji="天使" type="noun" category="person" translation="anioł">
+      <counting classes="person">
+        <source_forms language="pl">
+          <form profile="few" cases="nominative vocative" value="aniołowie" />
+          <form profile="few" cases="genitive accusative" value="aniołów" />
+          <form profile="few" cases="dative" value="aniołom" />
+          <form profile="few" cases="instrumental" value="aniołami" />
+          <form profile="few" cases="locative" value="aniołach" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="aniołów" />
+          <form profile="many" cases="dative" value="aniołom" />
+          <form profile="many" cases="instrumental" value="aniołami" />
+          <form profile="many" cases="locative" value="aniołach" />
+        </source_forms>
+      </counting>
+      <agreement class="masculine_personal" />
+      <cases language="pl" nominative="anioł" genitive="anioła" dative="aniołowi" accusative="anioła" instrumental="aniołem" locative="aniele" vocative="aniele" />
+    </word>
+    <word id="norimono" kana="のりもの" romaji="norimono" kanji="乗り物" type="noun" category="vehicle" translation="pojazd">
+      <counting classes="machine">
+        <source_forms language="pl">
+          <form profile="few" cases="nominative accusative vocative" value="pojazdy" />
+          <form profile="few" cases="genitive" value="pojazdów" />
+          <form profile="few" cases="dative" value="pojazdom" />
+          <form profile="few" cases="instrumental" value="pojazdami" />
+          <form profile="few" cases="locative" value="pojazdach" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="pojazdów" />
+          <form profile="many" cases="dative" value="pojazdom" />
+          <form profile="many" cases="instrumental" value="pojazdami" />
+          <form profile="many" cases="locative" value="pojazdach" />
+        </source_forms>
+      </counting>
+      <agreement class="masculine_inanimate" />
+      <cases language="pl" nominative="pojazd" genitive="pojazdu" dative="pojazdowi" accusative="pojazd" instrumental="pojazdem" locative="pojeździe" vocative="pojeździe" />
+    </word>
+    <word id="jouba" kana="じょうば" romaji="jouba" kanji="乗馬" type="noun" category="abstract" translation="jazda konna">
+      <agreement class="feminine" />
+      <cases language="pl" nominative="jazda konna" genitive="jazdy konnej" dative="jeździe konnej" accusative="jazdę konną" instrumental="jazdą konną" locative="jeździe konnej" vocative="jazdo konna" />
+    </word>
+    <word id="noriori" kana="のりおり" romaji="noriori" kanji="乗り降り" type="noun" category="abstract" translation="wsiadanie i wysiadanie">
+      <agreement class="neuter" />
+      <cases language="pl" nominative="wsiadanie i wysiadanie" genitive="wsiadania i wysiadania" dative="wsiadaniu i wysiadaniu" accusative="wsiadanie i wysiadanie" instrumental="wsiadaniem i wysiadaniem" locative="wsiadaniu i wysiadaniu" vocative="wsiadanie i wysiadanie" />
+    </word>
+    <word id="uwagi" kana="うわぎ" romaji="uwagi" kanji="上着" type="noun" category="clothing" translation="okrycie wierzchnie">
+      <counting classes="garment">
+        <source_forms language="pl">
+          <form profile="few" cases="nominative accusative vocative" value="okrycia wierzchnie" />
+          <form profile="few" cases="genitive" value="okryć wierzchnich" />
+          <form profile="few" cases="dative" value="okryciom wierzchnim" />
+          <form profile="few" cases="instrumental" value="okryciami wierzchnimi" />
+          <form profile="few" cases="locative" value="okryciach wierzchnich" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="okryć wierzchnich" />
+          <form profile="many" cases="dative" value="okryciom wierzchnim" />
+          <form profile="many" cases="instrumental" value="okryciami wierzchnimi" />
+          <form profile="many" cases="locative" value="okryciach wierzchnich" />
+        </source_forms>
+      </counting>
+      <agreement class="neuter" />
+      <cases language="pl" nominative="okrycie wierzchnie" genitive="okrycia wierzchniego" dative="okryciu wierzchniemu" accusative="okrycie wierzchnie" instrumental="okryciem wierzchnim" locative="okryciu wierzchnim" vocative="okrycie wierzchnie" />
+    </word>
+    <word id="hirune" kana="ひるね" romaji="hirune" kanji="昼寝" type="noun" category="abstract" translation="drzemka">
+      <counting>
+        <source_forms language="pl">
+          <form profile="few" cases="nominative accusative vocative" value="drzemki" />
+          <form profile="few" cases="genitive" value="drzemek" />
+          <form profile="few" cases="dative" value="drzemkom" />
+          <form profile="few" cases="instrumental" value="drzemkami" />
+          <form profile="few" cases="locative" value="drzemkach" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="drzemek" />
+          <form profile="many" cases="dative" value="drzemkom" />
+          <form profile="many" cases="instrumental" value="drzemkami" />
+          <form profile="many" cases="locative" value="drzemkach" />
+        </source_forms>
+      </counting>
+      <agreement class="feminine" />
+      <cases language="pl" nominative="drzemka" genitive="drzemki" dative="drzemce" accusative="drzemkę" instrumental="drzemką" locative="drzemce" vocative="drzemko" />
+    </word>
+    <word id="shinshitsu" kana="しんしつ" romaji="shinshitsu" kanji="寝室" type="noun" category="building" translation="sypialnia">
+      <counting classes="general_item">
+        <source_forms language="pl">
+          <form profile="few" cases="nominative accusative vocative" value="sypialnie" />
+          <form profile="few" cases="genitive" value="sypialni" />
+          <form profile="few" cases="dative" value="sypialniom" />
+          <form profile="few" cases="instrumental" value="sypialniami" />
+          <form profile="few" cases="locative" value="sypialniach" />
+          <form profile="many" cases="nominative genitive accusative vocative" value="sypialni" />
+          <form profile="many" cases="dative" value="sypialniom" />
+          <form profile="many" cases="instrumental" value="sypialniami" />
+          <form profile="many" cases="locative" value="sypialniach" />
+        </source_forms>
+      </counting>
+      <agreement class="feminine" />
+      <relations language="pl" profile="place_w_do" />
+      <cases language="pl" nominative="sypialnia" genitive="sypialni" dative="sypialni" accusative="sypialnię" instrumental="sypialnią" locative="sypialni" vocative="sypialnio" />
+    </word>
+    <word id="shingu" kana="しんぐ" romaji="shingu" kanji="寝具" type="noun" category="thing" translation="pościel">
+      <agreement class="feminine" />
+      <cases language="pl" nominative="pościel" genitive="pościeli" dative="pościeli" accusative="pościel" instrumental="pościelą" locative="pościeli" vocative="pościeli" />
+    </word>
   </words>
 </dictionary>
