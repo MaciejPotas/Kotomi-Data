@@ -22,7 +22,9 @@
   <category id="duration" parent="availability_reason" selectable="true" label="Duration" />
   <category id="music" parent="media" selectable="true" label="Music and musical pieces" />
   <category id="building" parent="place" selectable="true" label="Building" />
-  <category id="attendance_facility" parent="building" selectable="true" label="Attendance facility" />
+  <category id="building_structure" parent="building" selectable="true" label="Building structure" />
+  <category id="room" parent="building" selectable="true" label="Room" />
+  <category id="attendance_facility" parent="building_structure" selectable="true" label="Attendance facility" />
   <category id="weekday" parent="abstract" selectable="true" label="Weekday" />
   <category id="country" parent="place" selectable="true" label="Country" />
 </noun_categories>

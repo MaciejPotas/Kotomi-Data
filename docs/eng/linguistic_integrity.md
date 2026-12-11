@@ -33,3 +33,24 @@ For every changed lexical entry or linguistic contract, apply the relevant check
 Use bounded independent fixtures for unit tests and the existing separate Content diagnostics for production data. Report exact checks, results, uncertainties, and pending verification. A successful XML check or generated example is not enough on its own.
 
 See [dictionary and context vocabulary contracts](context_vocabulary.md) and [contextual translations](contextual_translations.md).
+
+## Applicable verb forms
+
+A form name in the grammar catalog can be authored for a suitable lexical
+sense. For the audited legacy verbs, the application release check requires
+the established paradigm, with reviewed exclusions in its existing
+`nonproductive` table. `progressive` and `desiderative` remain optional in
+that audit. A missing required form is a data error. A reviewed exclusion
+also rejects an artificial completion. The separate Data audit treats absent
+forms as inventory unless a pattern specifically requires a fixed form from
+a fixed word. For ordinary weather `furu`,
+`potential` and a standalone forecasting `volitional` are excluded from the
+study paradigm. The imperative can express a wish, the passive can describe
+being caught in the rain, and the causative can describe inducing precipitation.
+
+The form named `progressive` stores the Japanese ～ている surface. Choose the
+Polish gloss for the lexical sense and construction. Check activity in progress,
+habit, and resulting state or completion separately. For instance, boarding and
+disembarking can express a result, early rising can express a habit, and rain
+falling can express an ongoing event. Where a resulting state requires different
+government, review the supported construction before enabling a bound argument.

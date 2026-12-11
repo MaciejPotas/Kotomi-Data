@@ -36,3 +36,27 @@ Zwiększ rewizję w `content_revision.json` i odtwórz `content_update_manifest.
 narzędziem `write_content_manifest` z Kotomi. Kategorie, używające ich słowa i
 wzorce muszą trafić do jednego kompletnego snapshotu Content. Deklaracja kategorii
 nie zmienia tłumaczeń, form, algorytmu liczebników ani semantyki DSL.
+
+## Budynki i pomieszczenia
+
+W publikowanych danych `building` zachowuje szerokie znaczenie używane przez
+konstrukcje wejścia, przydawki miejsca i istniejące filtry. Samodzielna budowla
+otrzymuje `building_structure`, a pomieszczenie `room`. Obie kategorie
+dziedziczą po `building`, a `attendance_facility` po `building_structure`.
+Szkoła i sala gimnastyczna zachowują rolę miejsca uczęszczania. Kuchnia,
+sypialnia, pomieszczenie biurowe i pokój pozostają dostępne dla `hairu` oraz
+zwykłych relacji miejsca i celu. `baiten` zachowuje `place`, bo punkt sprzedaży
+wewnątrz innego obiektu może być stoiskiem.
+
+Wybieraj najwęższą kategorię zgodną ze znaczeniem i zakresem roli. `tateru`
+przyjmuje `building_structure`, w tym nową budowlę lub placówkę bez dopisywania
+jej identyfikatora. Używaj dokładnych ID, gdy rzeczywistego ograniczenia
+leksykalnego nie można wyrazić kategoriami. Klasy liczników i polskie profile
+relacji są niezależne od kategorii rzeczownika.
+
+Obie podkategorie korzystają z istniejącego katalogu Content. Starsze katalogi
+i własne rzeczowniki użytkownika opisane jako `building` nadal się wczytują
+i zachowują szerokie dopasowanie. Aby użyć takiego słowa w konstrukcji
+wymagającej szczegółowej kategorii, wybierz ją w Studio według znaczenia.
+Słownictwo użytkownika nie jest przeklasyfikowywane automatycznie. Publikuj
+katalog i odwołania w słownikach razem w manifeście Content.
