@@ -6,6 +6,8 @@ entry; lessons and context pools refer to it. `kinou` belongs to `adverbs`.
 used by any number of lessons and pools without copying its translation or kana.
 The retired `time_expressions` dictionary is not a separate source of words.
 
+Before authoring or changing lexical values, follow the [linguistic integrity guide](linguistic_integrity.md).
+
 ## Dictionary ID, schema and placeholder kind
 
 | Dictionary ID | Schema | Token | Selection | Realization |

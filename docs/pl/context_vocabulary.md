@@ -6,6 +6,8 @@ w `nouns` i może być używane przez dowolny kontekst. Jedno słowo może nale�
 wielu lekcji i pul bez kopiowania tłumaczenia lub kany. Wycofany słownik
 `time_expressions` nie stanowi osobnego źródła słów.
 
+Przed tworzeniem lub zmianą wartości leksykalnych stosuj [zasady integralności językowej](linguistic_integrity.md).
+
 ## ID słownika, schemat i rodzaj tokena
 
 | ID słownika | Schemat | Token | Wybór | Realizacja |
