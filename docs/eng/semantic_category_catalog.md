@@ -35,3 +35,27 @@ Increment `content_revision.json` and regenerate `content_update_manifest.json`
 with Kotomi's `write_content_manifest` tooling. All category changes must be in
 the same Content snapshot as the words and patterns using them. No translation,
 form, counting algorithm or DSL semantics are changed by a category declaration.
+
+## Buildings and rooms
+
+In the shipped Content, `building` retains its broad meaning for places that
+can be entered, location-relative patterns and existing filters. Classify
+a freestanding structure as `building_structure` and an indoor room as
+`room`. Both inherit `building`. The `attendance_facility` category inherits
+`building_structure`. A school or a gym keeps its attendance role. A kitchen,
+bedroom, office room or generic room stays available for `hairu` and ordinary
+location and destination relations. `baiten` remains `place` because a shop
+counter within another facility need not be a building.
+
+Use the most specific meaning-based category when it covers a role. `tateru`
+accepts `building_structure`, including a newly added structure or attendance
+facility without a word-ID list. Use exact IDs only for a genuine lexical
+restriction that the available categories cannot express. Counting classes
+and Polish relation profiles remain independent of noun categories.
+
+The two categories use the existing Content-owned catalog. Older catalogs and
+unmodified user nouns classified as `building` stay readable and keep broad
+membership. To offer such a noun to a construction requiring a specific leaf,
+classify it in Studio according to its meaning. No automatic reclassification
+of local vocabulary is performed. Update the category catalog and its noun
+and verb references together through the Content manifest.

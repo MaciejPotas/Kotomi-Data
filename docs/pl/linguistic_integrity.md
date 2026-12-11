@@ -33,3 +33,24 @@ Dla każdego zmienianego wpisu lub kontraktu językowego wykonaj właściwe kont
 Stosuj małe niezależne fixtures w testach jednostkowych oraz istniejące oddzielne diagnostyki Content dla danych produkcyjnych. Raportuj dokładne kontrole, wyniki, wątpliwości i oczekujące sprawdzenia. Poprawny XML lub pojedyncze wygenerowane zdanie nie wystarczają jako dowód.
 
 Zobacz [kontrakty słowników i słownictwa kontekstowego](context_vocabulary.md) oraz [tłumaczenia kontekstowe](contextual_translations.md).
+
+## Formy właściwe dla danego znaczenia czasownika
+
+Nazwę formy z katalogu gramatyki można wykorzystać w odpowiednim znaczeniu
+leksykalnym. Dla czasowników objętych historycznym audytem kontrola wydania
+aplikacji wymaga ustalonego paradygmatu z uzasadnionymi wyłączeniami w tabeli
+`nonproductive`. Formy `progressive` i `desiderative` pozostają w tej kontroli
+opcjonalne. Brak wymaganej formy jest błędem danych. Uzasadnione wyłączenie
+oznacza również, że kontrola odrzuci sztuczne uzupełnienie. Osobny audyt Data
+traktuje brak formy jako informację, chyba że wzorzec wymaga stałej formy
+konkretnego słowa. W podstawowym
+pogodowym znaczeniu `furu` fiszki pomijają formę potencjalną oraz samodzielne
+`volitional` w funkcji prognozy. Rozkaźnik może wyrażać życzenie, strona bierna
+może opisywać zaskoczenie przez deszcz, a forma kauzatywna wywołanie opadu.
+
+Nazwa `progressive` oznacza tu zapis japońskiego ～ている. Polski przekład
+dobierz do znaczenia hasła i konstrukcji. Oceń oddzielnie trwającą czynność,
+zwyczaj oraz stan wynikowy lub ukończenie. Wsiadanie i wysiadanie mogą wyrażać
+wynik, wczesne wstawanie zwyczaj, a padający deszcz trwające zdarzenie. Gdy stan
+wynikowy zmienia rekcję, sprawdź obsługiwaną konstrukcję przed dodaniem jawnego
+argumentu.

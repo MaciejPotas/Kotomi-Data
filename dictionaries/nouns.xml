@@ -103,7 +103,7 @@
       <agreement class="feminine" />
       <cases language="pl" nominative="kawa" genitive="kawy" accusative="kawę" instrumental="kawą" locative="kawie" dative="kawie" vocative="kawo" />
     </word>
-    <word id="daidokoro" kana="だいどころ" kanji="台所" type="noun" category="building" translation="kuchnia">
+    <word id="daidokoro" kana="だいどころ" kanji="台所" type="noun" category="room" translation="kuchnia">
       <counting classes="general_item">
         <source_forms language="pl">
           <form profile="few" cases="nominative accusative vocative" value="kuchnie" />
@@ -176,7 +176,7 @@
       <agreement class="masculine_inanimate" />
       <cases language="pl" nominative="ryż" genitive="ryżu" accusative="ryż" instrumental="ryżem" locative="ryżu" dative="ryżowi" vocative="ryżu" />
     </word>
-    <word id="home" kana="うち" kanji="家" type="noun" category="building" translation="dom">
+    <word id="home" kana="うち" kanji="家" type="noun" category="building_structure" translation="dom">
       <counting classes="building">
         <source_forms language="pl">
           <form profile="few" cases="nominative accusative vocative" value="domy" />
@@ -429,7 +429,7 @@
       <agreement class="neuter" />
       <cases language="pl" nominative="jabłko" genitive="jabłka" accusative="jabłko" instrumental="jabłkiem" locative="jabłku" dative="jabłku" vocative="jabłko" />
     </word>
-    <word id="room" kana="へや" kanji="部屋" type="noun" category="building" translation="pokój">
+    <word id="room" kana="へや" kanji="部屋" type="noun" category="room" translation="pokój">
       <counting classes="general_item">
         <source_forms language="pl">
           <form profile="few" cases="nominative accusative vocative" value="pokoje" />
@@ -516,7 +516,7 @@
       <agreement class="feminine" />
       <cases language="pl" nominative="piosenka" genitive="piosenki" accusative="piosenkę" instrumental="piosenką" locative="piosence" dative="piosence" vocative="piosenko" />
     </word>
-    <word id="station" kana="えき" kanji="駅" type="noun" category="building" translation="stacja">
+    <word id="station" kana="えき" kanji="駅" type="noun" category="building_structure" translation="stacja">
       <counting classes="location">
         <source_forms language="pl">
           <form profile="few" cases="nominative accusative vocative" value="stacje" />
@@ -720,7 +720,7 @@
       <agreement class="masculine_personal" />
       <cases language="pl" nominative="starzec" genitive="starca" dative="starcowi" accusative="starca" instrumental="starcem" locative="starcu" vocative="starcze" />
     </word>
-    <word id="mise" kana="みせ" kanji="店" type="noun" category="building" translation="sklep">
+    <word id="mise" kana="みせ" kanji="店" type="noun" category="building_structure" translation="sklep">
       <counting classes="building">
         <source_forms language="pl">
           <form profile="few" cases="nominative accusative vocative" value="sklepy" />
@@ -923,7 +923,7 @@
       <agreement class="feminine" />
       <cases language="pl" nominative="niedziela" genitive="niedzieli" dative="niedzieli" accusative="niedzielę" instrumental="niedzielą" locative="niedzieli" vocative="niedzielo" />
     </word>
-    <word id="tatemono" kana="たてもの" kanji="建物" type="noun" category="building" translation="budynek">
+    <word id="tatemono" kana="たてもの" kanji="建物" type="noun" category="building_structure" translation="budynek">
       <counting classes="building">
         <source_forms language="pl">
           <form profile="few" cases="nominative" value="budynki" />
@@ -946,7 +946,7 @@
       <relations language="pl" profile="place_w_do" />
       <cases language="pl" nominative="budynek" genitive="budynku" dative="budynkowi" accusative="budynek" instrumental="budynkiem" locative="budynku" vocative="budynku" />
     </word>
-    <word id="yuubinkyoku" kana="ゆうびんきょく" kanji="郵便局" type="noun" category="building" translation="poczta">
+    <word id="yuubinkyoku" kana="ゆうびんきょく" kanji="郵便局" type="noun" category="building_structure" translation="poczta">
       <counting classes="building">
         <source_forms language="pl">
           <form profile="few" cases="nominative" value="poczty" />
@@ -969,7 +969,7 @@
       <relations language="pl" profile="place_na_na" />
       <cases language="pl" nominative="poczta" genitive="poczty" dative="poczcie" accusative="pocztę" instrumental="pocztą" locative="poczcie" vocative="poczto" />
     </word>
-    <word id="byouin" kana="びょういん" kanji="病院" type="noun" category="building" translation="szpital">
+    <word id="byouin" kana="びょういん" kanji="病院" type="noun" category="building_structure" translation="szpital">
       <counting classes="building">
         <source_forms language="pl">
           <form profile="few" cases="nominative" value="szpitale" />
@@ -992,7 +992,7 @@
       <relations language="pl" profile="place_w_do" />
       <cases language="pl" nominative="szpital" genitive="szpitala" dative="szpitalowi" accusative="szpital" instrumental="szpitalem" locative="szpitalu" vocative="szpitalu" />
     </word>
-    <word id="biru" kana="ビル" kanji="ビル" type="noun" category="building" translation="biurowiec">
+    <word id="biru" kana="ビル" kanji="ビル" type="noun" category="building_structure" translation="biurowiec">
       <counting classes="building">
         <source_forms language="pl">
           <form profile="few" cases="nominative" value="biurowce" />
@@ -1015,7 +1015,7 @@
       <relations language="pl" profile="place_w_do" />
       <cases language="pl" nominative="biurowiec" genitive="biurowca" dative="biurowcowi" accusative="biurowiec" instrumental="biurowcem" locative="biurowcu" vocative="biurowcu" />
     </word>
-    <word id="jimusitsu" kana="じむしつ" kanji="事務室" type="noun" category="building" translation="biuro">
+    <word id="jimusitsu" kana="じむしつ" kanji="事務室" type="noun" category="room" translation="biuro">
       <counting classes="building">
         <source_forms language="pl">
           <form profile="few" cases="nominative" value="biura" />
@@ -1038,7 +1038,7 @@
       <relations language="pl" profile="place_w_do" />
       <cases language="pl" nominative="biuro" genitive="biura" dative="biuru" accusative="biuro" instrumental="biurem" locative="biurze" vocative="biuro" />
     </word>
-    <word id="eigakan" kana="えいがかん" kanji="映画館" type="noun" category="building" translation="kino">
+    <word id="eigakan" kana="えいがかん" kanji="映画館" type="noun" category="building_structure" translation="kino">
       <counting classes="building">
         <source_forms language="pl">
           <form profile="few" cases="nominative" value="kina" />
@@ -1061,7 +1061,7 @@
       <relations language="pl" profile="place_w_do" />
       <cases language="pl" nominative="kino" genitive="kina" dative="kinu" accusative="kino" instrumental="kinem" locative="kinie" vocative="kino" />
     </word>
-    <word id="ginkou" kana="ぎんこう" kanji="銀行" type="noun" category="building" translation="bank">
+    <word id="ginkou" kana="ぎんこう" kanji="銀行" type="noun" category="building_structure" translation="bank">
       <counting classes="building">
         <source_forms language="pl">
           <form profile="few" cases="nominative" value="banki" />
@@ -1214,7 +1214,7 @@
         </source_forms>
       </counting>
     </word>
-    <word id="hotel" kana="ホテル" type="noun" category="building" translation="hotel">
+    <word id="hotel" kana="ホテル" type="noun" category="building_structure" translation="hotel">
       <agreement class="masculine_inanimate" />
       <cases language="pl" nominative="hotel" genitive="hotelu" dative="hotelowi" accusative="hotel" instrumental="hotelem" locative="hotelu" vocative="hotelu" />
       <relations language="pl" profile="place_w_do" />
@@ -1652,7 +1652,7 @@
       <agreement class="neuter" />
       <cases language="pl" nominative="szczenię" genitive="szczenięcia" dative="szczenięciu" accusative="szczenię" instrumental="szczenięciem" locative="szczenięciu" vocative="szczenię" />
     </word>
-    <word id="inugoya" kana="いぬごや" kanji="犬小屋" type="noun" category="building" translation="buda dla psa">
+    <word id="inugoya" kana="いぬごや" kanji="犬小屋" type="noun" category="building_structure" translation="buda dla psa">
       <counting classes="general_item">
         <source_forms language="pl">
           <form profile="few" cases="nominative accusative vocative" value="budy dla psów" />
@@ -1926,7 +1926,7 @@
       <agreement class="feminine" />
       <cases language="pl" nominative="drzemka" genitive="drzemki" dative="drzemce" accusative="drzemkę" instrumental="drzemką" locative="drzemce" vocative="drzemko" />
     </word>
-    <word id="shinshitsu" kana="しんしつ" romaji="shinshitsu" kanji="寝室" type="noun" category="building" translation="sypialnia">
+    <word id="shinshitsu" kana="しんしつ" romaji="shinshitsu" kanji="寝室" type="noun" category="room" translation="sypialnia">
       <counting classes="general_item">
         <source_forms language="pl">
           <form profile="few" cases="nominative accusative vocative" value="sypialnie" />

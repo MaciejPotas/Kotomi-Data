@@ -2068,10 +2068,9 @@
         <form ref="past_negative_plain" kana="ふらなかった" romaji="furanakatta" translation="nie padało" kanji="降らなかった" />
         <form ref="past_negative_polite" kana="ふりませんでした" romaji="furimasendeshita" translation="nie padało" kanji="降りませんでした" />
         <form ref="te_form" kana="ふって" romaji="futte" kanji="降って" translation="padając" />
-        <form ref="passive" kana="ふられる" romaji="furareru" kanji="降られる" translation="zostałem zaskoczony przez deszcz" />
-        <form ref="causative" kana="ふらせる" romaji="furaseru" kanji="降らせる" translation="sprawiam, że pada" />
+        <form ref="passive" kana="ふられる" romaji="furareru" kanji="降られる" translation="łapie mnie deszcz" />
+        <form ref="causative" kana="ふらせる" romaji="furaseru" kanji="降らせる" translation="wywołuję opad" />
         <form ref="tara" kana="ふったら" romaji="futtara" kanji="降ったら" translation="jeśli pada" />
-        <form ref="volitional" kana="ふろう" romaji="furou" kanji="降ろう" translation="zapewne będzie padało" />
         <form ref="imperative" kana="ふれ" romaji="fure" kanji="降れ" translation="niech pada!" />
         <form ref="progressive" kana="ふっている" romaji="futteiru" kanji="降っている" translation="pada" />
       </forms>
@@ -12134,7 +12133,7 @@
     </word>
     <word id="tateru" kana="たてる" kanji="建てる" type="ichidan" ending="ru" translation="budować">
       <usage>
-        <role ref="object" accepts="attendance_facility" nouns="home station mise tatemono yuubinkyoku byouin biru eigakan ginkou hotel inugoya" government="direct_object" />
+        <role ref="object" accepts="building_structure" government="direct_object" />
         <role ref="location" />
       </usage>
       <forms>
@@ -18211,7 +18210,7 @@
     <word id="uru" kana="うる" romaji="uru" kanji="売る" type="godan" ending="ru" translation="sprzedawać">
       <usage>
         <role ref="subject" accepts="person" />
-        <role ref="object" accepts="food drink text media vehicle thing" government="direct_object" />
+        <role ref="object" accepts="food drink text music vehicle thing" government="direct_object" />
         <role ref="target" accepts="person" government="dative" />
         <role ref="location" />
       </usage>
@@ -19432,48 +19431,26 @@
             <translation roles="object target" value="wsadź" />
           </contextual_translations>
         </form>
-        <form ref="progressive" kana="のせている" romaji="noseteiru" translation="właśnie wsadzam kogoś do pojazdu" kanji="乗せている">
+        <form ref="progressive" kana="のせている" romaji="noseteiru" translation="mam kogoś w pojeździe" kanji="乗せている">
           <agreement_translations>
-            <translation class="masculine_personal" value="właśnie wsadza kogoś do pojazdu" />
-            <translation class="masculine_animate" value="właśnie wsadza kogoś do pojazdu" />
-            <translation class="masculine_inanimate" value="właśnie wsadza kogoś do pojazdu" />
-            <translation class="feminine" value="właśnie wsadza kogoś do pojazdu" />
-            <translation class="neuter" value="właśnie wsadza kogoś do pojazdu" />
-            <translation class="plural_masculine_personal" value="właśnie wsadzają kogoś do pojazdu" />
-            <translation class="plural_non_masculine_personal" value="właśnie wsadzają kogoś do pojazdu" />
+            <translation class="masculine_personal" value="ma kogoś w pojeździe" />
+            <translation class="masculine_animate" value="ma kogoś w pojeździe" />
+            <translation class="masculine_inanimate" value="ma kogoś w pojeździe" />
+            <translation class="feminine" value="ma kogoś w pojeździe" />
+            <translation class="neuter" value="ma kogoś w pojeździe" />
+            <translation class="plural_masculine_personal" value="mają kogoś w pojeździe" />
+            <translation class="plural_non_masculine_personal" value="mają kogoś w pojeździe" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="object" value="właśnie wsadzam do pojazdu">
+            <translation roles="object" value="mam w pojeździe">
               <agreement_translations>
-                <translation class="masculine_personal" value="właśnie wsadza do pojazdu" />
-                <translation class="masculine_animate" value="właśnie wsadza do pojazdu" />
-                <translation class="masculine_inanimate" value="właśnie wsadza do pojazdu" />
-                <translation class="feminine" value="właśnie wsadza do pojazdu" />
-                <translation class="neuter" value="właśnie wsadza do pojazdu" />
-                <translation class="plural_masculine_personal" value="właśnie wsadzają do pojazdu" />
-                <translation class="plural_non_masculine_personal" value="właśnie wsadzają do pojazdu" />
-              </agreement_translations>
-            </translation>
-            <translation roles="target" value="właśnie wsadzam kogoś">
-              <agreement_translations>
-                <translation class="masculine_personal" value="właśnie wsadza kogoś" />
-                <translation class="masculine_animate" value="właśnie wsadza kogoś" />
-                <translation class="masculine_inanimate" value="właśnie wsadza kogoś" />
-                <translation class="feminine" value="właśnie wsadza kogoś" />
-                <translation class="neuter" value="właśnie wsadza kogoś" />
-                <translation class="plural_masculine_personal" value="właśnie wsadzają kogoś" />
-                <translation class="plural_non_masculine_personal" value="właśnie wsadzają kogoś" />
-              </agreement_translations>
-            </translation>
-            <translation roles="object target" value="właśnie wsadzam">
-              <agreement_translations>
-                <translation class="masculine_personal" value="właśnie wsadza" />
-                <translation class="masculine_animate" value="właśnie wsadza" />
-                <translation class="masculine_inanimate" value="właśnie wsadza" />
-                <translation class="feminine" value="właśnie wsadza" />
-                <translation class="neuter" value="właśnie wsadza" />
-                <translation class="plural_masculine_personal" value="właśnie wsadzają" />
-                <translation class="plural_non_masculine_personal" value="właśnie wsadzają" />
+                <translation class="masculine_personal" value="ma w pojeździe" />
+                <translation class="masculine_animate" value="ma w pojeździe" />
+                <translation class="masculine_inanimate" value="ma w pojeździe" />
+                <translation class="feminine" value="ma w pojeździe" />
+                <translation class="neuter" value="ma w pojeździe" />
+                <translation class="plural_masculine_personal" value="mają w pojeździe" />
+                <translation class="plural_non_masculine_personal" value="mają w pojeździe" />
               </agreement_translations>
             </translation>
           </contextual_translations>
@@ -19661,15 +19638,15 @@
         </form>
         <form ref="volitional" kana="おりよう" romaji="oriyou" translation="wysiądźmy" kanji="降りよう" />
         <form ref="imperative" kana="おりろ" romaji="oriro" translation="wysiądź!" kanji="降りろ" />
-        <form ref="progressive" kana="おりている" romaji="oriteiru" translation="właśnie wysiadam" kanji="降りている">
+        <form ref="progressive" kana="おりている" romaji="oriteiru" translation="już wysiadłem" kanji="降りている">
           <agreement_translations>
-            <translation class="masculine_personal" value="właśnie wysiada" />
-            <translation class="masculine_animate" value="właśnie wysiada" />
-            <translation class="masculine_inanimate" value="właśnie wysiada" />
-            <translation class="feminine" value="właśnie wysiada" />
-            <translation class="neuter" value="właśnie wysiada" />
-            <translation class="plural_masculine_personal" value="właśnie wysiadają" />
-            <translation class="plural_non_masculine_personal" value="właśnie wysiadają" />
+            <translation class="masculine_personal" value="już wysiadł" />
+            <translation class="masculine_animate" value="już wysiadł" />
+            <translation class="masculine_inanimate" value="już wysiadł" />
+            <translation class="feminine" value="już wysiadła" />
+            <translation class="neuter" value="już wysiadło" />
+            <translation class="plural_masculine_personal" value="już wysiedli" />
+            <translation class="plural_non_masculine_personal" value="już wysiadły" />
           </agreement_translations>
         </form>
         <form ref="desiderative" kana="おりたい" romaji="oritai" translation="chcę wysiąść" kanji="降りたい">

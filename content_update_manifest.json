@@ -50,8 +50,8 @@
     },
     {
       "path": "data/dictionaries/nouns.xml",
-      "sha256": "93f4f269e834ec926f18200a0c8bd9b40e119568b65b4dd6f8873e02ea8a5496",
-      "url": "dictionaries/nouns.xml?kotomi_sha256=93f4f269e834ec926f18200a0c8bd9b40e119568b65b4dd6f8873e02ea8a5496"
+      "sha256": "7581f665fd18ec19142bd8a0af8eeb3e44e351368ae4191a50af83cf89dc80a8",
+      "url": "dictionaries/nouns.xml?kotomi_sha256=7581f665fd18ec19142bd8a0af8eeb3e44e351368ae4191a50af83cf89dc80a8"
     },
     {
       "path": "data/dictionaries/numbers.xml",
@@ -60,13 +60,13 @@
     },
     {
       "path": "data/dictionaries/verbs.xml",
-      "sha256": "b31158b53c744ded68edaae17d8b1a5f33abf1a8274735dff2ef32a8502b4deb",
-      "url": "dictionaries/verbs.xml?kotomi_sha256=b31158b53c744ded68edaae17d8b1a5f33abf1a8274735dff2ef32a8502b4deb"
+      "sha256": "9ddb1094ce84b70e03f00a4ebdc642a359099b0ff69099b12c1562387cb7ab01",
+      "url": "dictionaries/verbs.xml?kotomi_sha256=9ddb1094ce84b70e03f00a4ebdc642a359099b0ff69099b12c1562387cb7ab01"
     },
     {
       "path": "data/grammar/categories.xml",
-      "sha256": "84b59ce41b361083cf71dcfd80f1f4a49ff9bcdd6213c40c3a83ba7ef2352ce2",
-      "url": "grammar/categories.xml?kotomi_sha256=84b59ce41b361083cf71dcfd80f1f4a49ff9bcdd6213c40c3a83ba7ef2352ce2"
+      "sha256": "9e459e217d3cf7d86b55fac5ae15f93ec02ae7ed5879c54d5583a4084c5b8282",
+      "url": "grammar/categories.xml?kotomi_sha256=9e459e217d3cf7d86b55fac5ae15f93ec02ae7ed5879c54d5583a4084c5b8282"
     },
     {
       "path": "data/grammar/contexts.xml",
