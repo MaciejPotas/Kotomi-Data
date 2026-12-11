@@ -2056,7 +2056,7 @@
     </word>
     <word id="furu" kana="ふる" romaji="furu" kanji="降る" type="godan" ending="ru" translation="padać">
       <usage>
-        <role ref="location" nouns="park kaigan" />
+        <role ref="location" accepts="country" nouns="park kaigan bazaaru kuni enpou school station" />
       </usage>
       <forms>
         <form ref="dictionary" kana="ふる" romaji="furu" translation="pada" kanji="降る" />
@@ -12134,7 +12134,7 @@
     </word>
     <word id="tateru" kana="たてる" kanji="建てる" type="ichidan" ending="ru" translation="budować">
       <usage>
-        <role ref="object" accepts="attendance_facility" nouns="home station mise tatemono yuubinkyoku byouin biru eigakan ginkou hotel" government="direct_object" />
+        <role ref="object" accepts="attendance_facility" nouns="home station mise tatemono yuubinkyoku byouin biru eigakan ginkou hotel inugoya" government="direct_object" />
         <role ref="location" />
       </usage>
       <forms>
@@ -13380,7 +13380,7 @@
     </word>
     <word id="tsukau" kana="つかう" romaji="tsukau" kanji="使う" type="godan" ending="u" translation="używać">
       <usage>
-        <role ref="object" accepts="vehicle thing" government="genitive" nouns="okane" />
+        <role ref="object" accepts="vehicle thing drink text media body_part money" government="genitive" nouns="gohan pan ringo hanashi shugo juuryoku taijuu keikaku daidokoro room jimusitsu taiikukan inugoya" />
         <role ref="location" />
         <role ref="subject" accepts="person" />
       </usage>
@@ -18378,7 +18378,7 @@
     <word id="noru_board" kana="のる" romaji="noru" kanji="乗る" type="godan" ending="ru" translation="wsiadać">
       <usage>
         <role ref="subject" accepts="person" />
-        <role ref="vehicle" nouns="car norimono" government="do_genitive" />
+        <role ref="target" nouns="car norimono" government="do_genitive" />
         <role ref="location" nouns="station" />
       </usage>
       <features>
@@ -18510,15 +18510,15 @@
         </form>
         <form ref="volitional" kana="のろう" romaji="norou" translation="wsiądźmy" kanji="乗ろう" />
         <form ref="imperative" kana="のれ" romaji="nore" translation="wsiądź!" kanji="乗れ" />
-        <form ref="progressive" kana="のっている" romaji="notteiru" translation="właśnie wsiadam" kanji="乗っている">
+        <form ref="progressive" kana="のっている" romaji="notteiru" translation="jestem już w pojeździe" kanji="乗っている">
           <agreement_translations>
-            <translation class="masculine_personal" value="właśnie wsiada" />
-            <translation class="masculine_animate" value="właśnie wsiada" />
-            <translation class="masculine_inanimate" value="właśnie wsiada" />
-            <translation class="feminine" value="właśnie wsiada" />
-            <translation class="neuter" value="właśnie wsiada" />
-            <translation class="plural_masculine_personal" value="właśnie wsiadają" />
-            <translation class="plural_non_masculine_personal" value="właśnie wsiadają" />
+            <translation class="masculine_personal" value="jest już w pojeździe" />
+            <translation class="masculine_animate" value="jest już w pojeździe" />
+            <translation class="masculine_inanimate" value="jest już w pojeździe" />
+            <translation class="feminine" value="jest już w pojeździe" />
+            <translation class="neuter" value="jest już w pojeździe" />
+            <translation class="plural_masculine_personal" value="są już w pojeździe" />
+            <translation class="plural_non_masculine_personal" value="są już w pojeździe" />
           </agreement_translations>
         </form>
         <form ref="desiderative" kana="のりたい" romaji="noritai" translation="chcę wsiąść" kanji="乗りたい">
@@ -18537,14 +18537,14 @@
     <word id="joushasuru" kana="じょうしゃする" romaji="joushasuru" kanji="乗車する" type="irregular" ending="suru" translation="wsiadać do pojazdu">
       <usage>
         <role ref="subject" accepts="person" />
-        <role ref="vehicle" nouns="car norimono" government="do_genitive" />
+        <role ref="target" nouns="car norimono" government="do_genitive" />
         <role ref="location" nouns="station" />
       </usage>
       <features>
         <feature ref="intransitive" />
       </features>
       <contextual_translations>
-        <translation roles="vehicle" value="wsiadać" />
+        <translation roles="target" value="wsiadać" />
       </contextual_translations>
       <forms>
         <form ref="dictionary" kana="じょうしゃする" romaji="joushasuru" translation="wsiadam do pojazdu" kanji="乗車する">
@@ -18558,7 +18558,7 @@
             <translation class="plural_non_masculine_personal" value="wsiadają do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="wsiadam">
+            <translation roles="target" value="wsiadam">
               <agreement_translations>
                 <translation class="masculine_personal" value="wsiada" />
                 <translation class="masculine_animate" value="wsiada" />
@@ -18582,7 +18582,7 @@
             <translation class="plural_non_masculine_personal" value="wsiadają do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="wsiadam">
+            <translation roles="target" value="wsiadam">
               <agreement_translations>
                 <translation class="masculine_personal" value="wsiada" />
                 <translation class="masculine_animate" value="wsiada" />
@@ -18606,7 +18606,7 @@
             <translation class="plural_non_masculine_personal" value="nie wsiadają do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="nie wsiadam">
+            <translation roles="target" value="nie wsiadam">
               <agreement_translations>
                 <translation class="masculine_personal" value="nie wsiada" />
                 <translation class="masculine_animate" value="nie wsiada" />
@@ -18630,7 +18630,7 @@
             <translation class="plural_non_masculine_personal" value="nie wsiadają do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="nie wsiadam">
+            <translation roles="target" value="nie wsiadam">
               <agreement_translations>
                 <translation class="masculine_personal" value="nie wsiada" />
                 <translation class="masculine_animate" value="nie wsiada" />
@@ -18654,7 +18654,7 @@
             <translation class="plural_non_masculine_personal" value="wsiadły do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="wsiadłem">
+            <translation roles="target" value="wsiadłem">
               <agreement_translations>
                 <translation class="masculine_personal" value="wsiadł" />
                 <translation class="masculine_animate" value="wsiadł" />
@@ -18678,7 +18678,7 @@
             <translation class="plural_non_masculine_personal" value="wsiadły do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="wsiadłem">
+            <translation roles="target" value="wsiadłem">
               <agreement_translations>
                 <translation class="masculine_personal" value="wsiadł" />
                 <translation class="masculine_animate" value="wsiadł" />
@@ -18702,7 +18702,7 @@
             <translation class="plural_non_masculine_personal" value="nie wsiadły do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="nie wsiadłem">
+            <translation roles="target" value="nie wsiadłem">
               <agreement_translations>
                 <translation class="masculine_personal" value="nie wsiadł" />
                 <translation class="masculine_animate" value="nie wsiadł" />
@@ -18726,7 +18726,7 @@
             <translation class="plural_non_masculine_personal" value="nie wsiadły do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="nie wsiadłem">
+            <translation roles="target" value="nie wsiadłem">
               <agreement_translations>
                 <translation class="masculine_personal" value="nie wsiadł" />
                 <translation class="masculine_animate" value="nie wsiadł" />
@@ -18741,7 +18741,7 @@
         </form>
         <form ref="te_form" kana="じょうしゃして" romaji="joushashite" translation="wsiadając do pojazdu" kanji="乗車して">
           <contextual_translations>
-            <translation roles="vehicle" value="wsiadając" />
+            <translation roles="target" value="wsiadając" />
           </contextual_translations>
         </form>
         <form ref="potential" kana="じょうしゃできる" romaji="joushadekiru" translation="mogę wsiąść do pojazdu" kanji="乗車できる">
@@ -18755,7 +18755,7 @@
             <translation class="plural_non_masculine_personal" value="mogą wsiąść do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="mogę wsiąść">
+            <translation roles="target" value="mogę wsiąść">
               <agreement_translations>
                 <translation class="masculine_personal" value="może wsiąść" />
                 <translation class="masculine_animate" value="może wsiąść" />
@@ -18770,7 +18770,7 @@
         </form>
         <form ref="passive" kana="じょうしゃされる" romaji="joushasareru" translation="ktoś wsiada do pojazdu, co mi przeszkadza" kanji="乗車される">
           <contextual_translations>
-            <translation roles="vehicle" value="ktoś wsiada, co mi przeszkadza" />
+            <translation roles="target" value="ktoś wsiada, co mi przeszkadza" />
           </contextual_translations>
         </form>
         <form ref="causative" kana="じょうしゃさせる" romaji="joushasaseru" translation="każę komuś wsiąść do pojazdu" kanji="乗車させる">
@@ -18784,7 +18784,7 @@
             <translation class="plural_non_masculine_personal" value="każą komuś wsiąść do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="każę komuś wsiąść">
+            <translation roles="target" value="każę komuś wsiąść">
               <agreement_translations>
                 <translation class="masculine_personal" value="każe komuś wsiąść" />
                 <translation class="masculine_animate" value="każe komuś wsiąść" />
@@ -18808,7 +18808,7 @@
             <translation class="plural_non_masculine_personal" value="jeśli wsiądą do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="jeśli wsiądę">
+            <translation roles="target" value="jeśli wsiądę">
               <agreement_translations>
                 <translation class="masculine_personal" value="jeśli wsiądzie" />
                 <translation class="masculine_animate" value="jeśli wsiądzie" />
@@ -18823,37 +18823,24 @@
         </form>
         <form ref="volitional" kana="じょうしゃしよう" romaji="joushashiyou" translation="wsiądźmy do pojazdu" kanji="乗車しよう">
           <contextual_translations>
-            <translation roles="vehicle" value="wsiądźmy" />
+            <translation roles="target" value="wsiądźmy" />
           </contextual_translations>
         </form>
         <form ref="imperative" kana="じょうしゃしろ" romaji="joushashiro" translation="wsiądź do pojazdu!" kanji="乗車しろ">
           <contextual_translations>
-            <translation roles="vehicle" value="wsiądź!" />
+            <translation roles="target" value="wsiądź!" />
           </contextual_translations>
         </form>
-        <form ref="progressive" kana="じょうしゃしている" romaji="joushashiteiru" translation="właśnie wsiadam do pojazdu" kanji="乗車している">
+        <form ref="progressive" kana="じょうしゃしている" romaji="joushashiteiru" translation="znajduję się już w pojeździe" kanji="乗車している">
           <agreement_translations>
-            <translation class="masculine_personal" value="właśnie wsiada do pojazdu" />
-            <translation class="masculine_animate" value="właśnie wsiada do pojazdu" />
-            <translation class="masculine_inanimate" value="właśnie wsiada do pojazdu" />
-            <translation class="feminine" value="właśnie wsiada do pojazdu" />
-            <translation class="neuter" value="właśnie wsiada do pojazdu" />
-            <translation class="plural_masculine_personal" value="właśnie wsiadają do pojazdu" />
-            <translation class="plural_non_masculine_personal" value="właśnie wsiadają do pojazdu" />
+            <translation class="masculine_personal" value="znajduje się już w pojeździe" />
+            <translation class="masculine_animate" value="znajduje się już w pojeździe" />
+            <translation class="masculine_inanimate" value="znajduje się już w pojeździe" />
+            <translation class="feminine" value="znajduje się już w pojeździe" />
+            <translation class="neuter" value="znajduje się już w pojeździe" />
+            <translation class="plural_masculine_personal" value="znajdują się już w pojeździe" />
+            <translation class="plural_non_masculine_personal" value="znajdują się już w pojeździe" />
           </agreement_translations>
-          <contextual_translations>
-            <translation roles="vehicle" value="właśnie wsiadam">
-              <agreement_translations>
-                <translation class="masculine_personal" value="właśnie wsiada" />
-                <translation class="masculine_animate" value="właśnie wsiada" />
-                <translation class="masculine_inanimate" value="właśnie wsiada" />
-                <translation class="feminine" value="właśnie wsiada" />
-                <translation class="neuter" value="właśnie wsiada" />
-                <translation class="plural_masculine_personal" value="właśnie wsiadają" />
-                <translation class="plural_non_masculine_personal" value="właśnie wsiadają" />
-              </agreement_translations>
-            </translation>
-          </contextual_translations>
         </form>
         <form ref="desiderative" kana="じょうしゃしたい" romaji="joushashitai" translation="chcę wsiąść do pojazdu" kanji="乗車したい">
           <agreement_translations>
@@ -18866,7 +18853,7 @@
             <translation class="plural_non_masculine_personal" value="chcą wsiąść do pojazdu" />
           </agreement_translations>
           <contextual_translations>
-            <translation roles="vehicle" value="chcę wsiąść">
+            <translation roles="target" value="chcę wsiąść">
               <agreement_translations>
                 <translation class="masculine_personal" value="chce wsiąść" />
                 <translation class="masculine_animate" value="chce wsiąść" />
@@ -18881,170 +18868,661 @@
         </form>
       </forms>
     </word>
-    <word id="noseru" kana="のせる" romaji="noseru" kanji="乗せる" type="ichidan" ending="ru" translation="przewozić">
+    <word id="noseru" kana="のせる" romaji="noseru" kanji="乗せる" type="ichidan" ending="ru" translation="wsadzać kogoś do pojazdu">
       <usage>
         <role ref="subject" accepts="person" />
         <role ref="object" accepts="person animal" government="direct_object" />
-        <role ref="vehicle" government="instrumental_object" />
+        <role ref="target" nouns="car norimono" government="do_genitive" />
         <role ref="location" nouns="station" />
       </usage>
+      <contextual_translations>
+        <translation roles="object" value="wsadzać do pojazdu" />
+        <translation roles="target" value="wsadzać kogoś" />
+        <translation roles="object target" value="wsadzać" />
+      </contextual_translations>
       <forms>
-        <form ref="dictionary" kana="のせる" romaji="noseru" translation="przewożę" kanji="乗せる">
+        <form ref="dictionary" kana="のせる" romaji="noseru" translation="wsadzam kogoś do pojazdu" kanji="乗せる">
           <agreement_translations>
-            <translation class="masculine_personal" value="przewozi" />
-            <translation class="masculine_animate" value="przewozi" />
-            <translation class="masculine_inanimate" value="przewozi" />
-            <translation class="feminine" value="przewozi" />
-            <translation class="neuter" value="przewozi" />
-            <translation class="plural_masculine_personal" value="przewożą" />
-            <translation class="plural_non_masculine_personal" value="przewożą" />
+            <translation class="masculine_personal" value="wsadza kogoś do pojazdu" />
+            <translation class="masculine_animate" value="wsadza kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="wsadza kogoś do pojazdu" />
+            <translation class="feminine" value="wsadza kogoś do pojazdu" />
+            <translation class="neuter" value="wsadza kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="wsadzają kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="wsadzają kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="wsadzam do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadza do pojazdu" />
+                <translation class="masculine_animate" value="wsadza do pojazdu" />
+                <translation class="masculine_inanimate" value="wsadza do pojazdu" />
+                <translation class="feminine" value="wsadza do pojazdu" />
+                <translation class="neuter" value="wsadza do pojazdu" />
+                <translation class="plural_masculine_personal" value="wsadzają do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="wsadzają do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="wsadzam kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadza kogoś" />
+                <translation class="masculine_animate" value="wsadza kogoś" />
+                <translation class="masculine_inanimate" value="wsadza kogoś" />
+                <translation class="feminine" value="wsadza kogoś" />
+                <translation class="neuter" value="wsadza kogoś" />
+                <translation class="plural_masculine_personal" value="wsadzają kogoś" />
+                <translation class="plural_non_masculine_personal" value="wsadzają kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="wsadzam">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadza" />
+                <translation class="masculine_animate" value="wsadza" />
+                <translation class="masculine_inanimate" value="wsadza" />
+                <translation class="feminine" value="wsadza" />
+                <translation class="neuter" value="wsadza" />
+                <translation class="plural_masculine_personal" value="wsadzają" />
+                <translation class="plural_non_masculine_personal" value="wsadzają" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="polite_nonpast" kana="のせます" romaji="nosemasu" translation="przewożę" kanji="乗せます">
+        <form ref="polite_nonpast" kana="のせます" romaji="nosemasu" translation="wsadzam kogoś do pojazdu" kanji="乗せます">
           <agreement_translations>
-            <translation class="masculine_personal" value="przewozi" />
-            <translation class="masculine_animate" value="przewozi" />
-            <translation class="masculine_inanimate" value="przewozi" />
-            <translation class="feminine" value="przewozi" />
-            <translation class="neuter" value="przewozi" />
-            <translation class="plural_masculine_personal" value="przewożą" />
-            <translation class="plural_non_masculine_personal" value="przewożą" />
+            <translation class="masculine_personal" value="wsadza kogoś do pojazdu" />
+            <translation class="masculine_animate" value="wsadza kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="wsadza kogoś do pojazdu" />
+            <translation class="feminine" value="wsadza kogoś do pojazdu" />
+            <translation class="neuter" value="wsadza kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="wsadzają kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="wsadzają kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="wsadzam do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadza do pojazdu" />
+                <translation class="masculine_animate" value="wsadza do pojazdu" />
+                <translation class="masculine_inanimate" value="wsadza do pojazdu" />
+                <translation class="feminine" value="wsadza do pojazdu" />
+                <translation class="neuter" value="wsadza do pojazdu" />
+                <translation class="plural_masculine_personal" value="wsadzają do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="wsadzają do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="wsadzam kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadza kogoś" />
+                <translation class="masculine_animate" value="wsadza kogoś" />
+                <translation class="masculine_inanimate" value="wsadza kogoś" />
+                <translation class="feminine" value="wsadza kogoś" />
+                <translation class="neuter" value="wsadza kogoś" />
+                <translation class="plural_masculine_personal" value="wsadzają kogoś" />
+                <translation class="plural_non_masculine_personal" value="wsadzają kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="wsadzam">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadza" />
+                <translation class="masculine_animate" value="wsadza" />
+                <translation class="masculine_inanimate" value="wsadza" />
+                <translation class="feminine" value="wsadza" />
+                <translation class="neuter" value="wsadza" />
+                <translation class="plural_masculine_personal" value="wsadzają" />
+                <translation class="plural_non_masculine_personal" value="wsadzają" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="plain_negative" kana="のせない" romaji="nosenai" translation="nie przewożę" kanji="乗せない">
+        <form ref="plain_negative" kana="のせない" romaji="nosenai" translation="nie wsadzam kogoś do pojazdu" kanji="乗せない">
           <agreement_translations>
-            <translation class="masculine_personal" value="nie przewozi" />
-            <translation class="masculine_animate" value="nie przewozi" />
-            <translation class="masculine_inanimate" value="nie przewozi" />
-            <translation class="feminine" value="nie przewozi" />
-            <translation class="neuter" value="nie przewozi" />
-            <translation class="plural_masculine_personal" value="nie przewożą" />
-            <translation class="plural_non_masculine_personal" value="nie przewożą" />
+            <translation class="masculine_personal" value="nie wsadza kogoś do pojazdu" />
+            <translation class="masculine_animate" value="nie wsadza kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="nie wsadza kogoś do pojazdu" />
+            <translation class="feminine" value="nie wsadza kogoś do pojazdu" />
+            <translation class="neuter" value="nie wsadza kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="nie wsadzają kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="nie wsadzają kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="nie wsadzam do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadza do pojazdu" />
+                <translation class="masculine_animate" value="nie wsadza do pojazdu" />
+                <translation class="masculine_inanimate" value="nie wsadza do pojazdu" />
+                <translation class="feminine" value="nie wsadza do pojazdu" />
+                <translation class="neuter" value="nie wsadza do pojazdu" />
+                <translation class="plural_masculine_personal" value="nie wsadzają do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="nie wsadzają do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="nie wsadzam kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadza kogoś" />
+                <translation class="masculine_animate" value="nie wsadza kogoś" />
+                <translation class="masculine_inanimate" value="nie wsadza kogoś" />
+                <translation class="feminine" value="nie wsadza kogoś" />
+                <translation class="neuter" value="nie wsadza kogoś" />
+                <translation class="plural_masculine_personal" value="nie wsadzają kogoś" />
+                <translation class="plural_non_masculine_personal" value="nie wsadzają kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="nie wsadzam">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadza" />
+                <translation class="masculine_animate" value="nie wsadza" />
+                <translation class="masculine_inanimate" value="nie wsadza" />
+                <translation class="feminine" value="nie wsadza" />
+                <translation class="neuter" value="nie wsadza" />
+                <translation class="plural_masculine_personal" value="nie wsadzają" />
+                <translation class="plural_non_masculine_personal" value="nie wsadzają" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="polite_negative" kana="のせません" romaji="nosemasen" translation="nie przewożę" kanji="乗せません">
+        <form ref="polite_negative" kana="のせません" romaji="nosemasen" translation="nie wsadzam kogoś do pojazdu" kanji="乗せません">
           <agreement_translations>
-            <translation class="masculine_personal" value="nie przewozi" />
-            <translation class="masculine_animate" value="nie przewozi" />
-            <translation class="masculine_inanimate" value="nie przewozi" />
-            <translation class="feminine" value="nie przewozi" />
-            <translation class="neuter" value="nie przewozi" />
-            <translation class="plural_masculine_personal" value="nie przewożą" />
-            <translation class="plural_non_masculine_personal" value="nie przewożą" />
+            <translation class="masculine_personal" value="nie wsadza kogoś do pojazdu" />
+            <translation class="masculine_animate" value="nie wsadza kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="nie wsadza kogoś do pojazdu" />
+            <translation class="feminine" value="nie wsadza kogoś do pojazdu" />
+            <translation class="neuter" value="nie wsadza kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="nie wsadzają kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="nie wsadzają kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="nie wsadzam do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadza do pojazdu" />
+                <translation class="masculine_animate" value="nie wsadza do pojazdu" />
+                <translation class="masculine_inanimate" value="nie wsadza do pojazdu" />
+                <translation class="feminine" value="nie wsadza do pojazdu" />
+                <translation class="neuter" value="nie wsadza do pojazdu" />
+                <translation class="plural_masculine_personal" value="nie wsadzają do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="nie wsadzają do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="nie wsadzam kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadza kogoś" />
+                <translation class="masculine_animate" value="nie wsadza kogoś" />
+                <translation class="masculine_inanimate" value="nie wsadza kogoś" />
+                <translation class="feminine" value="nie wsadza kogoś" />
+                <translation class="neuter" value="nie wsadza kogoś" />
+                <translation class="plural_masculine_personal" value="nie wsadzają kogoś" />
+                <translation class="plural_non_masculine_personal" value="nie wsadzają kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="nie wsadzam">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadza" />
+                <translation class="masculine_animate" value="nie wsadza" />
+                <translation class="masculine_inanimate" value="nie wsadza" />
+                <translation class="feminine" value="nie wsadza" />
+                <translation class="neuter" value="nie wsadza" />
+                <translation class="plural_masculine_personal" value="nie wsadzają" />
+                <translation class="plural_non_masculine_personal" value="nie wsadzają" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="past_plain" kana="のせた" romaji="noseta" translation="przewiozłem" kanji="乗せた">
+        <form ref="past_plain" kana="のせた" romaji="noseta" translation="wsadziłem kogoś do pojazdu" kanji="乗せた">
           <agreement_translations>
-            <translation class="masculine_personal" value="przewiózł" />
-            <translation class="masculine_animate" value="przewiózł" />
-            <translation class="masculine_inanimate" value="przewiózł" />
-            <translation class="feminine" value="przewiozła" />
-            <translation class="neuter" value="przewiozło" />
-            <translation class="plural_masculine_personal" value="przewieźli" />
-            <translation class="plural_non_masculine_personal" value="przewiozły" />
+            <translation class="masculine_personal" value="wsadził kogoś do pojazdu" />
+            <translation class="masculine_animate" value="wsadził kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="wsadził kogoś do pojazdu" />
+            <translation class="feminine" value="wsadziła kogoś do pojazdu" />
+            <translation class="neuter" value="wsadziło kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="wsadzili kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="wsadziły kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="wsadziłem do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadził do pojazdu" />
+                <translation class="masculine_animate" value="wsadził do pojazdu" />
+                <translation class="masculine_inanimate" value="wsadził do pojazdu" />
+                <translation class="feminine" value="wsadziła do pojazdu" />
+                <translation class="neuter" value="wsadziło do pojazdu" />
+                <translation class="plural_masculine_personal" value="wsadzili do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="wsadziły do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="wsadziłem kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadził kogoś" />
+                <translation class="masculine_animate" value="wsadził kogoś" />
+                <translation class="masculine_inanimate" value="wsadził kogoś" />
+                <translation class="feminine" value="wsadziła kogoś" />
+                <translation class="neuter" value="wsadziło kogoś" />
+                <translation class="plural_masculine_personal" value="wsadzili kogoś" />
+                <translation class="plural_non_masculine_personal" value="wsadziły kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="wsadziłem">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadził" />
+                <translation class="masculine_animate" value="wsadził" />
+                <translation class="masculine_inanimate" value="wsadził" />
+                <translation class="feminine" value="wsadziła" />
+                <translation class="neuter" value="wsadziło" />
+                <translation class="plural_masculine_personal" value="wsadzili" />
+                <translation class="plural_non_masculine_personal" value="wsadziły" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="past_polite" kana="のせました" romaji="nosemashita" translation="przewiozłem" kanji="乗せました">
+        <form ref="past_polite" kana="のせました" romaji="nosemashita" translation="wsadziłem kogoś do pojazdu" kanji="乗せました">
           <agreement_translations>
-            <translation class="masculine_personal" value="przewiózł" />
-            <translation class="masculine_animate" value="przewiózł" />
-            <translation class="masculine_inanimate" value="przewiózł" />
-            <translation class="feminine" value="przewiozła" />
-            <translation class="neuter" value="przewiozło" />
-            <translation class="plural_masculine_personal" value="przewieźli" />
-            <translation class="plural_non_masculine_personal" value="przewiozły" />
+            <translation class="masculine_personal" value="wsadził kogoś do pojazdu" />
+            <translation class="masculine_animate" value="wsadził kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="wsadził kogoś do pojazdu" />
+            <translation class="feminine" value="wsadziła kogoś do pojazdu" />
+            <translation class="neuter" value="wsadziło kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="wsadzili kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="wsadziły kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="wsadziłem do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadził do pojazdu" />
+                <translation class="masculine_animate" value="wsadził do pojazdu" />
+                <translation class="masculine_inanimate" value="wsadził do pojazdu" />
+                <translation class="feminine" value="wsadziła do pojazdu" />
+                <translation class="neuter" value="wsadziło do pojazdu" />
+                <translation class="plural_masculine_personal" value="wsadzili do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="wsadziły do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="wsadziłem kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadził kogoś" />
+                <translation class="masculine_animate" value="wsadził kogoś" />
+                <translation class="masculine_inanimate" value="wsadził kogoś" />
+                <translation class="feminine" value="wsadziła kogoś" />
+                <translation class="neuter" value="wsadziło kogoś" />
+                <translation class="plural_masculine_personal" value="wsadzili kogoś" />
+                <translation class="plural_non_masculine_personal" value="wsadziły kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="wsadziłem">
+              <agreement_translations>
+                <translation class="masculine_personal" value="wsadził" />
+                <translation class="masculine_animate" value="wsadził" />
+                <translation class="masculine_inanimate" value="wsadził" />
+                <translation class="feminine" value="wsadziła" />
+                <translation class="neuter" value="wsadziło" />
+                <translation class="plural_masculine_personal" value="wsadzili" />
+                <translation class="plural_non_masculine_personal" value="wsadziły" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="past_negative_plain" kana="のせなかった" romaji="nosenakatta" translation="nie przewiozłem" kanji="乗せなかった">
+        <form ref="past_negative_plain" kana="のせなかった" romaji="nosenakatta" translation="nie wsadziłem kogoś do pojazdu" kanji="乗せなかった">
           <agreement_translations>
-            <translation class="masculine_personal" value="nie przewiózł" />
-            <translation class="masculine_animate" value="nie przewiózł" />
-            <translation class="masculine_inanimate" value="nie przewiózł" />
-            <translation class="feminine" value="nie przewiozła" />
-            <translation class="neuter" value="nie przewiozło" />
-            <translation class="plural_masculine_personal" value="nie przewieźli" />
-            <translation class="plural_non_masculine_personal" value="nie przewiozły" />
+            <translation class="masculine_personal" value="nie wsadził kogoś do pojazdu" />
+            <translation class="masculine_animate" value="nie wsadził kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="nie wsadził kogoś do pojazdu" />
+            <translation class="feminine" value="nie wsadziła kogoś do pojazdu" />
+            <translation class="neuter" value="nie wsadziło kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="nie wsadzili kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="nie wsadziły kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="nie wsadziłem do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadził do pojazdu" />
+                <translation class="masculine_animate" value="nie wsadził do pojazdu" />
+                <translation class="masculine_inanimate" value="nie wsadził do pojazdu" />
+                <translation class="feminine" value="nie wsadziła do pojazdu" />
+                <translation class="neuter" value="nie wsadziło do pojazdu" />
+                <translation class="plural_masculine_personal" value="nie wsadzili do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="nie wsadziły do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="nie wsadziłem kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadził kogoś" />
+                <translation class="masculine_animate" value="nie wsadził kogoś" />
+                <translation class="masculine_inanimate" value="nie wsadził kogoś" />
+                <translation class="feminine" value="nie wsadziła kogoś" />
+                <translation class="neuter" value="nie wsadziło kogoś" />
+                <translation class="plural_masculine_personal" value="nie wsadzili kogoś" />
+                <translation class="plural_non_masculine_personal" value="nie wsadziły kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="nie wsadziłem">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadził" />
+                <translation class="masculine_animate" value="nie wsadził" />
+                <translation class="masculine_inanimate" value="nie wsadził" />
+                <translation class="feminine" value="nie wsadziła" />
+                <translation class="neuter" value="nie wsadziło" />
+                <translation class="plural_masculine_personal" value="nie wsadzili" />
+                <translation class="plural_non_masculine_personal" value="nie wsadziły" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="past_negative_polite" kana="のせませんでした" romaji="nosemasendeshita" translation="nie przewiozłem" kanji="乗せませんでした">
+        <form ref="past_negative_polite" kana="のせませんでした" romaji="nosemasendeshita" translation="nie wsadziłem kogoś do pojazdu" kanji="乗せませんでした">
           <agreement_translations>
-            <translation class="masculine_personal" value="nie przewiózł" />
-            <translation class="masculine_animate" value="nie przewiózł" />
-            <translation class="masculine_inanimate" value="nie przewiózł" />
-            <translation class="feminine" value="nie przewiozła" />
-            <translation class="neuter" value="nie przewiozło" />
-            <translation class="plural_masculine_personal" value="nie przewieźli" />
-            <translation class="plural_non_masculine_personal" value="nie przewiozły" />
+            <translation class="masculine_personal" value="nie wsadził kogoś do pojazdu" />
+            <translation class="masculine_animate" value="nie wsadził kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="nie wsadził kogoś do pojazdu" />
+            <translation class="feminine" value="nie wsadziła kogoś do pojazdu" />
+            <translation class="neuter" value="nie wsadziło kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="nie wsadzili kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="nie wsadziły kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="nie wsadziłem do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadził do pojazdu" />
+                <translation class="masculine_animate" value="nie wsadził do pojazdu" />
+                <translation class="masculine_inanimate" value="nie wsadził do pojazdu" />
+                <translation class="feminine" value="nie wsadziła do pojazdu" />
+                <translation class="neuter" value="nie wsadziło do pojazdu" />
+                <translation class="plural_masculine_personal" value="nie wsadzili do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="nie wsadziły do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="nie wsadziłem kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadził kogoś" />
+                <translation class="masculine_animate" value="nie wsadził kogoś" />
+                <translation class="masculine_inanimate" value="nie wsadził kogoś" />
+                <translation class="feminine" value="nie wsadziła kogoś" />
+                <translation class="neuter" value="nie wsadziło kogoś" />
+                <translation class="plural_masculine_personal" value="nie wsadzili kogoś" />
+                <translation class="plural_non_masculine_personal" value="nie wsadziły kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="nie wsadziłem">
+              <agreement_translations>
+                <translation class="masculine_personal" value="nie wsadził" />
+                <translation class="masculine_animate" value="nie wsadził" />
+                <translation class="masculine_inanimate" value="nie wsadził" />
+                <translation class="feminine" value="nie wsadziła" />
+                <translation class="neuter" value="nie wsadziło" />
+                <translation class="plural_masculine_personal" value="nie wsadzili" />
+                <translation class="plural_non_masculine_personal" value="nie wsadziły" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="te_form" kana="のせて" romaji="nosete" translation="przewożąc" kanji="乗せて" />
-        <form ref="potential" kana="のせられる" romaji="noserareru" translation="mogę przewieźć" kanji="乗せられる">
-          <agreement_translations>
-            <translation class="masculine_personal" value="może przewieźć" />
-            <translation class="masculine_animate" value="może przewieźć" />
-            <translation class="masculine_inanimate" value="może przewieźć" />
-            <translation class="feminine" value="może przewieźć" />
-            <translation class="neuter" value="może przewieźć" />
-            <translation class="plural_masculine_personal" value="mogą przewieźć" />
-            <translation class="plural_non_masculine_personal" value="mogą przewieźć" />
-          </agreement_translations>
+        <form ref="te_form" kana="のせて" romaji="nosete" translation="wsadzając kogoś do pojazdu" kanji="乗せて">
+          <contextual_translations>
+            <translation roles="object" value="wsadzając do pojazdu" />
+            <translation roles="target" value="wsadzając kogoś" />
+            <translation roles="object target" value="wsadzając" />
+          </contextual_translations>
         </form>
-        <form ref="passive" kana="のせられる" romaji="noserareru" translation="jestem przewożony" kanji="乗せられる">
+        <form ref="potential" kana="のせられる" romaji="noserareru" translation="mogę wsadzić kogoś do pojazdu" kanji="乗せられる">
           <agreement_translations>
-            <translation class="masculine_personal" value="jest przewożony" />
-            <translation class="masculine_animate" value="jest przewożony" />
-            <translation class="masculine_inanimate" value="jest przewożony" />
-            <translation class="feminine" value="jest przewożona" />
-            <translation class="neuter" value="jest przewożone" />
-            <translation class="plural_masculine_personal" value="są przewożeni" />
-            <translation class="plural_non_masculine_personal" value="są przewożone" />
+            <translation class="masculine_personal" value="może wsadzić kogoś do pojazdu" />
+            <translation class="masculine_animate" value="może wsadzić kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="może wsadzić kogoś do pojazdu" />
+            <translation class="feminine" value="może wsadzić kogoś do pojazdu" />
+            <translation class="neuter" value="może wsadzić kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="mogą wsadzić kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="mogą wsadzić kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="mogę wsadzić do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="może wsadzić do pojazdu" />
+                <translation class="masculine_animate" value="może wsadzić do pojazdu" />
+                <translation class="masculine_inanimate" value="może wsadzić do pojazdu" />
+                <translation class="feminine" value="może wsadzić do pojazdu" />
+                <translation class="neuter" value="może wsadzić do pojazdu" />
+                <translation class="plural_masculine_personal" value="mogą wsadzić do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="mogą wsadzić do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="mogę wsadzić kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="może wsadzić kogoś" />
+                <translation class="masculine_animate" value="może wsadzić kogoś" />
+                <translation class="masculine_inanimate" value="może wsadzić kogoś" />
+                <translation class="feminine" value="może wsadzić kogoś" />
+                <translation class="neuter" value="może wsadzić kogoś" />
+                <translation class="plural_masculine_personal" value="mogą wsadzić kogoś" />
+                <translation class="plural_non_masculine_personal" value="mogą wsadzić kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="mogę wsadzić">
+              <agreement_translations>
+                <translation class="masculine_personal" value="może wsadzić" />
+                <translation class="masculine_animate" value="może wsadzić" />
+                <translation class="masculine_inanimate" value="może wsadzić" />
+                <translation class="feminine" value="może wsadzić" />
+                <translation class="neuter" value="może wsadzić" />
+                <translation class="plural_masculine_personal" value="mogą wsadzić" />
+                <translation class="plural_non_masculine_personal" value="mogą wsadzić" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="causative" kana="のせさせる" romaji="nosesaseru" translation="każę komuś przewieźć" kanji="乗せさせる">
+        <form ref="passive" kana="のせられる" romaji="noserareru" translation="jestem wsadzany do pojazdu" kanji="乗せられる">
           <agreement_translations>
-            <translation class="masculine_personal" value="każe komuś przewieźć" />
-            <translation class="masculine_animate" value="każe komuś przewieźć" />
-            <translation class="masculine_inanimate" value="każe komuś przewieźć" />
-            <translation class="feminine" value="każe komuś przewieźć" />
-            <translation class="neuter" value="każe komuś przewieźć" />
-            <translation class="plural_masculine_personal" value="każą komuś przewieźć" />
-            <translation class="plural_non_masculine_personal" value="każą komuś przewieźć" />
+            <translation class="masculine_personal" value="jest wsadzany do pojazdu" />
+            <translation class="masculine_animate" value="jest wsadzany do pojazdu" />
+            <translation class="masculine_inanimate" value="jest wsadzany do pojazdu" />
+            <translation class="feminine" value="jest wsadzana do pojazdu" />
+            <translation class="neuter" value="jest wsadzane do pojazdu" />
+            <translation class="plural_masculine_personal" value="są wsadzani do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="są wsadzane do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="target" value="jestem wsadzany">
+              <agreement_translations>
+                <translation class="masculine_personal" value="jest wsadzany" />
+                <translation class="masculine_animate" value="jest wsadzany" />
+                <translation class="masculine_inanimate" value="jest wsadzany" />
+                <translation class="feminine" value="jest wsadzana" />
+                <translation class="neuter" value="jest wsadzane" />
+                <translation class="plural_masculine_personal" value="są wsadzani" />
+                <translation class="plural_non_masculine_personal" value="są wsadzane" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="tara" kana="のせたら" romaji="nosetara" translation="jeśli przewiozę" kanji="乗せたら">
+        <form ref="causative" kana="のせさせる" romaji="nosesaseru" translation="każę komuś wsadzić kogoś do pojazdu" kanji="乗せさせる">
           <agreement_translations>
-            <translation class="masculine_personal" value="jeśli przewiezie" />
-            <translation class="masculine_animate" value="jeśli przewiezie" />
-            <translation class="masculine_inanimate" value="jeśli przewiezie" />
-            <translation class="feminine" value="jeśli przewiezie" />
-            <translation class="neuter" value="jeśli przewiezie" />
-            <translation class="plural_masculine_personal" value="jeśli przewiozą" />
-            <translation class="plural_non_masculine_personal" value="jeśli przewiozą" />
+            <translation class="masculine_personal" value="każe komuś wsadzić kogoś do pojazdu" />
+            <translation class="masculine_animate" value="każe komuś wsadzić kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="każe komuś wsadzić kogoś do pojazdu" />
+            <translation class="feminine" value="każe komuś wsadzić kogoś do pojazdu" />
+            <translation class="neuter" value="każe komuś wsadzić kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="każą komuś wsadzić kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="każą komuś wsadzić kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="każę komuś wsadzić do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="każe komuś wsadzić do pojazdu" />
+                <translation class="masculine_animate" value="każe komuś wsadzić do pojazdu" />
+                <translation class="masculine_inanimate" value="każe komuś wsadzić do pojazdu" />
+                <translation class="feminine" value="każe komuś wsadzić do pojazdu" />
+                <translation class="neuter" value="każe komuś wsadzić do pojazdu" />
+                <translation class="plural_masculine_personal" value="każą komuś wsadzić do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="każą komuś wsadzić do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="każę komuś wsadzić kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="każe komuś wsadzić kogoś" />
+                <translation class="masculine_animate" value="każe komuś wsadzić kogoś" />
+                <translation class="masculine_inanimate" value="każe komuś wsadzić kogoś" />
+                <translation class="feminine" value="każe komuś wsadzić kogoś" />
+                <translation class="neuter" value="każe komuś wsadzić kogoś" />
+                <translation class="plural_masculine_personal" value="każą komuś wsadzić kogoś" />
+                <translation class="plural_non_masculine_personal" value="każą komuś wsadzić kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="każę komuś wsadzić">
+              <agreement_translations>
+                <translation class="masculine_personal" value="każe komuś wsadzić" />
+                <translation class="masculine_animate" value="każe komuś wsadzić" />
+                <translation class="masculine_inanimate" value="każe komuś wsadzić" />
+                <translation class="feminine" value="każe komuś wsadzić" />
+                <translation class="neuter" value="każe komuś wsadzić" />
+                <translation class="plural_masculine_personal" value="każą komuś wsadzić" />
+                <translation class="plural_non_masculine_personal" value="każą komuś wsadzić" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="volitional" kana="のせよう" romaji="noseyou" translation="przewieźmy" kanji="乗せよう" />
-        <form ref="imperative" kana="のせろ" romaji="nosero" translation="przewieź!" kanji="乗せろ" />
-        <form ref="progressive" kana="のせている" romaji="noseteiru" translation="przewożę" kanji="乗せている">
+        <form ref="tara" kana="のせたら" romaji="nosetara" translation="jeśli wsadzę kogoś do pojazdu" kanji="乗せたら">
           <agreement_translations>
-            <translation class="masculine_personal" value="przewozi" />
-            <translation class="masculine_animate" value="przewozi" />
-            <translation class="masculine_inanimate" value="przewozi" />
-            <translation class="feminine" value="przewozi" />
-            <translation class="neuter" value="przewozi" />
-            <translation class="plural_masculine_personal" value="przewożą" />
-            <translation class="plural_non_masculine_personal" value="przewożą" />
+            <translation class="masculine_personal" value="jeśli wsadzi kogoś do pojazdu" />
+            <translation class="masculine_animate" value="jeśli wsadzi kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="jeśli wsadzi kogoś do pojazdu" />
+            <translation class="feminine" value="jeśli wsadzi kogoś do pojazdu" />
+            <translation class="neuter" value="jeśli wsadzi kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="jeśli wsadzą kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="jeśli wsadzą kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="jeśli wsadzę do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="jeśli wsadzi do pojazdu" />
+                <translation class="masculine_animate" value="jeśli wsadzi do pojazdu" />
+                <translation class="masculine_inanimate" value="jeśli wsadzi do pojazdu" />
+                <translation class="feminine" value="jeśli wsadzi do pojazdu" />
+                <translation class="neuter" value="jeśli wsadzi do pojazdu" />
+                <translation class="plural_masculine_personal" value="jeśli wsadzą do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="jeśli wsadzą do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="jeśli wsadzę kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="jeśli wsadzi kogoś" />
+                <translation class="masculine_animate" value="jeśli wsadzi kogoś" />
+                <translation class="masculine_inanimate" value="jeśli wsadzi kogoś" />
+                <translation class="feminine" value="jeśli wsadzi kogoś" />
+                <translation class="neuter" value="jeśli wsadzi kogoś" />
+                <translation class="plural_masculine_personal" value="jeśli wsadzą kogoś" />
+                <translation class="plural_non_masculine_personal" value="jeśli wsadzą kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="jeśli wsadzę">
+              <agreement_translations>
+                <translation class="masculine_personal" value="jeśli wsadzi" />
+                <translation class="masculine_animate" value="jeśli wsadzi" />
+                <translation class="masculine_inanimate" value="jeśli wsadzi" />
+                <translation class="feminine" value="jeśli wsadzi" />
+                <translation class="neuter" value="jeśli wsadzi" />
+                <translation class="plural_masculine_personal" value="jeśli wsadzą" />
+                <translation class="plural_non_masculine_personal" value="jeśli wsadzą" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
-        <form ref="desiderative" kana="のせたい" romaji="nosetai" translation="chcę przewieźć" kanji="乗せたい">
+        <form ref="volitional" kana="のせよう" romaji="noseyou" translation="wsadźmy kogoś do pojazdu" kanji="乗せよう">
+          <contextual_translations>
+            <translation roles="object" value="wsadźmy do pojazdu" />
+            <translation roles="target" value="wsadźmy kogoś" />
+            <translation roles="object target" value="wsadźmy" />
+          </contextual_translations>
+        </form>
+        <form ref="imperative" kana="のせろ" romaji="nosero" translation="wsadź kogoś do pojazdu!" kanji="乗せろ">
+          <contextual_translations>
+            <translation roles="object" value="wsadź do pojazdu" />
+            <translation roles="target" value="wsadź kogoś" />
+            <translation roles="object target" value="wsadź" />
+          </contextual_translations>
+        </form>
+        <form ref="progressive" kana="のせている" romaji="noseteiru" translation="właśnie wsadzam kogoś do pojazdu" kanji="乗せている">
           <agreement_translations>
-            <translation class="masculine_personal" value="chce przewieźć" />
-            <translation class="masculine_animate" value="chce przewieźć" />
-            <translation class="masculine_inanimate" value="chce przewieźć" />
-            <translation class="feminine" value="chce przewieźć" />
-            <translation class="neuter" value="chce przewieźć" />
-            <translation class="plural_masculine_personal" value="chcą przewieźć" />
-            <translation class="plural_non_masculine_personal" value="chcą przewieźć" />
+            <translation class="masculine_personal" value="właśnie wsadza kogoś do pojazdu" />
+            <translation class="masculine_animate" value="właśnie wsadza kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="właśnie wsadza kogoś do pojazdu" />
+            <translation class="feminine" value="właśnie wsadza kogoś do pojazdu" />
+            <translation class="neuter" value="właśnie wsadza kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="właśnie wsadzają kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="właśnie wsadzają kogoś do pojazdu" />
           </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="właśnie wsadzam do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="właśnie wsadza do pojazdu" />
+                <translation class="masculine_animate" value="właśnie wsadza do pojazdu" />
+                <translation class="masculine_inanimate" value="właśnie wsadza do pojazdu" />
+                <translation class="feminine" value="właśnie wsadza do pojazdu" />
+                <translation class="neuter" value="właśnie wsadza do pojazdu" />
+                <translation class="plural_masculine_personal" value="właśnie wsadzają do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="właśnie wsadzają do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="właśnie wsadzam kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="właśnie wsadza kogoś" />
+                <translation class="masculine_animate" value="właśnie wsadza kogoś" />
+                <translation class="masculine_inanimate" value="właśnie wsadza kogoś" />
+                <translation class="feminine" value="właśnie wsadza kogoś" />
+                <translation class="neuter" value="właśnie wsadza kogoś" />
+                <translation class="plural_masculine_personal" value="właśnie wsadzają kogoś" />
+                <translation class="plural_non_masculine_personal" value="właśnie wsadzają kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="właśnie wsadzam">
+              <agreement_translations>
+                <translation class="masculine_personal" value="właśnie wsadza" />
+                <translation class="masculine_animate" value="właśnie wsadza" />
+                <translation class="masculine_inanimate" value="właśnie wsadza" />
+                <translation class="feminine" value="właśnie wsadza" />
+                <translation class="neuter" value="właśnie wsadza" />
+                <translation class="plural_masculine_personal" value="właśnie wsadzają" />
+                <translation class="plural_non_masculine_personal" value="właśnie wsadzają" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
+        </form>
+        <form ref="desiderative" kana="のせたい" romaji="nosetai" translation="chcę wsadzić kogoś do pojazdu" kanji="乗せたい">
+          <agreement_translations>
+            <translation class="masculine_personal" value="chce wsadzić kogoś do pojazdu" />
+            <translation class="masculine_animate" value="chce wsadzić kogoś do pojazdu" />
+            <translation class="masculine_inanimate" value="chce wsadzić kogoś do pojazdu" />
+            <translation class="feminine" value="chce wsadzić kogoś do pojazdu" />
+            <translation class="neuter" value="chce wsadzić kogoś do pojazdu" />
+            <translation class="plural_masculine_personal" value="chcą wsadzić kogoś do pojazdu" />
+            <translation class="plural_non_masculine_personal" value="chcą wsadzić kogoś do pojazdu" />
+          </agreement_translations>
+          <contextual_translations>
+            <translation roles="object" value="chcę wsadzić do pojazdu">
+              <agreement_translations>
+                <translation class="masculine_personal" value="chce wsadzić do pojazdu" />
+                <translation class="masculine_animate" value="chce wsadzić do pojazdu" />
+                <translation class="masculine_inanimate" value="chce wsadzić do pojazdu" />
+                <translation class="feminine" value="chce wsadzić do pojazdu" />
+                <translation class="neuter" value="chce wsadzić do pojazdu" />
+                <translation class="plural_masculine_personal" value="chcą wsadzić do pojazdu" />
+                <translation class="plural_non_masculine_personal" value="chcą wsadzić do pojazdu" />
+              </agreement_translations>
+            </translation>
+            <translation roles="target" value="chcę wsadzić kogoś">
+              <agreement_translations>
+                <translation class="masculine_personal" value="chce wsadzić kogoś" />
+                <translation class="masculine_animate" value="chce wsadzić kogoś" />
+                <translation class="masculine_inanimate" value="chce wsadzić kogoś" />
+                <translation class="feminine" value="chce wsadzić kogoś" />
+                <translation class="neuter" value="chce wsadzić kogoś" />
+                <translation class="plural_masculine_personal" value="chcą wsadzić kogoś" />
+                <translation class="plural_non_masculine_personal" value="chcą wsadzić kogoś" />
+              </agreement_translations>
+            </translation>
+            <translation roles="object target" value="chcę wsadzić">
+              <agreement_translations>
+                <translation class="masculine_personal" value="chce wsadzić" />
+                <translation class="masculine_animate" value="chce wsadzić" />
+                <translation class="masculine_inanimate" value="chce wsadzić" />
+                <translation class="feminine" value="chce wsadzić" />
+                <translation class="neuter" value="chce wsadzić" />
+                <translation class="plural_masculine_personal" value="chcą wsadzić" />
+                <translation class="plural_non_masculine_personal" value="chcą wsadzić" />
+              </agreement_translations>
+            </translation>
+          </contextual_translations>
         </form>
       </forms>
     </word>

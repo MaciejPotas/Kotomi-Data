@@ -1238,7 +1238,7 @@
       <cases language="pl" nominative="Polska" genitive="Polski" dative="Polsce" accusative="Polskę" instrumental="Polską" locative="Polsce" vocative="Polsko" />
       <relations language="pl" profile="place_w_do" />
     </word>
-    <word id="japan" kana="にほん" type="noun" category="country" translation="Japonia">
+    <word id="japan" kana="にほん" kanji="日本" type="noun" category="country" translation="Japonia">
       <agreement class="feminine" />
       <cases language="pl" nominative="Japonia" genitive="Japonii" dative="Japonii" accusative="Japonię" instrumental="Japonią" locative="Japonii" vocative="Japonio" />
       <relations language="pl" profile="place_w_do" />
