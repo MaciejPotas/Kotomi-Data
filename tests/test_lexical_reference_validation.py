@@ -77,6 +77,11 @@ class LexicalReferenceValidationTests(unittest.TestCase):
             with self.subTest(scope=scope), self.assertRaises(AssertionError):
                 validator.validate_quiz_filter_configuration(ET.fromstring(valid.replace('targets="first second third"', scope)))
 
+    def test_reference_needs_lesson_word_id(self):
+        self.change("lessons/lessons.xml", "./lessons/lesson/word", {"id": ""})
+        with self.assertRaisesRegex(AssertionError, "dictionary_ref"):
+            validator.validate_lesson_references(self.root)
+
     def test_missing_lesson_word_is_rejected(self):
         self.change("lessons/lessons.xml", "./lessons/lesson/word/dictionary_ref", {"word": "missing"})
         with self.assertRaisesRegex(AssertionError, "missing word"):

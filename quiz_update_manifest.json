@@ -1,7 +1,7 @@
 {
   "format": 1,
   "channel": "quizzes",
-  "version": "1.1.18",
+  "version": "1.1.19",
   "packages": [
     {
       "id": "lessons",
@@ -18,7 +18,7 @@
     },
     {
       "id": "grammar",
-      "version": "1.1.17",
+      "version": "1.1.18",
       "quiz_api": 1,
       "min_app_version": "1.1.17",
       "kind": "python",
@@ -43,13 +43,13 @@
     },
     {
       "path": "apps/grammar/app.json",
-      "sha256": "1cb90e759c021fb065fc1fb98a9b953931b273528d07e108140182a083af24f7",
-      "url": "quizzes/grammar/app.json?kotomi_sha256=1cb90e759c021fb065fc1fb98a9b953931b273528d07e108140182a083af24f7"
+      "sha256": "8767b2d84335d17a6e4ab80fd385ffd1289eb3a7f9f5b94cd0427168c084970a",
+      "url": "quizzes/grammar/app.json?kotomi_sha256=8767b2d84335d17a6e4ab80fd385ffd1289eb3a7f9f5b94cd0427168c084970a"
     },
     {
       "path": "apps/grammar/logic.py",
-      "sha256": "d27229de48ca077b451a7e4d5114f36878150cb8d5bc704016d7f7f0701823c4",
-      "url": "quizzes/grammar/logic.py?kotomi_sha256=d27229de48ca077b451a7e4d5114f36878150cb8d5bc704016d7f7f0701823c4"
+      "sha256": "27c636b458a55b17b1e1143ab902ed8fe70d9922fa346f7654efede115f4adda",
+      "url": "quizzes/grammar/logic.py?kotomi_sha256=27c636b458a55b17b1e1143ab902ed8fe70d9922fa346f7654efede115f4adda"
     },
     {
       "path": "apps/grammar/mobile.py",

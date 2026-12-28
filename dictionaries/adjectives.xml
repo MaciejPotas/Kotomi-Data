@@ -1351,6 +1351,7 @@
       </polish_forms>
     </word>
     <word id="kouka" kana="こうか" kanji="高価" type="na_adjective" translation="kosztowny">
+      <describes categories="purchasable building" />
       <forms>
         <form ref="predicate_plain_nonpast" kana="こうかだ" translation="jest kosztowny" kanji="高価だ" />
         <form ref="predicate_polite_nonpast" kana="こうかです" translation="jest kosztowny" kanji="高価です" />
@@ -3037,6 +3038,7 @@
       </polish_forms>
     </word>
     <word id="yasui" kana="やすい" kanji="安い" type="i_adjective" translation="tani">
+      <describes categories="purchasable building" />
       <forms>
         <form ref="predicate_plain_nonpast" kana="やすい" translation="jest tani" kanji="安い" />
         <form ref="predicate_polite_nonpast" kana="やすいです" translation="jest tani" kanji="安いです" />

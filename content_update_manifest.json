@@ -1,17 +1,17 @@
 {
   "format": 4,
-  "revision": 79,
+  "revision": 80,
   "min_app_version": "1.1.16",
   "files": [
     {
       "path": "data/content_revision.json",
-      "sha256": "2c39a415055093e738f2035c597e5e2575c3b982f81e68a02350bb537ee58f29",
-      "url": "content_revision.json?kotomi_sha256=2c39a415055093e738f2035c597e5e2575c3b982f81e68a02350bb537ee58f29"
+      "sha256": "499dd4946173fcdf993dbbe406e45949e42ca53654c64bdb25d4aeb450132975",
+      "url": "content_revision.json?kotomi_sha256=499dd4946173fcdf993dbbe406e45949e42ca53654c64bdb25d4aeb450132975"
     },
     {
       "path": "data/dictionaries/adjectives.xml",
-      "sha256": "528af02d2861a08c31e7ffddaf83f70f6011c55e0a1347a8f360e5acb3971ecf",
-      "url": "dictionaries/adjectives.xml?kotomi_sha256=528af02d2861a08c31e7ffddaf83f70f6011c55e0a1347a8f360e5acb3971ecf"
+      "sha256": "e985d8057304f460de8829a6e230b7cb05c0d56b3b954a60d9ec94a6850f3db3",
+      "url": "dictionaries/adjectives.xml?kotomi_sha256=e985d8057304f460de8829a6e230b7cb05c0d56b3b954a60d9ec94a6850f3db3"
     },
     {
       "path": "data/dictionaries/adverbs.xml",

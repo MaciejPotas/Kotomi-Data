@@ -21,9 +21,40 @@ class SemanticCategoryTests(unittest.TestCase):
     def test_valid_multi_category_and_legacy(self):
         self.validate()
 
+    def test_custom_profile_catalog_and_pattern_references(self):
+        project = ET.fromstring('<quiz_project><dictionaries><dictionary id="actions" file="adverbs.xml" '
+                                'schema="expression" placeholder="action" profile="categories"/>'
+                                '</dictionaries><sentence_maps file="maps.xml"/></quiz_project>')
+        ET.ElementTree(project).write(self.root / "quiz_project.xml")
+        self.dictionary.set("schema", "expression")
+        self.validate()
+        for value in ("frequency", "missing"):
+            (self.root / "maps.xml").write_text(
+                "<sentence_maps><sentence_patterns><sentence_pattern><question>"
+                "{action@a[category:" + value + "].translation}</question>"
+                "</sentence_pattern></sentence_patterns></sentence_maps>")
+            if value == "frequency":
+                validator.validate_pattern_category_references(self.root, project, {"action": {"frequency"}})
+            else:
+                with self.assertRaisesRegex(AssertionError, "unknown action category"):
+                    validator.validate_pattern_category_references(self.root, project, {"action": {"frequency"}})
+        self.dictionary.remove(self.dictionary.find("categories"))
+        with self.assertRaisesRegex(AssertionError, "non-empty"):
+            self.validate()
+
     def test_unknown_membership(self):
         self.dictionary.find('./words/word').set('categories', 'missing')
         with self.assertRaisesRegex(AssertionError, 'Unknown semantic'): self.validate()
+
+    def test_profile_cannot_replace_builtin_catalog(self):
+        project = ET.fromstring('<quiz_project><dictionaries><dictionary id="actions" file="adverbs.xml" '
+                                'schema="expression" profile="categories"/></dictionaries></quiz_project>')
+        self.dictionary.set("schema", "expression")
+        for kind in ("noun", "adverb"):
+            project.find("./dictionaries/dictionary").set("placeholder", kind)
+            ET.ElementTree(project).write(self.root / "quiz_project.xml")
+            with self.subTest(kind=kind), self.assertRaisesRegex(AssertionError, "reserved"):
+                self.validate()
 
     def test_duplicate_membership(self):
         self.dictionary.find('./words/word').set('categories', 'frequency frequency')

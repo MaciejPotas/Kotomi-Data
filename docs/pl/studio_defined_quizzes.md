@@ -5,6 +5,12 @@ Opcjonalnie dodaj nazwane filtry obsługiwanych metadanych słownika. Zapisz pro
 walidacji. Quiz pojawi się w menu bez nowego pakietu Pythona. Quizy lekcji zachowują
 dotychczasowe działanie.
 
+Identyfikator profilu musi zaczynać się małą literą ASCII lub cyfrą. Dalej
+może zawierać także `_` i `-`. Ma być unikatowy wśród profili i włączonych
+pakietów menu. Przykładowo `lessons` zajmuje pakiet lekcji. Wyłączony wpis
+pakietu `grammar` pozwala użyć tej nazwy dla profilu. Profile i ich wzorce
+wydajemy razem w Content. Kod pakietu nadal trafia do Quiz Update.
+
 Gracz korzysta ze wspólnych ustawień i prezentacji pytań dla wszystkich profili
 zdań. Wartości jednego filtra są alternatywami, a niezależne filtry muszą być
 spełnione jednocześnie. Trzeba zaznaczyć przynajmniej jedną wartość. Profil z filtrem
@@ -101,3 +107,87 @@ Pozostaje adapter starszego `filters` / `vocabulary_filters`. Niezwiązane zmian
 ### Motyw i kolejność aktualizacji
 
 Zainstaluj Application **1.1.15+**, następnie katalog **1.1.17** (Grammar **1.1.16**), zanim zaczniesz tworzyć filtry wielu pozycji. Content **74** pozostaje bez zmian i deklaruje istniejącą wymaganą grupę typu przymiotnika. Grammar nadal obsługuje Content 72 przez adapter zgodności. Lessons pozostaje **1.1.9**. Nie zmieniono XML tłumaczeń ani niezwiązanego słownictwa.
+
+## Własny typ słowa w Studio
+
+Od Kotomi 1.1.18 możesz przypisać prostemu słownikowi własny znacznik wzorca.
+W sekcji `<dictionaries>` pliku `quiz_project.xml` dodaj na przykład poniższą deklarację.
+
+```xml
+<dictionary id="salutations" file="dictionaries/custom/salutations.xml"
+            schema="expression" label="Powitania" placeholder="greeting" />
+```
+
+W pliku słownika użyj tego samego ID i schematu oraz zwykłych wpisów
+`<word>` z ID, tłumaczeniem i kaną. Opcjonalne pole `type` wpisu może służyć
+jako dodatkowy filtr. Nazwę znacznika ustala wyłącznie `placeholder`.
+Po ponownym otwarciu projektu wpisz w Studio pytanie
+`{greeting@phrase.translation}` i odpowiedź `{greeting@phrase.kana}`.
+Alias łączy oba wystąpienia z tym samym słowem. Gdy słownik zawiera wpis
+`hello`, zapis `{greeting@phrase[id:hello].translation}` ogranicza wybór do niego.
+
+Desktop i Web podpowiadają nazwę, ID i pola `id`, `translation`, `kana`,
+`kanji`, `romaji`. Mobile używa tych samych wzorców i filtrów. Kolejny typ
+dodajesz w XML lub kreatorze. Nazwa musi pasować do `[a-z][a-z0-9_]*` i być unikalna
+w projekcie. Nazwy wbudowane, `context`, `pattern`, `question` i prefiks
+`target_` są zastrzeżone. Jeden słownik ma jeden znacznik. Słownik bez
+deklaracji zachowuje dotychczasowe działanie.
+
+Domyślny profil korzysta z mechaniki prostych wyrażeń. Słownik wymagający form lub
+specjalnych metadanych nie może używać tego profilu. Odmiana i uzgodnienia
+wymagają odpowiedniego mechanizmu gramatycznego w Core. Przed zapisem
+sprawdź cały projekt. Przy niezgodności przywróć pasujące pliki słownika
+i projektu z jednej kopii.
+
+## Publikacja własnych typów słów
+
+Najpierw udostępnij Kotomi 1.1.19 na Desktop i Mobile oraz zaktualizuj
+silnik Web. Starsze projekty otwierają się bez migracji. Przed ręczną
+edycją zrób kopię projektu. Po dodaniu deklaracji
+sprawdź projekt, lekcje i quizy, zwiększ rewizję Content i wygeneruj manifest.
+Obecność atrybutu `placeholder` w rejestrze wymaga formatu 4 i ustawia
+`min_app_version` na 1.1.18 dla prostych typów. Atrybut `profile` podnosi minimum do 1.1.19.
+Starszy klient odrzuca taką aktualizację przed
+pobraniem plików. Ręczne otwarcie XML omija tę kontrolę wersji.
+Kolejne typy tego profilu trafiają przez Content Update. Quiz Update nadal
+obsługuje pakiety wykonywalne. W razie wycofania zmiany przywróć zgodny
+projekt przed powrotem do starszej aplikacji.
+
+## Kreator i profil gramatyczny
+
+Od wersji 1.1.19 w Desktop i Web wybierz **Słownik → Nowy typ słowa**.
+Wpisz nazwę widoczną w aplikacji oraz znacznik, np. `pointer`. Zaznacz
+potrzebne możliwości. Podgląd pokazuje nazwę pliku i zapis we wzorcu.
+W Desktop przejdź do pierwszego słowa. W Web uzupełnij je w tym samym oknie.
+Dopiero zapis słowa tworzy słownik i deklarację. Anulowanie pozostawia projekt bez zmian.
+W Web wyeksportuj projekt XML ze Studio, aby przenieść go na Desktop.
+Mobile wczytuje definicje i wykonuje quizy. Tworzenie typów pozostaje w edytorach Desktop i Web.
+
+| Opcja | Dane i działanie |
+| --- | --- |
+| `categories` | Podaj własne identyfikatory, np. `near far`. Zaznacz przynależność wpisu. Wzorzec `[category:near]` korzysta z katalogu tego słownika. |
+| `features` | Wybierz istniejące cechy gramatyki projektu. Filtr `[feature:identyfikator]` ogranicza wybór do wpisów z daną cechą. |
+| `agreement` | Uzupełnij tłumaczenia dla klas i przypadków. `[agree:@n]` odczytuje klasę z powiązanego słowa. `case` określa przypadek. Wynikiem jest `.translation`. |
+
+Można łączyć opcje. Bez nich pomiń atrybut `profile`. Nieznana lub powtórzona
+opcja powoduje błąd. Przykład deklaracji dla wskazania bliskiego lub dalekiego
+w pliku `quiz_project.xml` oraz wzorzec z rzeczownikiem o aliasie `n`.
+
+```xml
+<dictionary id="pointer" file="dictionaries/pointer.xml" label="Wskazanie"
+            schema="expression" placeholder="pointer" profile="categories agreement" />
+```
+
+```text
+{pointer@p[category:near,agree:@n].translation} {noun@n.translation}
+{pointer@p.kana}{noun@n.kana}
+```
+
+Dla słowa `この` z tłumaczeniem podstawowym „ten”, kategorią `near` i formą
+„ta” dla klasy `feminine` w mianowniku oraz rzeczownika „książka” otrzymasz
+„ta książka” i `このほん`. Kategorie są zapisywane w `<categories>` oraz
+atrybucie `categories` wpisu, cechy w `<features>`, a uzgodnienia w istniejącej
+sekcji języka, np. `<polish_forms>`. Najpierw obowiązuje forma konkretnej klasy,
+potem wspólna, jeśli gramatyka na to pozwala. Brak wymaganej formy przy aktywnym
+uzgodnieniu jest błędem. Bez `agree` pozostaje zwykłe tłumaczenie. Profil nie
+definiuje nowych zasad koniugacji, rekcji ani generowania form.
