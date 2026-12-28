@@ -41,8 +41,9 @@ from kotomi.core.generation import (
 from kotomi.core.generation import compatibility as compatibility_solver
 from kotomi.core.generation.counting import NumericRangeCandidates
 from kotomi.core.generation.models import ChoiceScope, NumericRangeScope
-from platforms.mobile.presentation import DEFAULT_MOBILE_BUTTON_SCALE, validate_mobile_button_scale
-from kotomi.application.settings import validate_mobile_button_font_scale
+from kotomi.application.settings import (
+    DEFAULT_MOBILE_BUTTON_SCALE, validate_mobile_button_font_scale, validate_mobile_button_scale,
+)
 from kotomi.application.settings_xml import load_settings, save_settings, settings_path, safe_int as _safe_int
 from kotomi.application.sentence_session import (
     SentenceQuizSession,
