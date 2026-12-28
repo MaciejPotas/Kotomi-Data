@@ -68,7 +68,16 @@ Schema 2 keeps semantic numbers and counters as separate selections. The diction
 
 ## Publishing changes
 
-When changing any declarative project or learning content:
+Register each dictionary once in `quiz_project.xml`. Use a unique lowercase ID
+with letters, digits or underscores and a portable relative XML path under
+`dictionaries/`. Subdirectories are supported. The file ID and declared schema
+must agree with the registration. The publication validator derives dictionary
+membership from that declaration and checks the full ordered manifest, including
+the URL for each installation path. Keep unrelated XML outside published directories.
+Adding a basic dictionary for lesson vocabulary does not register a new pattern
+placeholder or a new inflection algorithm.
+
+Follow these steps when changing the declarative project or learning content.
 
 1. Edit the required dictionaries, lessons, grammar, contexts, patterns, or project declaration together.
 2. Advance `content_revision.json` for the new official Content state.
@@ -145,3 +154,10 @@ Semantic category catalog: [English](docs/eng/semantic_category_catalog.md) / [P
 Architecture, extension workflow and cleanup decisions: [English](docs/eng/repository_cleanup.md) / [Polski](docs/pl/repository_cleanup.md).
 
 The current built-in executable catalog contains Grammar and Lessons only. Studio profiles remain separate launcher entries. See [safe package retirement and upgrade order](quizzes/README.md).
+
+## Dictionary placeholders
+
+See [custom word types](docs/eng/studio_defined_quizzes.md) for the XML contract.
+Ship Kotomi 1.1.19 and refresh Web before publishing grammar profiles.
+Plain placeholders still require only 1.1.18. Regenerate the format 4 Content manifest with the updated tools.
+The application validator checks reserved lexical names and profile capabilities.

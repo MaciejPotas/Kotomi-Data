@@ -13,54 +13,75 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 TEXT_SUFFIXES = {".py", ".xml", ".json", ".md", ".txt"}
 
-PROJECT_SCHEMA_FILES = {
-    "quiz_project.xml",
-    "dictionaries/adjectives.xml",
-    "dictionaries/adverbs.xml",
-    "dictionaries/demonstratives.xml",
-    "dictionaries/expressions.xml",
-    "dictionaries/connectors.xml",
-    "dictionaries/copulas.xml",
-    "dictionaries/counters.xml",
-    "dictionaries/interrogatives.xml",
-    "dictionaries/nouns.xml",
-    "dictionaries/numbers.xml",
-    "dictionaries/verbs.xml",
-    "grammar/categories.xml",
-    "grammar/contexts.xml",
-    "grammar/counting.xml",
-    "patterns/sentence_maps.xml",
-    "patterns/sentence_quizzes.xml",
-}
 LESSON_SCHEMA_FILE = "lessons/lessons.xml"
-LEARNING_XML_FILES = PROJECT_SCHEMA_FILES | {LESSON_SCHEMA_FILE}
-CONTENT_MANIFEST_ORDER = [
-    "data/content_revision.json",
-    "data/dictionaries/adjectives.xml",
-    "data/dictionaries/adverbs.xml",
-    "data/dictionaries/connectors.xml",
-    "data/dictionaries/copulas.xml",
-    "data/dictionaries/counters.xml",
-    "data/dictionaries/demonstratives.xml",
-    "data/dictionaries/expressions.xml",
-    "data/dictionaries/interrogatives.xml",
-    "data/dictionaries/nouns.xml",
-    "data/dictionaries/numbers.xml",
-    "data/dictionaries/verbs.xml",
-    "data/grammar/categories.xml",
-    "data/grammar/contexts.xml",
-    "data/grammar/counting.xml",
-    "data/lessons/lessons.xml",
-    "data/patterns/sentence_maps.xml",
-    "data/patterns/sentence_quizzes.xml",
-    "data/quiz_project.xml",
-]
-CONTENT_MANIFEST_ORDER.sort(key=str.casefold)
-CONTENT_SOURCE_FILES = {
-    path.removeprefix("data/")
-    for path in CONTENT_MANIFEST_ORDER
-    if path != "data/content_revision.json"
+PROJECT_RESOURCES = {
+    "semantic_categories": "grammar/categories.xml",
+    "contexts": "grammar/contexts.xml",
+    "counting": "grammar/counting.xml",
+    "sentence_maps": "patterns/sentence_maps.xml",
+    "sentence_quizzes": "patterns/sentence_quizzes.xml",
 }
+
+# Reserved by the public pattern syntax. Independent Data validation must
+# prevent extensions from replacing these bindings or their category catalogs.
+BUILTIN_BINDINGS = {
+    "adjective": "adjectives", "adverb": "adverbs", "connector": "connectors",
+    "copula": "copulas", "counter": "counters", "demonstrative": "demonstratives",
+    "expression": "expressions", "interrogative": "interrogatives", "noun": "nouns",
+    "number": "numbers", "verb": "verbs",
+}
+
+
+def validate_placeholder(kind: str, dictionary: str, seen) -> None:
+    if (not re.fullmatch(r"[a-z][a-z0-9_]*", kind) or kind in seen
+            or kind.startswith("target_") or kind in {"context", "pattern", "question", "relative"}
+            or kind in BUILTIN_BINDINGS or dictionary in BUILTIN_BINDINGS.values()):
+        raise AssertionError(f"Invalid, reserved or duplicate placeholder: {kind} for {dictionary}")
+
+
+def project_schema_files(root: Path) -> set[str]:
+    """The project owns dictionary membership. Never fingerprint a developer's checkout on import."""
+    project = ET.parse(root / "quiz_project.xml").getroot()
+    files = {"quiz_project.xml", *PROJECT_RESOURCES.values()}
+    for tag, expected in PROJECT_RESOURCES.items():
+        if [node.get("file") for node in project.findall(tag)] != [expected]:
+            raise AssertionError(f"Expected a single {tag} resource at {expected}")
+    ids, paths, placeholders = set(), set(), set()
+    for entry in project.findall("./dictionaries/dictionary"):
+        name = entry.get("id", "")
+        path = entry.get("file", "")
+        parts = path.split("/")
+        if not re.fullmatch(r"[a-z0-9_]+", name) or name in ids:
+            raise AssertionError(f"Invalid or duplicate dictionary id: {name}")
+        if (parts[0] != "dictionaries" or not path.endswith(".xml")
+                or any(not part or part.endswith((" ", ".")) or "\\" in part or ":" in part for part in parts)
+                or path.casefold() in paths
+                or not (root / path).resolve().is_relative_to((root / "dictionaries").resolve())):
+            raise AssertionError(f"Invalid or duplicate dictionary file: {path}")
+        if "profile" in entry.attrib:
+            flags = entry.get("profile").split()
+            if ("placeholder" not in entry.attrib or not flags or len(set(flags)) != len(flags)
+                    or set(flags) - {"categories", "features", "agreement"}):
+                raise AssertionError(f"Invalid word profile for {name}")
+        if "placeholder" in entry.attrib:
+            kind = entry.get("placeholder")
+            validate_placeholder(kind, name, placeholders)
+            source = ET.parse(root / path).getroot()
+            schema = entry.get("schema") or name.rstrip("s") or "generic"
+            if source.get("id") != name or source.get("schema", schema) != schema:
+                raise AssertionError(f"Dictionary mismatch for placeholder: {kind}")
+            placeholders.add(kind)
+        ids.add(name)
+        paths.add(path.casefold())
+        files.add(path)
+    if not ids:
+        raise AssertionError("Project needs at least one dictionary")
+    references = [node.get("file") for node in project.iter() if "file" in node.attrib]
+    if sorted(references) != sorted(files - {"quiz_project.xml"}):
+        raise AssertionError("Unexpected project file references")
+    return files
+
+
 CONTENT_DIRECTORIES = {
     "dictionaries",
     "grammar",
@@ -165,7 +186,7 @@ def validate_repository_layout() -> None:
                 f"Repository directory {directory_name} must contain README.md"
             )
 
-    for relative in sorted(LEARNING_XML_FILES):
+    for relative in sorted(project_schema_files(ROOT) | {LESSON_SCHEMA_FILE}):
         if not (ROOT / relative).is_file():
             raise AssertionError(f"Missing canonical learning XML: {relative}")
 
@@ -210,7 +231,8 @@ def validate_manifest_file(entry: dict[str, object], expected_prefix: str) -> Pa
 
 
 def validate_xml_and_schemas() -> None:
-    for relative in sorted(LEARNING_XML_FILES):
+    project_files = project_schema_files(ROOT)
+    for relative in sorted(project_files | {LESSON_SCHEMA_FILE}):
         path = ROOT / relative
         try:
             root = ET.parse(path).getroot()
@@ -222,7 +244,7 @@ def validate_xml_and_schemas() -> None:
             validate_category_a_deployment(root, load_json(
                 ROOT / "docs/validation/verb_dictionary_proposals_c1.json"))
 
-        if relative in PROJECT_SCHEMA_FILES:
+        if relative in project_files:
             if root.get("schema_version") != "2":
                 raise AssertionError(f"{relative} must use project/pattern Schema 2")
         elif root.get("schema_version") != "4":
@@ -231,24 +253,22 @@ def validate_xml_and_schemas() -> None:
             )
 
 
-def validate_project_references() -> None:
-    manifest_path = ROOT / "quiz_project.xml"
-    root = ET.parse(manifest_path).getroot()
-    references = {
-        node.get("file", "")
-        for node in root.iter()
-        if node.get("file") is not None
+def validate_project_references(root: Path | None = None) -> None:
+    root = ROOT if root is None else root
+    expected = project_schema_files(root) | {LESSON_SCHEMA_FILE}
+    actual = {"quiz_project.xml"} | {
+        file.relative_to(root).as_posix()
+        for directory in ("dictionaries", "grammar", "patterns", "lessons")
+        for file in (root / directory).rglob("*") if file.is_file() and file.suffix.lower() == ".xml"
     }
-    expected_references = PROJECT_SCHEMA_FILES - {"quiz_project.xml"}
-    if references != expected_references:
-        raise AssertionError(
-            "quiz_project.xml reference inventory mismatch, "
-            f"missing={sorted(expected_references - references)}, "
-            f"extra={sorted(references - expected_references)}"
-        )
-    for relative in sorted(references):
-        if not relative or not (manifest_path.parent / relative).is_file():
-            raise AssertionError(f"quiz_project.xml references missing file: {relative}")
+    if expected != actual:
+        raise AssertionError(f"XML inventory mismatch: missing={sorted(expected-actual)}, extra={sorted(actual-expected)}")
+    for entry in ET.parse(root / "quiz_project.xml").findall("./dictionaries/dictionary"):
+        dictionary = ET.parse(root / entry.get("file")).getroot()
+        if dictionary.tag != "dictionary" or dictionary.get("id") != entry.get("id"):
+            raise AssertionError(f"Dictionary identity mismatch: {entry.get('file')}")
+        if entry.get("schema") and dictionary.get("schema") and entry.get("schema") != dictionary.get("schema"):
+            raise AssertionError(f"Dictionary schema mismatch: {entry.get('file')}")
 
 
 def validate_content_grammar_boundary() -> None:
@@ -319,8 +339,15 @@ def validate_lesson_references(root: Path | None = None) -> None:
     lessons_root = ET.parse(root / LESSON_SCHEMA_FILE).getroot()
     for lesson in lessons_root.findall("./lessons/lesson"):
         lesson_id = str(lesson.get("id", "")) or "<missing>"
-        references = lesson.findall("./word/dictionary_ref")
-        for reference in references:
+        for word in lesson.findall("word"):
+            references = word.findall("dictionary_ref")
+            ref = word.get("ref", "").strip()
+            word_id = word.get("id", "").strip()
+            if ref and not word_id and not references:
+                continue
+            if ref or not word_id or len(references) != 1:
+                raise AssertionError(f"Invalid dictionary_ref in lesson {lesson_id}")
+            reference = references[0]
             dictionary_id = str(reference.get("dictionary", ""))
             word_id = str(reference.get("word", ""))
             if dictionary_id not in dictionary_words:
@@ -435,7 +462,16 @@ def validate_sentence_quiz_references(root: Path | None = None) -> None:
         memo[identifier] = result
         return result
 
+    seen = set()
+    for path in (root / "quizzes").glob("*/app.json"):
+        package = load_json(path)
+        if package.get("enabled", True):
+            seen.add(package["id"])
     for quiz in ET.parse(root / quizzes.get("file")).getroot().findall("./quiz"):
+        identity = quiz.get("id", "")
+        if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", identity) or identity in seen:
+            raise AssertionError(f"Invalid or duplicate sentence quiz id: {identity}")
+        seen.add(identity)
         validate_quiz_filter_configuration(quiz)
         for reference in quiz.findall("./patterns/pattern"):
             identifier = reference.get("ref", "")
@@ -492,7 +528,7 @@ def validate_semantic_categories(root: Path | None = None) -> None:
     root = root or ROOT
     manifest = ET.parse(root / "quiz_project.xml").getroot()
     noun_catalog = validate_noun_category_catalog(root, manifest)
-    adverb_catalog = set()
+    catalogs_by_kind = {"noun": noun_catalog, "adverb": set()}
     for entry in manifest.findall("./dictionaries/dictionary"):
         dictionary = ET.parse(root / entry.get("file")).getroot()
         schema = dictionary.get("schema") or entry.get("schema")
@@ -505,10 +541,17 @@ def validate_semantic_categories(root: Path | None = None) -> None:
                            or (node.tail or "").strip() for node in catalog)):
                 raise AssertionError("Invalid semantic category catalog entry")
         categories = [node.get("id", "") for node in dictionary.findall("./categories/category")]
+        local = "categories" in entry.get("profile", "").split()
         if schema == "adverb" and entry.get("id") == "adverbs":
-            adverb_catalog.update(categories)
-        if catalogs and schema != "adverb":
-            raise AssertionError("Semantic category catalogs require adverb schema")
+            catalogs_by_kind["adverb"].update(categories)
+        if "placeholder" in entry.attrib:
+            kind = entry.get("placeholder")
+            validate_placeholder(kind, entry.get("id", ""), catalogs_by_kind)
+            catalogs_by_kind[kind] = set(categories)
+        if local and not categories:
+            raise AssertionError("A categories profile requires a non-empty category catalog")
+        if catalogs and schema != "adverb" and not local:
+            raise AssertionError("Semantic category catalogs require adverb schema or categories profile")
         if len(catalogs) > 1 or len(categories) != len(set(categories)):
             raise AssertionError("Duplicate semantic category declaration")
         if any(not re.fullmatch(r"[a-z][a-z0-9_]*", value) for value in categories):
@@ -528,34 +571,34 @@ def validate_semantic_categories(root: Path | None = None) -> None:
                 if used - set(noun_catalog):
                     raise AssertionError(f"Unknown noun category on {entry.get('id')}/{word.get('id')}: {sorted(used-set(noun_catalog))}")
             values = word.get("categories", "").split()
-            if values and schema != "adverb":
+            if values and schema != "adverb" and not local:
                 raise AssertionError("Semantic memberships require adverb schema")
-            if schema == "adverb" and word.get("category"):
+            if (schema == "adverb" or local) and word.get("category"):
                 raise AssertionError("Adverbs use categories, not noun category")
             if len(values) != len(set(values)):
                 raise AssertionError("Duplicate semantic category membership")
             if set(values) - set(categories):
                 raise AssertionError(f"Unknown semantic category on {entry.get('id')}/{word.get('id')}")
     if noun_catalog is not None:
-        validate_pattern_category_references(root, manifest, noun_catalog, adverb_catalog)
+        validate_pattern_category_references(root, manifest, catalogs_by_kind)
 
 
 # Extract only explicit category IDs from canonical property blocks. Invalid
 # syntax, unsupported selector kinds, bindings and expansion belong to Kotomi's
 # parser. In particular an adverb category is NOT a noun semantic category.
 _CATEGORY_TOKEN = re.compile(
-    r"\{\s*(noun|adverb)(?:@[a-z][a-z0-9_]*)?\[([^{}\[\]]*)\]"
+    r"\{\s*([a-z][a-z0-9_]*)(?:@[a-z][a-z0-9_]*)?\[([^{}\[\]]*)\]"
     r"(?:\.[a-z][a-z0-9_]*)*\s*\}"
 )
 _CATEGORY_PROPERTY = re.compile(r"\s*category\s*:\s*([a-z][a-z0-9_]*)\s*")
 
 
-def validate_pattern_category_references(root, manifest, noun_catalog, adverb_catalog):
+def validate_pattern_category_references(root, manifest, catalogs_by_kind):
     maps = manifest.find("sentence_maps")
     if maps is None:
         return  # Dictionary-only fixtures/legacy manifests have no pattern file.
     patterns = ET.parse(root / maps.get("file")).getroot()
-    catalogs = {"noun": noun_catalog, "adverb": adverb_catalog}
+    catalogs = catalogs_by_kind
     # Composite templates share sentence_pattern nodes with simple patterns.
     # Validate their own question/answer tokens; never expand referenced patterns.
     for pattern in patterns.findall("./sentence_patterns/sentence_pattern"):
@@ -563,7 +606,7 @@ def validate_pattern_category_references(root, manifest, noun_catalog, adverb_ca
             for kind, properties in _CATEGORY_TOKEN.findall(pattern.findtext(field, "")):
                 for item in properties.split(","):
                     match = _CATEGORY_PROPERTY.fullmatch(item)
-                    if match is not None and match[1] not in catalogs[kind]:
+                    if match is not None and kind in catalogs and match[1] not in catalogs[kind]:
                         raise AssertionError(
                             f"Pattern {pattern.get('id', '<missing>')} {field}: "
                             f"unknown {kind} category '{match[1]}'"
@@ -824,8 +867,14 @@ def validate_content_manifest() -> None:
     expected_format = 4 if revision_number >= 76 else (3 if revision_number >= 64 else (2 if revision_number >= 63 else 1))
     if type(manifest.get("format")) is not int or manifest["format"] != expected_format:
         raise AssertionError("Content 63 requires format 2, 64 to 75 require format 3 and 76+ require format 4")
-    if expected_format == 4 and manifest.get("min_app_version") != "1.1.16":
-        raise AssertionError("Content manifest format 4 requires Kotomi 1.1.16 or newer")
+    project = ET.parse(ROOT / "quiz_project.xml")
+    registered = project.find("./dictionaries/dictionary[@placeholder]")
+    profiled = project.find("./dictionaries/dictionary[@profile]")
+    if registered is not None and expected_format != 4:
+        raise AssertionError("Declared placeholders require Content manifest format 4")
+    minimum = "1.1.19" if profiled is not None else ("1.1.18" if registered is not None else "1.1.16")
+    if expected_format == 4 and manifest.get("min_app_version") != minimum:
+        raise AssertionError(f"Content manifest format 4 requires Kotomi {minimum} or newer")
 
     entries = manifest.get("files")
     if not isinstance(entries, list):
@@ -837,21 +886,18 @@ def validate_content_manifest() -> None:
     ]
     if len(install_paths) != len(entries):
         raise AssertionError("Content manifest file entries must be objects")
-    if install_paths != CONTENT_MANIFEST_ORDER:
+    sources = project_schema_files(ROOT) | {LESSON_SCHEMA_FILE, "content_revision.json"}
+    expected_order = sorted(("data/" + path for path in sources), key=str.casefold)
+    if install_paths != expected_order:
         raise AssertionError(
             "Content manifest must contain the complete declarative project "
-            f"snapshot in canonical order: {CONTENT_MANIFEST_ORDER}"
+            f"snapshot in canonical order: {expected_order}"
         )
 
-    source_paths = {
-        validate_manifest_file(raw_entry, "data/")
-        for raw_entry in entries
-    }
-    expected_sources = {
-        (ROOT / relative).resolve() for relative in CONTENT_SOURCE_FILES
-    } | {(ROOT / "content_revision.json").resolve()}
-    if source_paths != expected_sources:
-        raise AssertionError("Content manifest inventory does not match Content files")
+    for entry in entries:
+        source = validate_manifest_file(entry, "data/")
+        if source != (ROOT / entry["path"].removeprefix("data/")).resolve():
+            raise AssertionError(f"Content URL does not match install path: {entry['path']}")
 
 
 def package_files(package_dir: Path) -> set[Path]:

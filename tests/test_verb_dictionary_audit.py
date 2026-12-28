@@ -287,6 +287,7 @@ class AuditTests(unittest.TestCase):
 @unittest.skipUnless(os.environ.get('KOTOMI_PATH'), 'Set KOTOMI_PATH for actual engine contract tests on synthetic objects')
 class EngineRoleContractTests(unittest.TestCase):
     def setUp(self):
+        self.addCleanup(sys.path.__setitem__, slice(None), sys.path.copy())
         sys.path.insert(0, os.environ['KOTOMI_PATH'])
         from kotomi.core.project.models import Word, Entity, NounCategory, RoleDefinition
         from kotomi.core.generation.compatibility import role_matches
@@ -303,7 +304,7 @@ class EngineRoleContractTests(unittest.TestCase):
 
     def test_actual_inheritance_drift_is_caught_by_validator(self):
         from kotomi.core.project.models import NounCategory
-        fixture=json.loads((ROOT/'tests/fixtures/c1/v1.json').read_text())
+        fixture=json.loads((ROOT/'tests/fixtures/c1/v1.json').read_text(encoding='utf-8'))
         report=fixture['report'];report['verbs']=report['verbs'][:1]
         row=report['verbs'][0];row['current_roles']=[{'ref':'subject','matched_nouns':['actor','prop']}]
         self.project.entities={'actor':self.actor,'prop':self.prop}

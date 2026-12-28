@@ -5,6 +5,12 @@ composite patterns. Optionally add named vocabulary filters for the supported di
 Save the project after validation. The quiz appears in the launcher without a new
 Python package. Lesson quizzes retain their existing behavior.
 
+Start a profile ID with a lowercase ASCII letter or digit. Later characters
+may also include `_` and `-`. IDs must be unique across profiles and enabled
+menu packages. For example, the lesson package occupies `lessons`. The disabled
+`grammar` menu entry allows a profile with that name. Publish profiles and their
+patterns together in Content. Package code continues to use Quiz Update.
+
 Players use the same settings and question presentation for all sentence
 profiles. Values within one filter are alternatives; independent filters must all
 match. Select at least one value. A profile with adjective types can offer i,
@@ -99,3 +105,86 @@ The legacy `filters` / `vocabulary_filters` adapter remains. Unrelated Studio ed
 ### Theme and update order
 
 Install Application **1.1.15+**, then catalog **1.1.17** (Grammar **1.1.16**), before authoring multi-position filters. Content **74** remains unchanged and declares the existing adjective required group. Grammar still accepts Content 72 through its compatibility adapter. Lessons remains **1.1.9**. No translation XML or unrelated dictionary data is changed.
+
+## Custom word types in Studio
+
+Starting with Kotomi 1.1.18, you can give a plain dictionary a pattern
+placeholder. Add an entry like this under `<dictionaries>` in `quiz_project.xml`.
+
+```xml
+<dictionary id="salutations" file="dictionaries/custom/salutations.xml"
+            schema="expression" label="Powitania" placeholder="greeting" />
+```
+
+Use the same ID and schema in the dictionary file. Provide ordinary `<word>`
+entries with ID, translation and kana. The optional entry field `type` can
+serve as a filter. Only `placeholder` names the pattern token. Reopen the
+project and enter `{greeting@phrase.translation}` for the question and
+`{greeting@phrase.kana}` for the answer in Studio. The alias selects the
+same word on both sides. If the dictionary has a word named `hello`,
+`{greeting@phrase[id:hello].translation}` restricts the choice to that entry.
+
+Desktop and Web suggest the name, word IDs and fields `id`, `translation`,
+`kana`, `kanji`, `romaji`. Mobile runs the same patterns and filters. Add
+further types in XML or with the wizard. A name must match `[a-z][a-z0-9_]*` and be unique
+within the project. Built-ins, `context`, `pattern`, `question` and the
+`target_` prefix are reserved. Each dictionary has one binding. Existing
+dictionaries without a declaration retain their original behaviour.
+
+The default profile reuses plain expression semantics. Dictionaries requiring forms
+or specialized metadata cannot use it. Inflection and agreement require the
+corresponding grammar capability in Core. Validate the entire project before
+saving. For inconsistent files, restore the matching dictionary and project
+from a single backup.
+
+## Publishing custom word types
+
+Ship Kotomi 1.1.19 on Desktop and Mobile and refresh the Web engine first.
+Existing projects require no migration. Back up the project before manual
+edits. After adding a declaration, validate
+the project, lessons and quizzes, increment the Content revision and rebuild
+the manifest. A dictionary with `placeholder` requires format 4 and sets
+`min_app_version` to 1.1.18 for plain types. Setting `profile` raises the minimum to 1.1.19.
+Older clients reject the update before fetching
+payloads. Opening XML manually bypasses this version check. Deliver further
+types of this profile through Content Update. Quiz Update still manages
+executable packages. Restore a compatible project before rolling back the app.
+
+## Word type wizard and grammar profile
+
+Starting with 1.1.19, choose **Dictionary → New word type** on Desktop or Web.
+Enter a display name and a token such as `pointer`. Select the capabilities
+you need. The preview shows the filename and pattern syntax. Continue to the
+first entry on Desktop or complete it in the same window on Web. Saving that
+entry creates the dictionary and declaration together. Cancel leaves the project
+unchanged. Export the XML project from Web Studio to move it to Desktop.
+Mobile loads the definitions and runs the quizzes. Author types on Desktop or Web.
+
+| Option | Data and behaviour |
+| --- | --- |
+| `categories` | Supply IDs such as `near far` and assign memberships. The selector `[category:near]` uses this dictionary’s catalog. |
+| `features` | Choose features from project grammar. The selector `[feature:identifier]` requires the corresponding feature on an entry. |
+| `agreement` | Supply translations for classes and cases. `[agree:@n]` reads the class of a bound word. Use `case` to specify the case and `.translation` for output. |
+
+Combine options as needed. Omit `profile` for a plain dictionary.
+Unknown or repeated options are invalid. This example declares a pointing
+word in `quiz_project.xml` and uses a noun with the alias `n`.
+
+```xml
+<dictionary id="pointer" file="dictionaries/pointer.xml" label="Wskazanie"
+            schema="expression" placeholder="pointer" profile="categories agreement" />
+```
+
+```text
+{pointer@p[category:near,agree:@n].translation} {noun@n.translation}
+{pointer@p.kana}{noun@n.kana}
+```
+
+For `この` with base translation “ten”, membership `near` and feminine nominative
+“ta”, a noun meaning “książka” yields “ta książka” and `このほん`.
+Store categories in `<categories>` and the word’s `categories` attribute,
+features in `<features>` and agreement in the existing language section
+such as `<polish_forms>`. An explicit class value takes priority. A common
+value is available only where grammar permits. Active agreement with no
+applicable value is an error. Without `agree`, ordinary translation applies.
+Profiles do not introduce new conjugation, government or form generation rules.
