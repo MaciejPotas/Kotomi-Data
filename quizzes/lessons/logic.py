@@ -41,63 +41,32 @@ from kotomi.core.quiz import Question, QuizSession
 from kotomi.application.lesson_sentence_quiz import LessonSentenceQuiz
 from kotomi.application.settings import AppSettings
 from kotomi.application.storage import CatalogStore, SettingsStore
-from platforms.mobile.presentation import (
+from kotomi.application.quiz_text import (
+    fitted_choice_text_layout,
     fitted_compact_text_layout,
     fitted_single_line_font_size,
     format_grammatical_hint_entry,
-    format_mobile_hint_entries,
-    format_mobile_hint_entry,
+    format_compact_hint_entries as format_mobile_hint_entries,
+    format_compact_hint_entry as format_mobile_hint_entry,
 )
 
 
 QUIZ_DATA_DIR = INSTALL_ROOT / "data"
 QUIZ_PROJECT = QUIZ_DATA_DIR / "quiz_project.xml"
 
-def fitted_choice_text_layout(
-    natural_line_widths: List[float],
-    available_width: float,
-    *,
-    preferred_sp: float,
-    minimum_sp: float,
-) -> tuple[int, float]:
-    """Fit a choice while preserving an explicit option/hint line break."""
-    widths = [max(0.0, float(value)) for value in natural_line_widths] or [0.0]
-    if len(widths) > 1:
-        return min(2, len(widths)), fitted_single_line_font_size(
-            max(widths),
-            available_width,
-            preferred_sp=preferred_sp,
-            minimum_sp=minimum_sp,
-        )
-    return fitted_compact_text_layout(
-        widths[0],
-        available_width,
-        preferred_sp=preferred_sp,
-        minimum_sp=minimum_sp,
-        maximum_lines=2,
-    )
 
-
-def sentence_lexical_items(question: Question, project: object) -> List[str]:
-    """Return readable lexical items selected for a mobile sentence card.
-
-    New sentence cards carry shared prepared vocabulary. Older cards retain
-    the binding-based fallback. Neither path reveals the generated answer.
-    """
-
+def sentence_lexical_entries(question: Question, project: object) -> tuple[object, tuple[object, ...]]:
+    """Return separate context and vocabulary, without choosing a layout or revealing the answer."""
     prepared = getattr(question, "vocabulary_hints", None)
     if prepared is not None:
-        entries = []
-        context = format_mobile_hint_entry((
+        context = (
             question.metadata.get("context_translation", ""),
             question.metadata.get("context_kana", "").rstrip(" 、。"),
             "",
-        ))
-        if context:
-            entries.append(context)
-        entries.extend(filter(None, (format_grammatical_hint_entry(item) for item in prepared)))
-        return entries
+        )
+        return context, tuple(prepared)
 
+    # Legacy cards can carry bindings instead of the prepared vocabulary.
     bindings: List[tuple[str, str]] = []
     for binding in question.metadata.get("bindings", "").split(","):
         slot, separator, identifiers = binding.strip().partition("=")
@@ -126,16 +95,11 @@ def sentence_lexical_items(question: Question, project: object) -> List[str]:
     context_translation = str(
         question.metadata.get("context_translation", "") or ""
     ).strip()
+    context = None
     if context_kana.casefold() != "n/a":
         context_kana = context_kana.rstrip(" 、。")
         if context_kana:
-            entries.append(
-                {
-                    "translation": context_translation.rstrip(" ,."),
-                    "kana": context_kana,
-                    "hint_kind": "context",
-                }
-            )
+            context = {"translation": context_translation.rstrip(" ,."), "kana": context_kana}
     seen_items: set[tuple[str, str]] = set()
     for slot, identifier in bindings:
         slot_definition = slots.get(slot)
@@ -188,20 +152,20 @@ def sentence_lexical_items(question: Question, project: object) -> List[str]:
                 "dictionary_id": resolved_dictionary,
             }
         )
-    result: List[str] = []
-    for entry in entries:
-        kind = str(entry.pop("hint_kind", "") or "")
-        if kind == "context":
-            value = format_mobile_hint_entries((entry,))
-        else:
-            value = format_grammatical_hint_entry(entry)
-        if value:
-            result.append(value)
+    return context, tuple(entries)
+
+
+def sentence_lexical_items(question: Question, project: object) -> List[str]:
+    """Compatibility view of the semantic entries in the original compact notation."""
+    context, words = sentence_lexical_entries(question, project)
+    label = format_mobile_hint_entry(context)
+    result = [label] if label else []
+    result.extend(filter(None, map(format_grammatical_hint_entry, words)))
     return result
 
 
-def conjugation_lexical_hint(question: Question, project: object) -> str:
-    """Format a conjugation base word like the other mobile quiz Hints."""
+def conjugation_lexical_entry(question: Question, project: object) -> tuple[dict[str, str], str]:
+    """Resolve the base word and optional fallback kind for legacy catalogs."""
     dictionary_id = str(question.metadata.get("dictionary_id", "") or "").strip()
     dictionary_word_id = str(
         question.metadata.get("dictionary_word_id", "") or ""
@@ -216,16 +180,14 @@ def conjugation_lexical_hint(question: Question, project: object) -> str:
                 dictionary_id = str(candidate_dictionary_id)
                 break
     if selected is not None:
-        return format_grammatical_hint_entry(
-            {
-                "translation": str(project.instruction_language.translation(selected) or ""),
-                "kana": str(getattr(selected, "kana", "") or ""),
-                "kanji": str(getattr(selected, "kanji", "") or ""),
-                "romaji": str(getattr(selected, "romaji", "") or ""),
-                "type": str(getattr(selected, "type", "") or ""),
-                "dictionary_id": dictionary_id,
-            }
-        )
+        return ({
+            "translation": str(project.instruction_language.translation(selected) or ""),
+            "kana": str(getattr(selected, "kana", "") or ""),
+            "kanji": str(getattr(selected, "kanji", "") or ""),
+            "romaji": str(getattr(selected, "romaji", "") or ""),
+            "type": str(getattr(selected, "type", "") or ""),
+            "dictionary_id": dictionary_id,
+        }, "")
 
     # Compatibility fallback for older/custom lesson catalogs whose grammar
     # dictionary reference cannot be resolved. Keep the same compact shape,
@@ -237,14 +199,13 @@ def conjugation_lexical_hint(question: Question, project: object) -> str:
         "adjectives": "adjective",
         "nouns": "noun",
     }.get(dictionary_id, "word")
-    return format_grammatical_hint_entry(
-        {
-            "translation": translation,
-            "kana": kana,
-            "dictionary_id": dictionary_id,
-        },
-        kind=lexical_kind,
-    )
+    return {"translation": translation, "kana": kana, "dictionary_id": dictionary_id}, lexical_kind
+
+
+def conjugation_lexical_hint(question: Question, project: object) -> str:
+    """Compatibility view for callers that request a compact string."""
+    entry, kind = conjugation_lexical_entry(question, project)
+    return format_grammatical_hint_entry(entry, kind=kind)
 
 
 def lexical_hint_items(question: Question) -> List[str]:

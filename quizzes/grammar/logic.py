@@ -1501,12 +1501,12 @@ def snapshot_quiz_policy():
         legacy_filename = {"verbs": "verb_quiz_settings.xml", "adjectives": "adjective_quiz_settings.xml",
                            "availability": "availability_quiz_settings.xml"}.get(ACTIVE_QUIZ_ID, "")
 
-    policy.QUIZ_SETTINGS_CLASS = ProfileSettings
-    policy.QUIZ_ENGINE_CLASS = ProfileEngine
+    policy.GrammarQuizSettings = policy.QUIZ_SETTINGS_CLASS = ProfileSettings
+    policy.GrammarQuizEngine = policy.QUIZ_ENGINE_CLASS = ProfileEngine
     policy.SETTINGS_STORE_CLASS = ProfileStore
     policy.SettingsStore = ProfileStore
-    filename = SETTINGS_FILENAME
-    policy.quiz_settings_path = lambda: settings_path(INSTALL_ROOT, filename)
+    root, filename = INSTALL_ROOT, SETTINGS_FILENAME
+    policy.quiz_settings_path = lambda: settings_path(root, filename)
     return policy
 
 
