@@ -1,13 +1,13 @@
 {
   "format": 1,
   "channel": "quizzes",
-  "version": "1.1.19",
+  "version": "1.1.20",
   "packages": [
     {
       "id": "lessons",
-      "version": "1.1.10",
+      "version": "1.1.11",
       "quiz_api": 1,
-      "min_app_version": "1.1.17",
+      "min_app_version": "1.1.20",
       "kind": "python",
       "files": [
         "apps/lessons/Kotomi_lessons.py",
@@ -18,7 +18,7 @@
     },
     {
       "id": "grammar",
-      "version": "1.1.18",
+      "version": "1.1.19",
       "quiz_api": 1,
       "min_app_version": "1.1.17",
       "kind": "python",
@@ -38,43 +38,43 @@
   "files": [
     {
       "path": "apps/grammar/Kotomi_grammar.py",
-      "sha256": "fc7f1bd86427fde22c224934da642edf6f373b9a44eff76863d212aaf3cc1e02",
-      "url": "quizzes/grammar/Kotomi_grammar.py?kotomi_sha256=fc7f1bd86427fde22c224934da642edf6f373b9a44eff76863d212aaf3cc1e02"
+      "sha256": "e6b671df2da7f1b3151c3b484f5efc447a15509bafa2f2ddedcb7aa308b1158f",
+      "url": "quizzes/grammar/Kotomi_grammar.py?kotomi_sha256=e6b671df2da7f1b3151c3b484f5efc447a15509bafa2f2ddedcb7aa308b1158f"
     },
     {
       "path": "apps/grammar/app.json",
-      "sha256": "8767b2d84335d17a6e4ab80fd385ffd1289eb3a7f9f5b94cd0427168c084970a",
-      "url": "quizzes/grammar/app.json?kotomi_sha256=8767b2d84335d17a6e4ab80fd385ffd1289eb3a7f9f5b94cd0427168c084970a"
+      "sha256": "bfbc451c6db92b384a18eeb3885bedf115ad431538f8f7aadbb7974a2ccdb759",
+      "url": "quizzes/grammar/app.json?kotomi_sha256=bfbc451c6db92b384a18eeb3885bedf115ad431538f8f7aadbb7974a2ccdb759"
     },
     {
       "path": "apps/grammar/logic.py",
-      "sha256": "27c636b458a55b17b1e1143ab902ed8fe70d9922fa346f7654efede115f4adda",
-      "url": "quizzes/grammar/logic.py?kotomi_sha256=27c636b458a55b17b1e1143ab902ed8fe70d9922fa346f7654efede115f4adda"
+      "sha256": "ef2d505d2803ebeeb4bc055fa8e1d259cd01a2fb80c96ede9477dea4754831b3",
+      "url": "quizzes/grammar/logic.py?kotomi_sha256=ef2d505d2803ebeeb4bc055fa8e1d259cd01a2fb80c96ede9477dea4754831b3"
     },
     {
       "path": "apps/grammar/mobile.py",
-      "sha256": "454ff66fab6ec3b3509d9f8447560b440e7ef7e3faeed77fced0f2fcc9b55a68",
-      "url": "quizzes/grammar/mobile.py?kotomi_sha256=454ff66fab6ec3b3509d9f8447560b440e7ef7e3faeed77fced0f2fcc9b55a68"
+      "sha256": "7f2805d723559f56bcf25aa24d31f43f0534e2f289a7d426d66a5e31e5e275b7",
+      "url": "quizzes/grammar/mobile.py?kotomi_sha256=7f2805d723559f56bcf25aa24d31f43f0534e2f289a7d426d66a5e31e5e275b7"
     },
     {
       "path": "apps/lessons/Kotomi_lessons.py",
-      "sha256": "d7fed65debeaefadd2b81d27710aa81510dd9ea421d13ba542fbfffdbc6c7f58",
-      "url": "quizzes/lessons/Kotomi_lessons.py?kotomi_sha256=d7fed65debeaefadd2b81d27710aa81510dd9ea421d13ba542fbfffdbc6c7f58"
+      "sha256": "51b911267801a80fcf3095b8fbe053500ea215d3c5ed6c22c0c7d695e73ea27c",
+      "url": "quizzes/lessons/Kotomi_lessons.py?kotomi_sha256=51b911267801a80fcf3095b8fbe053500ea215d3c5ed6c22c0c7d695e73ea27c"
     },
     {
       "path": "apps/lessons/app.json",
-      "sha256": "79f4bd3b307288f1d08dc91b9cd49ccdf4d4ae3bdfbb3d52157ee013ee70bf36",
-      "url": "quizzes/lessons/app.json?kotomi_sha256=79f4bd3b307288f1d08dc91b9cd49ccdf4d4ae3bdfbb3d52157ee013ee70bf36"
+      "sha256": "a807f574ba4dfadf74016e44a9781d75caf9a0e12f179bc1497ecccc7c2ee802",
+      "url": "quizzes/lessons/app.json?kotomi_sha256=a807f574ba4dfadf74016e44a9781d75caf9a0e12f179bc1497ecccc7c2ee802"
     },
     {
       "path": "apps/lessons/logic.py",
-      "sha256": "e44915fd3820139c9cbd7620038b2a8d4a16fcf38ee4a29d812914a859ce11e5",
-      "url": "quizzes/lessons/logic.py?kotomi_sha256=e44915fd3820139c9cbd7620038b2a8d4a16fcf38ee4a29d812914a859ce11e5"
+      "sha256": "09dcbd69f41b766cd74f6e40f50da9330cc353d89e7a8f6200836f8b89253c12",
+      "url": "quizzes/lessons/logic.py?kotomi_sha256=09dcbd69f41b766cd74f6e40f50da9330cc353d89e7a8f6200836f8b89253c12"
     },
     {
       "path": "apps/lessons/mobile.py",
-      "sha256": "bc04908730d78d8e06c45f5736cf3137f7ff90497d81a5a6c93e766be0c05805",
-      "url": "quizzes/lessons/mobile.py?kotomi_sha256=bc04908730d78d8e06c45f5736cf3137f7ff90497d81a5a6c93e766be0c05805"
+      "sha256": "2984b1fe6bdbdd4c086936e566a21d28fde700b7733c515373fb4c4c15229867",
+      "url": "quizzes/lessons/mobile.py?kotomi_sha256=2984b1fe6bdbdd4c086936e566a21d28fde700b7733c515373fb4c4c15229867"
     }
   ]
 }

@@ -12,6 +12,21 @@ Packages 1.1.8 require Kotomi 1.1.7 for independent Mobile text, button letterin
 
 Pakiety 1.1.8 wymagają Kotomi 1.1.7 do niezależnej regulacji tekstu, napisów przycisków i obszarów dotykowych Mobile. Przyciski quizów mają domyślnie 16 sp, tak jak menu główne. Rozmiar i zachowanie zawiera Przywróć rozmiary oraz Anuluj. Android i KotomiMobile na Windowsie korzystają z tych samych kontrolek.
 
+## Quiz 1.1.20
+
+Install Kotomi 1.1.20 before accepting Quiz catalog 1.1.20. Lessons 1.1.11
+uses the shared text helpers in that runtime. Grammar 1.1.19 still accepts
+Kotomi 1.1.17 and Content 72 or newer. Both packages use quiz_api 1.
+The updater checks the whole catalog before installing either package.
+Restart after updating. Existing settings and Content 80 stay in place.
+
+Przed akceptacją katalogu Quiz 1.1.20 zainstaluj Kotomi 1.1.20. Lessons
+1.1.11 korzysta ze wspólnych funkcji tekstowych tej wersji aplikacji.
+Grammar 1.1.19 nadal obsługuje Kotomi od 1.1.17 i Content od 72.
+Oba pakiety zachowują quiz_api 1. Aktualizator sprawdza cały katalog
+przed instalacją któregokolwiek pakietu. Po aktualizacji uruchom program
+ponownie. Dotychczasowe ustawienia i Content 80 pozostają na miejscu.
+
 ## Two-package sentence quiz migration
 
 The built-in Quiz catalog contains exactly `grammar` and `lessons`. The launcher

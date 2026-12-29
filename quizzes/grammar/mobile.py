@@ -1,8 +1,8 @@
 """Mobile adapter for data-defined Grammar quizzes.
 
 Grammar owns only its platform-neutral policy. The complete Kivy presentation
-receives the live Grammar logic module, so an
-XML profile change immediately affects the rendered settings and questions.
+receives the configured policy for the lifetime of one screen. Standalone
+callers may still pass the live module to the factory.
 """
 
 from __future__ import annotations
@@ -35,9 +35,9 @@ def create_embedded_controller(policy=None):
     return controller
 
 
-def main() -> int:
+def main(policy=None) -> int:
     try:
-        app_class = create_app_class()
+        app_class = create_app_class(policy)
     except ModuleNotFoundError as exception:
         if exception.name == "kivy":
             print(

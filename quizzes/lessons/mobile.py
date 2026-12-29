@@ -22,6 +22,7 @@ if str(INSTALL_ROOT) not in sys.path:
     sys.path.insert(0, str(INSTALL_ROOT))
 
 from apps.lessons.logic import *
+from apps.lessons.Kotomi_lessons import create_app_class, create_embedded_controller, main
 from kotomi.application.instruction_languages import configure_quiz_controller, load_instruction_runtime
 from kotomi.application.settings_xml import settings_path
 from kotomi.core.generation.answers import ANSWER_SCRIPTS, displayed_answer
@@ -83,9 +84,10 @@ MOBILE_FONT = mobile_font_path(FONTS_DIR)
 POLISH_FONT = MOBILE_FONT
 JAPANESE_FONT = MOBILE_FONT
 
-def create_app_class():
+
+def build_app_class():
+    """Build the Kivy screens only when a public factory is called."""
     configure_windows_app_id()
-    """Import Kivy lazily so domain tests do not require a GUI installation."""
     from kivy.app import App
     from kivy.clock import Clock
     from kivy.core.text import Label as CoreLabel
@@ -2536,28 +2538,6 @@ def create_app_class():
             popup.open()
 
     return KotomiApp
-
-
-def create_embedded_controller():
-    """Create the lessons controller for the shared mobile quiz hub."""
-    app_class = create_app_class()
-    controller = app_class()
-    controller.embedded_mode = True
-    return controller
-
-
-def main() -> int:
-    try:
-        app_class = create_app_class()
-    except ImportError as exception:
-        print(
-            "Kivy nie jest zainstalowane. Zainstaluj je poleceniem "
-            "'pip install kivy' lub uruchom aplikację w Pydroid 3."
-        )
-        print(exception)
-        return 1
-    app_class().run()
-    return 0
 
 
 if __name__ == "__main__":
