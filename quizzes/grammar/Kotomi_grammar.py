@@ -7,6 +7,7 @@ by Desktop, Mobile, Pydroid, the registry, and existing quiz packages.
 
 from __future__ import annotations
 
+from copy import deepcopy as _deepcopy
 from pathlib import Path
 import sys
 
@@ -21,20 +22,11 @@ from apps.grammar.logic import *
 
 
 _PROFILE_EXPORTS = (
-    "ACTIVE_QUIZ_ID",
-    "SETTINGS_FILENAME",
-    "PATTERN_LABELS",
-    "SUPPORTED_PATTERNS",
-    "PATTERN_EXPANSIONS",
-    "SUPPORTS_NUMERIC_QUANTITY_RANGE",
-    "QUICK_FILTERS",
-    "REQUIRED_FILTER_GROUPS",
-    "LEGACY_FILTER_BOUNDS",
-    "SUPPORTS_WORD_CHAINS",
-    "MOBILE_APP_TITLE",
-    "MOBILE_SUBTITLE",
-    "MOBILE_SETTINGS_TITLE",
-    "MOBILE_HELP_SECTIONS",
+    "ACTIVE_QUIZ_ID", "SETTINGS_FILENAME",
+    "PATTERN_LABELS", "SUPPORTED_PATTERNS", "PATTERN_EXPANSIONS",
+    "SUPPORTS_NUMERIC_QUANTITY_RANGE", "SUPPORTS_WORD_CHAINS",
+    "QUICK_FILTERS", "REQUIRED_FILTER_GROUPS", "LEGACY_FILTER_BOUNDS",
+    "MOBILE_APP_TITLE", "MOBILE_SUBTITLE", "MOBILE_SETTINGS_TITLE", "MOBILE_HELP_SECTIONS",
 )
 
 
@@ -50,6 +42,11 @@ def _sync_profile_exports() -> None:
 def configure_quiz_profile(quiz_id: str, *, project=None) -> None:
     _logic.configure_quiz_profile(quiz_id, project=project)
     _sync_profile_exports()
+
+
+def snapshot_quiz_policy():
+    """Copy this entrypoint's profile even if another caller reconfigured logic."""
+    return _deepcopy(_policy)
 
 
 def _mobile_adapter():

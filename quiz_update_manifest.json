@@ -38,8 +38,8 @@
   "files": [
     {
       "path": "apps/grammar/Kotomi_grammar.py",
-      "sha256": "a04ec0534503066e08bbea329da27a4731084e60b4abe710be519a20aba8d1eb",
-      "url": "quizzes/grammar/Kotomi_grammar.py?kotomi_sha256=a04ec0534503066e08bbea329da27a4731084e60b4abe710be519a20aba8d1eb"
+      "sha256": "dcad17b734481aa074d835ba3907e145b450f33323c621d26c51ae56439ee959",
+      "url": "quizzes/grammar/Kotomi_grammar.py?kotomi_sha256=dcad17b734481aa074d835ba3907e145b450f33323c621d26c51ae56439ee959"
     },
     {
       "path": "apps/grammar/app.json",
