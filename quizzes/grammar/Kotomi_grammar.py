@@ -67,10 +67,11 @@ def create_embedded_controller():
 
 def main() -> int:
     try:
-        return _mobile_adapter().main(_policy)
-    except ModuleNotFoundError as error:
+        adapter = _mobile_adapter()
+    except ImportError as error:
         print(f"Grammar requires the Mobile adapter and Kivy: {error}")
         return 1
+    return adapter.main(_policy)
 
 
 def __getattr__(name: str):
